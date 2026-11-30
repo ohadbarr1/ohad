@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-25T08:01:04+00:00",
+ "updated": "2026-11-30T19:01:05+00:00",
  "companies": {
   "altshuler": {
    "last_id": 1782773,
@@ -8,28 +8,24 @@
    "checked": "2026-11-25T08:01:04+00:00"
   },
   "analyst": {
-   "last_id": 1764754,
-   "last_publish": "2026-08-20T09:07:01",
-   "checked": null,
-   "seeded": true
+   "last_id": 1784266,
+   "last_publish": "2026-11-26T09:17:04",
+   "checked": "2026-11-30T19:01:05+00:00"
   },
   "ayalon": {
-   "last_id": 1764942,
-   "last_publish": "2026-08-20T14:33:03",
-   "checked": null,
-   "seeded": true
+   "last_id": 1785559,
+   "last_publish": "2026-11-30T18:00:11",
+   "checked": "2026-11-30T19:01:05+00:00"
   },
   "clal": {
-   "last_id": 1768662,
-   "last_publish": "2026-09-03T15:11:00",
-   "checked": null,
-   "seeded": true
+   "last_id": 1785405,
+   "last_publish": "2026-11-30T13:12:08",
+   "checked": "2026-11-30T19:01:05+00:00"
   },
   "hachshara": {
-   "last_id": 1766698,
-   "last_publish": "2026-08-27T14:08:03",
-   "checked": null,
-   "seeded": true
+   "last_id": 1785631,
+   "last_publish": "2026-11-30T18:40:09",
+   "checked": "2026-11-30T19:01:05+00:00"
   },
   "harel": {
    "last_id": 1782993,
@@ -37,10 +33,9 @@
    "checked": "2026-11-25T08:01:04+00:00"
   },
   "ibi": {
-   "last_id": 1766592,
-   "last_publish": "2026-08-27T10:25:05",
-   "checked": null,
-   "seeded": true
+   "last_id": 1784935,
+   "last_publish": "2026-11-29T09:37:03",
+   "checked": "2026-11-30T19:01:05+00:00"
   },
   "idi": {
    "last_id": 1265773,
@@ -54,10 +49,9 @@
    "checked": "2026-11-25T08:01:04+00:00"
   },
   "menora": {
-   "last_id": 1770504,
-   "last_publish": "2026-09-14T21:51:59",
-   "checked": null,
-   "seeded": true
+   "last_id": 1785561,
+   "last_publish": "2026-11-30T17:30:10",
+   "checked": "2026-11-30T19:01:05+00:00"
   },
   "migdal": {
    "last_id": 1783270,
@@ -65,10 +59,9 @@
    "checked": "2026-11-25T08:01:04+00:00"
   },
   "more": {
-   "last_id": 1764489,
-   "last_publish": "2026-08-19T12:08:00",
-   "checked": null,
-   "seeded": true
+   "last_id": 1785362,
+   "last_publish": "2026-11-30T11:39:05",
+   "checked": "2026-11-30T19:01:05+00:00"
   },
   "more_gemel": {
    "last_id": 1782982,
@@ -81,10 +74,9 @@
    "checked": "2026-11-25T08:01:04+00:00"
   },
   "yelin": {
-   "last_id": 1766818,
-   "last_publish": "2026-08-27T17:54:01",
-   "checked": null,
-   "seeded": true
+   "last_id": 1785030,
+   "last_publish": "2026-11-29T14:23:00",
+   "checked": "2026-11-30T19:01:05+00:00"
   }
  }
 }

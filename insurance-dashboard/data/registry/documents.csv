@@ -2814,3 +2814,51 @@ report_id,company,publish_date,doc_type,period,title,file_type,size_kb,pages,url
 1782233,more_gemel,2026-11-18 18:03:05,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,xbrl,18,,xbrl/1782001-1783000/X1782233.xbrl,,
 1782235,more_gemel,2026-11-18 18:25:07,presentation,2026Q3,מצגת משקיעים,htm,45,,rhtm/1782001-1783000/H1782235.htm,,
 1782235,more_gemel,2026-11-18 18:25:07,presentation,2026Q3,מצגת משקיעים,pdf1,1151,,rpdf/1782001-1783000/P1782235-00.pdf,data/sources/pdf/more_gemel/2026Q3/1782235_presentation.pdf,c98e1f6940473a86e509c1a6a368ffc0c4604a337597be0294814b047cd56831
+1785194,clal,2026-11-30 07:36:04,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,htm,120,,rhtm/1785001-1786000/H1785194.htm,,
+1785194,clal,2026-11-30 07:36:04,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,pdf1,6775,,rpdf/1785001-1786000/P1785194-00.pdf,data/sources/pdf/clal/2026Q3/1785194_quarterly.pdf,b47e07692b2ccd52b262fba72c0abbac5cf92c2b2f242a5f0101247ff3a71e62
+1785194,clal,2026-11-30 07:36:04,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,xbrl,18,,xbrl/1785001-1786000/X1785194.xbrl,,
+1785197,clal,2026-11-30 08:14:04,presentation,2026Q3,מצגת לדוחות כספיים - ספטמבר 2026,htm,44,,rhtm/1785001-1786000/H1785197.htm,,
+1785197,clal,2026-11-30 08:14:04,presentation,2026Q3,מצגת לדוחות כספיים - ספטמבר 2026,pdf1,6411,,rpdf/1785001-1786000/P1785197-00.pdf,data/sources/pdf/clal/2026Q3/1785197_presentation.pdf,c173dc16c6bb2a99c800e19e0f7034ab09a61eef031eea15eeae92ca8941ff99
+1785206,clal,2026-11-30 08:24:02,presentation,2026Q3,Financial Statements Q3.2026 Investor Presentation,htm,40,,rhtm/1785001-1786000/H1785206.htm,,
+1785206,clal,2026-11-30 08:24:02,presentation,2026Q3,Financial Statements Q3.2026 Investor Presentation,pdf1,7088,,rpdf/1785001-1786000/P1785206-00.pdf,data/sources/pdf/clal/2026Q3/1785206_presentation.pdf,87f6a6eefbc40f502188289cc6c75aff6bd4cef0f9d8a0eb95bd6b7c005c3583
+1785227,clal,2026-11-30 08:44:11,solvency,2026Q2,דוח יחס כושר פירעון כלכלי של כלל חברה לביטוח(בת) לתאריך 30.6.26,htm,44,,rhtm/1785001-1786000/H1785227.htm,,
+1785227,clal,2026-11-30 08:44:11,solvency,2026Q2,דוח יחס כושר פירעון כלכלי של כלל חברה לביטוח(בת) לתאריך 30.6.26,pdf1,1569,,rpdf/1785001-1786000/P1785227-00.pdf,data/sources/pdf/clal/2026Q2/1785227_solvency.pdf,0176c6c30cda73f195d6393ff0bfc0b8537245935f79e31b52d1afd9a8fd0139
+1783734,menora,2026-11-25 08:55:10,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,htm,118,,rhtm/1783001-1784000/H1783734.htm,,
+1783734,menora,2026-11-25 08:55:10,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,pdf1,21173,,rpdf/1783001-1784000/P1783734-00.pdf,data/sources/pdf/menora/2026Q3/1783734_quarterly.pdf,00c8a5baff3ebe1f3a0590cb09d7e045dfe54dc94819d13e7b465da7f93e9a91
+1783734,menora,2026-11-25 08:55:10,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,xbrl,18,,xbrl/1783001-1784000/X1783734.xbrl,,
+1783789,menora,2026-11-25 09:34:58,presentation,2026Q3,מצגת משקיעים רבעון שלישי 2026,htm,44,,rhtm/1783001-1784000/H1783789.htm,,
+1783789,menora,2026-11-25 09:34:58,presentation,2026Q3,מצגת משקיעים רבעון שלישי 2026,pdf1,3435,,rpdf/1783001-1784000/P1783789-00.pdf,data/sources/pdf/menora/2026Q3/1783789_presentation.pdf,27bf207a58fb1bf675e8bfe518cae965731afe51f5c4bb32fcc5301f2c881b99
+1783792,menora,2026-11-25 09:42:49,presentation,2026Q3,Financial Statements Q3.2026 Investor Presentation,htm,40,,rhtm/1783001-1784000/H1783792.htm,,
+1783792,menora,2026-11-25 09:42:49,presentation,2026Q3,Financial Statements Q3.2026 Investor Presentation,pdf1,3964,,rpdf/1783001-1784000/P1783792-00.pdf,data/sources/pdf/menora/2026Q3/1783792_presentation.pdf,cbe9e19e823cddd4e30a830a38502f5cd2311f927629c61c3bbb7d2e825ee09b
+1785561,menora,2026-11-30 17:30:10,quarterly,2026Q3,The Menora Mivtachim Ltd. 2026 Q3 Financial Report - translated version [The Hebrew 2026 Q3 report was published on 25 November 2026],htm,40,,rhtm/1785001-1786000/H1785561.htm,,
+1785561,menora,2026-11-30 17:30:10,quarterly,2026Q3,The Menora Mivtachim Ltd. 2026 Q3 Financial Report - translated version [The Hebrew 2026 Q3 report was published on 25 November 2026],pdf1,16189,,rpdf/1785001-1786000/P1785561-00.pdf,data/sources/pdf/menora/2026Q3/1785561_quarterly.pdf,91949507064ae7d62dc9fb83b95fe88a68dfd8649a7eb6ca1c59455f2ae8fc4b
+1785624,hachshara,2026-11-30 18:30:16,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,htm,118,,rhtm/1785001-1786000/H1785624.htm,,
+1785624,hachshara,2026-11-30 18:30:16,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,pdf1,2946,,rpdf/1785001-1786000/P1785624-00.pdf,data/sources/pdf/hachshara/2026Q3/1785624_quarterly.pdf,59073e870aee7b8c792628594541dc7cb5be0108c20e120edf9209ae21f637d1
+1785624,hachshara,2026-11-30 18:30:16,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,xbrl,18,,xbrl/1785001-1786000/X1785624.xbrl,,
+1783730,ayalon,2026-11-25 08:53:02,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,htm,118,,rhtm/1783001-1784000/H1783730.htm,,
+1783730,ayalon,2026-11-25 08:53:02,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,pdf1,4804,,rpdf/1783001-1784000/P1783730-00.pdf,data/sources/pdf/ayalon/2026Q3/1783730_quarterly.pdf,d0af2d0b794a51c745b2a89275f25880d1fcf3a82c1d69fc07593822aa485e97
+1783730,ayalon,2026-11-25 08:53:02,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,xbrl,18,,xbrl/1783001-1784000/X1783730.xbrl,,
+1783740,ayalon,2026-11-25 09:13:04,presentation,2026Q3,מצגת משקיעים-רבעון 3 2026,htm,44,,rhtm/1783001-1784000/H1783740.htm,,
+1783740,ayalon,2026-11-25 09:13:04,presentation,2026Q3,מצגת משקיעים-רבעון 3 2026,pdf1,3497,,rpdf/1783001-1784000/P1783740-00.pdf,data/sources/pdf/ayalon/2026Q3/1783740_presentation.pdf,c05ca9aeb13718ca6e532add4b86b62345aad391cd9c7ca913aa9165caf7cae0
+1783596,more,2026-11-24 20:29:03,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,htm,120,,rhtm/1783001-1784000/H1783596.htm,,
+1783596,more,2026-11-24 20:29:03,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,pdf1,2214,,rpdf/1783001-1784000/P1783596-00.pdf,data/sources/pdf/more/2026Q3/1783596_quarterly.pdf,6c685bad17012338c0c7239784a4b818bd3b3605198b767d53773cea1d7c2b4e
+1783596,more,2026-11-24 20:29:03,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,xbrl,20,,xbrl/1783001-1784000/X1783596.xbrl,,
+1783600,more,2026-11-24 20:57:02,presentation,2026Q3,מצגת שוק ההון-סיכום רבעון 3 לשנת 2026,htm,44,,rhtm/1783001-1784000/H1783600.htm,,
+1783600,more,2026-11-24 20:57:02,presentation,2026Q3,מצגת שוק ההון-סיכום רבעון 3 לשנת 2026,pdf1,1802,,rpdf/1783001-1784000/P1783600-00.pdf,data/sources/pdf/more/2026Q3/1783600_presentation.pdf,caa8ea36beeb3c19ece28383de212c1f098c2c2d474064aca7c810c27089fbc9
+1783601,more,2026-11-24 21:00:04,presentation,2026Q3,מצגת שוק ההון-סיכום רבעון 3 לשנת 2026-אנגלית,htm,44,,rhtm/1783001-1784000/H1783601.htm,,
+1783601,more,2026-11-24 21:00:04,presentation,2026Q3,מצגת שוק ההון-סיכום רבעון 3 לשנת 2026-אנגלית,pdf1,1950,,rpdf/1783001-1784000/P1783601-00.pdf,data/sources/pdf/more/2026Q3/1783601_presentation.pdf,4dcf4885d97fa5a50308c24de99b36ed76e77d0e02521de46fd09a3869bee963
+1784229,analyst,2026-11-26 08:38:04,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,htm,120,,rhtm/1784001-1785000/H1784229.htm,,
+1784229,analyst,2026-11-26 08:38:04,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,pdf1,2080,,rpdf/1784001-1785000/P1784229-00.pdf,data/sources/pdf/analyst/2026Q3/1784229_quarterly.pdf,cd84459a0c879c3b9a84fe99df852e1fe585de47ccd78c4de9d81b9976d98e3f
+1784229,analyst,2026-11-26 08:38:04,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,xbrl,19,,xbrl/1784001-1785000/X1784229.xbrl,,
+1784266,analyst,2026-11-26 09:17:04,presentation,2026Q3,מצגת משקיעים - סיכום רבעון 3 לשנת 2026,htm,44,,rhtm/1784001-1785000/H1784266.htm,,
+1784266,analyst,2026-11-26 09:17:04,presentation,2026Q3,מצגת משקיעים - סיכום רבעון 3 לשנת 2026,pdf1,1749,,rpdf/1784001-1785000/P1784266-00.pdf,data/sources/pdf/analyst/2026Q3/1784266_presentation.pdf,015ce8bc82d208015aa8bfa111c7baedace3f6177dc9ec49f0ee447b1904b20a
+1785028,yelin,2026-11-29 14:22:03,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,htm,116,,rhtm/1785001-1786000/H1785028.htm,,
+1785028,yelin,2026-11-29 14:22:03,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,pdf1,1059,,rpdf/1785001-1786000/P1785028-00.pdf,data/sources/pdf/yelin/2026Q3/1785028_quarterly.pdf,0705f3dedcd65695b9d791a3c955d0725ded49c5ad5fab23e37e4b967b564f45
+1785028,yelin,2026-11-29 14:22:03,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,xbrl,17,,xbrl/1785001-1786000/X1785028.xbrl,,
+1784185,ibi,2026-11-26 08:05:07,presentation,2026Q3,מצגת משקיעים - רבעון שלישי 2026,htm,45,,rhtm/1784001-1785000/H1784185.htm,,
+1784185,ibi,2026-11-26 08:05:07,presentation,2026Q3,מצגת משקיעים - רבעון שלישי 2026,pdf1,2321,,rpdf/1784001-1785000/P1784185-00.pdf,data/sources/pdf/ibi/2026Q3/1784185_presentation.pdf,504b0e8b5b67b92d0426fe209dd2b6961890474002034c446e868d1ad6611c97
+1784194,ibi,2026-11-26 08:00:15,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,htm,119,,rhtm/1784001-1785000/H1784194.htm,,
+1784194,ibi,2026-11-26 08:00:15,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,pdf1,3601,,rpdf/1784001-1785000/P1784194-00.pdf,data/sources/pdf/ibi/2026Q3/1784194_quarterly.pdf,bb86f29aca5e68b323c195f61ca01beaad107b68c554d97cf6e89cbf435702ba
+1784194,ibi,2026-11-26 08:00:15,quarterly,2026Q3,דוח רבעון 3 לשנת 2026,xbrl,18,,xbrl/1784001-1785000/X1784194.xbrl,,
+1784935,ibi,2026-11-29 09:37:03,quarterly,2026Q3,דוח רבעון 3 לשנת 2026 - דוח iXBRL,htm,44,,rhtm/1784001-1785000/H1784935.htm,,
+1784935,ibi,2026-11-29 09:37:03,quarterly,2026Q3,דוח רבעון 3 לשנת 2026 - דוח iXBRL,ixbrl,9276,,ixbrl/1784001-1785000/X1784935.htm,,

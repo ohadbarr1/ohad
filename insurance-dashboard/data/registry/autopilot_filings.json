@@ -303,6 +303,344 @@
     "data/sources/pdf/more_gemel/2026Q3/1782235_presentation.pdf"
    ],
    "polled": "2026-11-25T07:47:18+00:00"
+  },
+  {
+   "rid": 1785194,
+   "company": "clal",
+   "type": "quarterly",
+   "period": "2026Q3",
+   "period_from": "xbrl",
+   "period_title": null,
+   "title": "דוח רבעון 3 לשנת 2026",
+   "publish": "2026-11-30T07:36:04",
+   "form": "ת930",
+   "xbrl": "xbrl/1785001-1786000/X1785194.xbrl",
+   "xbrl_local": "data/sources/xbrl/clal_1785194.xbrl",
+   "fetched": [
+    "data/sources/pdf/clal/2026Q3/1785194_quarterly.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1785197,
+   "company": "clal",
+   "type": "presentation",
+   "period": "2026Q3",
+   "period_from": "title",
+   "period_title": null,
+   "title": "מצגת לדוחות כספיים - ספטמבר 2026",
+   "publish": "2026-11-30T08:14:04",
+   "form": "ת053",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [
+    "data/sources/pdf/clal/2026Q3/1785197_presentation.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1785206,
+   "company": "clal",
+   "type": "presentation",
+   "period": "2026Q3",
+   "period_from": "title",
+   "period_title": null,
+   "title": "Financial Statements Q3.2026 Investor Presentation",
+   "publish": "2026-11-30T08:24:02",
+   "form": "ת150",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [
+    "data/sources/pdf/clal/2026Q3/1785206_presentation.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1785227,
+   "company": "clal",
+   "type": "solvency",
+   "period": "2026Q2",
+   "period_from": "title",
+   "period_title": null,
+   "title": "דוח יחס כושר פירעון כלכלי של כלל חברה לביטוח(בת) לתאריך 30.6.26",
+   "publish": "2026-11-30T08:44:11",
+   "form": "ת053",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [
+    "data/sources/pdf/clal/2026Q2/1785227_solvency.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1783734,
+   "company": "menora",
+   "type": "quarterly",
+   "period": "2026Q3",
+   "period_from": "xbrl",
+   "period_title": null,
+   "title": "דוח רבעון 3 לשנת 2026",
+   "publish": "2026-11-25T08:55:10",
+   "form": "ת930",
+   "xbrl": "xbrl/1783001-1784000/X1783734.xbrl",
+   "xbrl_local": "data/sources/xbrl/menora_1783734.xbrl",
+   "fetched": [
+    "data/sources/pdf/menora/2026Q3/1783734_quarterly.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1783789,
+   "company": "menora",
+   "type": "presentation",
+   "period": "2026Q3",
+   "period_from": "title",
+   "period_title": null,
+   "title": "מצגת משקיעים רבעון שלישי 2026",
+   "publish": "2026-11-25T09:34:58",
+   "form": "ת053",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [
+    "data/sources/pdf/menora/2026Q3/1783789_presentation.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1783792,
+   "company": "menora",
+   "type": "presentation",
+   "period": "2026Q3",
+   "period_from": "title",
+   "period_title": null,
+   "title": "Financial Statements Q3.2026 Investor Presentation",
+   "publish": "2026-11-25T09:42:49",
+   "form": "ת150",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [
+    "data/sources/pdf/menora/2026Q3/1783792_presentation.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1785561,
+   "company": "menora",
+   "type": "quarterly",
+   "period": "2026Q3",
+   "period_from": "title",
+   "period_title": null,
+   "title": "The Menora Mivtachim Ltd. 2026 Q3 Financial Report - translated version [The Hebrew 2026 Q3 report was published on 25 November 2026]",
+   "publish": "2026-11-30T17:30:10",
+   "form": "ת150",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [
+    "data/sources/pdf/menora/2026Q3/1785561_quarterly.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1785624,
+   "company": "hachshara",
+   "type": "quarterly",
+   "period": "2026Q3",
+   "period_from": "xbrl",
+   "period_title": null,
+   "title": "דוח רבעון 3 לשנת 2026",
+   "publish": "2026-11-30T18:30:16",
+   "form": "ת930",
+   "xbrl": "xbrl/1785001-1786000/X1785624.xbrl",
+   "xbrl_local": "data/sources/xbrl/hachshara_1785624.xbrl",
+   "fetched": [
+    "data/sources/pdf/hachshara/2026Q3/1785624_quarterly.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1783730,
+   "company": "ayalon",
+   "type": "quarterly",
+   "period": "2026Q3",
+   "period_from": "xbrl",
+   "period_title": null,
+   "title": "דוח רבעון 3 לשנת 2026",
+   "publish": "2026-11-25T08:53:02",
+   "form": "ת930",
+   "xbrl": "xbrl/1783001-1784000/X1783730.xbrl",
+   "xbrl_local": "data/sources/xbrl/ayalon_1783730.xbrl",
+   "fetched": [
+    "data/sources/pdf/ayalon/2026Q3/1783730_quarterly.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1783740,
+   "company": "ayalon",
+   "type": "presentation",
+   "period": "2026Q3",
+   "period_from": "title",
+   "period_title": null,
+   "title": "מצגת משקיעים-רבעון 3 2026",
+   "publish": "2026-11-25T09:13:04",
+   "form": "ת053",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [
+    "data/sources/pdf/ayalon/2026Q3/1783740_presentation.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1783596,
+   "company": "more",
+   "type": "quarterly",
+   "period": "2026Q3",
+   "period_from": "xbrl",
+   "period_title": null,
+   "title": "דוח רבעון 3 לשנת 2026",
+   "publish": "2026-11-24T20:29:03",
+   "form": "ת930",
+   "xbrl": "xbrl/1783001-1784000/X1783596.xbrl",
+   "xbrl_local": "data/sources/xbrl/more_1783596.xbrl",
+   "fetched": [
+    "data/sources/pdf/more/2026Q3/1783596_quarterly.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1783600,
+   "company": "more",
+   "type": "presentation",
+   "period": "2026Q3",
+   "period_from": "title",
+   "period_title": null,
+   "title": "מצגת שוק ההון-סיכום רבעון 3 לשנת 2026",
+   "publish": "2026-11-24T20:57:02",
+   "form": "ת053",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [
+    "data/sources/pdf/more/2026Q3/1783600_presentation.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1783601,
+   "company": "more",
+   "type": "presentation",
+   "period": "2026Q3",
+   "period_from": "title",
+   "period_title": null,
+   "title": "מצגת שוק ההון-סיכום רבעון 3 לשנת 2026-אנגלית",
+   "publish": "2026-11-24T21:00:04",
+   "form": "ת053",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [
+    "data/sources/pdf/more/2026Q3/1783601_presentation.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1784229,
+   "company": "analyst",
+   "type": "quarterly",
+   "period": "2026Q3",
+   "period_from": "xbrl",
+   "period_title": null,
+   "title": "דוח רבעון 3 לשנת 2026",
+   "publish": "2026-11-26T08:38:04",
+   "form": "ת930",
+   "xbrl": "xbrl/1784001-1785000/X1784229.xbrl",
+   "xbrl_local": "data/sources/xbrl/analyst_1784229.xbrl",
+   "fetched": [
+    "data/sources/pdf/analyst/2026Q3/1784229_quarterly.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1784266,
+   "company": "analyst",
+   "type": "presentation",
+   "period": "2026Q3",
+   "period_from": "title",
+   "period_title": null,
+   "title": "מצגת משקיעים - סיכום רבעון 3 לשנת 2026",
+   "publish": "2026-11-26T09:17:04",
+   "form": "ת053",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [
+    "data/sources/pdf/analyst/2026Q3/1784266_presentation.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1785028,
+   "company": "yelin",
+   "type": "quarterly",
+   "period": "2026Q3",
+   "period_from": "xbrl",
+   "period_title": null,
+   "title": "דוח רבעון 3 לשנת 2026",
+   "publish": "2026-11-29T14:22:03",
+   "form": "ת930",
+   "xbrl": "xbrl/1785001-1786000/X1785028.xbrl",
+   "xbrl_local": "data/sources/xbrl/yelin_1785028.xbrl",
+   "fetched": [
+    "data/sources/pdf/yelin/2026Q3/1785028_quarterly.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1784185,
+   "company": "ibi",
+   "type": "presentation",
+   "period": "2026Q3",
+   "period_from": "title",
+   "period_title": null,
+   "title": "מצגת משקיעים - רבעון שלישי 2026",
+   "publish": "2026-11-26T08:05:07",
+   "form": "ת053",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [
+    "data/sources/pdf/ibi/2026Q3/1784185_presentation.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1784194,
+   "company": "ibi",
+   "type": "quarterly",
+   "period": "2026Q3",
+   "period_from": "xbrl",
+   "period_title": null,
+   "title": "דוח רבעון 3 לשנת 2026",
+   "publish": "2026-11-26T08:00:15",
+   "form": "ת930",
+   "xbrl": "xbrl/1784001-1785000/X1784194.xbrl",
+   "xbrl_local": "data/sources/xbrl/ibi_1784194.xbrl",
+   "fetched": [
+    "data/sources/pdf/ibi/2026Q3/1784194_quarterly.pdf"
+   ],
+   "polled": "2026-11-30T19:01:05+00:00"
+  },
+  {
+   "rid": 1784935,
+   "company": "ibi",
+   "type": "quarterly",
+   "period": "2026Q3",
+   "period_from": "title",
+   "period_title": null,
+   "title": "דוח רבעון 3 לשנת 2026 - דוח iXBRL",
+   "publish": "2026-11-29T09:37:03",
+   "form": "ת950",
+   "xbrl": null,
+   "xbrl_local": null,
+   "fetched": [],
+   "polled": "2026-11-30T19:01:05+00:00"
   }
  ]
 }
