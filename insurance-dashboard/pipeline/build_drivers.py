@@ -376,6 +376,9 @@ def assumptions():
     return {k: float(kv[k]) for k in ("erp", "beta", "g", "tax") if k in kv}
 
 
+BASE_REP = "Q2-2026"  # the quarter of the valuation base: meta.base, group(), csm and solvency dates below
+
+
 class Inputs:
     def __init__(self):
         self.lens = load("lens.json")
@@ -389,7 +392,9 @@ class Inputs:
         self.reg = load("companies/index.json")
         self.debt = load("debt/index.json")
         self.A = assumptions()
-        self.last = self.lens["meta"]["last_rep"]                      # "Q2-2026"
+        # the valuation base is pinned (BASE_REP, as meta.base and the insurer group figures are): the cross-industry lens rolls to the
+        # next quarter when the season completes, but this model's equity, CSM, solvency and rate inputs stay at 30.06.26 until rolled together
+        self.last = BASE_REP
         self.ltm = [fnpv.qprev(self.last, k) for k in (3, 2, 1, 0)]
         self.by = {(x["g"], x["s"], x["q"]): x for x in self.lens["rows"]}
         self.npv_by = {(x["g"], x["s"], x["p"]): x for x in self.npv["rows"]}

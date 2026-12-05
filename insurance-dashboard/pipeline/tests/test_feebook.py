@@ -96,8 +96,9 @@ class File(unittest.TestCase):
                     self.assertNotIn("sf", x)
                     self.assertTrue(all("sf" not in p for p in x["parts"]))
         mv = mg["meitav"]["costs"]
-        self.assertAlmostEqual(mv["pen"]["sf"], 85.083, places=3)
-        self.assertAlmostEqual(mv["gem"]["sf"], 124.832, places=3)
+        # LTM to Q3'26 since Meitav's Q3 report (was 85.083 / 124.832, LTM to Q2'26)
+        self.assertAlmostEqual(mv["pen"]["sf"], 85.307, places=3)
+        self.assertAlmostEqual(mv["gem"]["sf"], 126.795, places=3)
         self.assertLess(mg["meitav"]["ev_aum"], 1.2)
 
     def test_floor_source(self):

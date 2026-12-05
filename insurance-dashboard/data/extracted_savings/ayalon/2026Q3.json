@@ -1,0 +1,302 @@
+{
+ "company": "ayalon",
+ "period": "2026Q3",
+ "report_id_he": 1783730,
+ "unit": "NIS millions",
+ "facts": [
+  {
+   "metric": "management_fees",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "ytd",
+   "date": "2026-09-30",
+   "value": 28.369,
+   "doc": "he_1783730",
+   "page_he": 110,
+   "label": "הכנסות מדמי ניהול",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "other_expenses",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "ytd",
+   "date": "2026-09-30",
+   "value": 25.285,
+   "doc": "he_1783730",
+   "page_he": 110,
+   "label": "הוצאות תפעוליות אחרות",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "profit_before_tax",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "ytd",
+   "date": "2026-09-30",
+   "value": 3.084,
+   "doc": "he_1783730",
+   "page_he": 110,
+   "label": "רווח (הפסד) לפני מסים על הכנסה",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "management_fees",
+   "segment": "provident",
+   "basis": "na",
+   "window": "ytd",
+   "date": "2026-09-30",
+   "value": 1.023,
+   "doc": "he_1783730",
+   "page_he": 110,
+   "label": "הכנסות מדמי ניהול (עמודת גמל)",
+   "source": "table",
+   "note": "thousands -> millions; column 'גמל' (Ayalon Gemel began operating in July 2026; figures as printed)"
+  },
+  {
+   "metric": "other_expenses",
+   "segment": "provident",
+   "basis": "na",
+   "window": "ytd",
+   "date": "2026-09-30",
+   "value": 4.321,
+   "doc": "he_1783730",
+   "page_he": 110,
+   "label": "הוצאות תפעוליות אחרות (עמודת גמל)",
+   "source": "table",
+   "note": "thousands -> millions; column 'גמל' (Ayalon Gemel began operating in July 2026; figures as printed)"
+  },
+  {
+   "metric": "profit_before_tax",
+   "segment": "provident",
+   "basis": "na",
+   "window": "ytd",
+   "date": "2026-09-30",
+   "value": -3.227,
+   "doc": "he_1783730",
+   "page_he": 110,
+   "label": "רווח (הפסד) לפני מסים על הכנסה (עמודת גמל)",
+   "source": "table",
+   "note": "thousands -> millions; column 'גמל' (Ayalon Gemel began operating in July 2026; figures as printed)"
+  },
+  {
+   "metric": "management_fees",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "ytd",
+   "date": "2025-09-30",
+   "value": 7.702,
+   "doc": "he_1783730",
+   "page_he": 111,
+   "label": "הכנסות מדמי ניהול",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "other_expenses",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "ytd",
+   "date": "2025-09-30",
+   "value": 5.295,
+   "doc": "he_1783730",
+   "page_he": 111,
+   "label": "הוצאות תפעוליות אחרות",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "profit_before_tax",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "ytd",
+   "date": "2025-09-30",
+   "value": 2.407,
+   "doc": "he_1783730",
+   "page_he": 111,
+   "label": "רווח לפני מסים על הכנסה",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "management_fees",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "q",
+   "date": "2026-09-30",
+   "value": 12.795,
+   "doc": "he_1783730",
+   "page_he": 112,
+   "label": "הכנסות מדמי ניהול",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "other_expenses",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "q",
+   "date": "2026-09-30",
+   "value": 12.002,
+   "doc": "he_1783730",
+   "page_he": 112,
+   "label": "הוצאות תפעוליות אחרות",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "profit_before_tax",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "q",
+   "date": "2026-09-30",
+   "value": 0.793,
+   "doc": "he_1783730",
+   "page_he": 112,
+   "label": "רווח (הפסד) לפני מסים על הכנסה",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "management_fees",
+   "segment": "provident",
+   "basis": "na",
+   "window": "q",
+   "date": "2026-09-30",
+   "value": 1.023,
+   "doc": "he_1783730",
+   "page_he": 112,
+   "label": "הכנסות מדמי ניהול (עמודת גמל)",
+   "source": "table",
+   "note": "thousands -> millions; column 'גמל' (Ayalon Gemel began operating in July 2026; figures as printed)"
+  },
+  {
+   "metric": "other_expenses",
+   "segment": "provident",
+   "basis": "na",
+   "window": "q",
+   "date": "2026-09-30",
+   "value": 3.528,
+   "doc": "he_1783730",
+   "page_he": 112,
+   "label": "הוצאות תפעוליות אחרות (עמודת גמל)",
+   "source": "table",
+   "note": "thousands -> millions; column 'גמל' (Ayalon Gemel began operating in July 2026; figures as printed)"
+  },
+  {
+   "metric": "profit_before_tax",
+   "segment": "provident",
+   "basis": "na",
+   "window": "q",
+   "date": "2026-09-30",
+   "value": -2.434,
+   "doc": "he_1783730",
+   "page_he": 112,
+   "label": "רווח (הפסד) לפני מסים על הכנסה (עמודת גמל)",
+   "source": "table",
+   "note": "thousands -> millions; column 'גמל' (Ayalon Gemel began operating in July 2026; figures as printed)"
+  },
+  {
+   "metric": "management_fees",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "q",
+   "date": "2025-09-30",
+   "value": 3.069,
+   "doc": "he_1783730",
+   "page_he": 113,
+   "label": "הכנסות מדמי ניהול",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "other_expenses",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "q",
+   "date": "2025-09-30",
+   "value": 2.764,
+   "doc": "he_1783730",
+   "page_he": 113,
+   "label": "הוצאות תפעוליות אחרות",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "profit_before_tax",
+   "segment": "investment_contracts",
+   "basis": "na",
+   "window": "q",
+   "date": "2025-09-30",
+   "value": 0.305,
+   "doc": "he_1783730",
+   "page_he": 113,
+   "label": "רווח לפני מסים על הכנסה",
+   "source": "table",
+   "note": "thousands -> millions"
+  },
+  {
+   "metric": "aum",
+   "segment": "provident",
+   "basis": "na",
+   "window": "instant",
+   "date": "2026-09-30",
+   "value": 2238,
+   "doc": "he_1783730",
+   "page_he": 24,
+   "label": "גמל (נכסים מנוהלים, במיליוני ש\"ח)",
+   "source": "chart",
+   "note": "Board-report chart segment label as printed (NIS millions); Ayalon Gemel began operating in July 2026. Chart legend order gemel / nostro / investment contracts / insurance contracts; segments sum to the printed total 22,867."
+  }
+ ],
+ "not_found": [
+  {
+   "metric": "management_fees",
+   "segment": "pension",
+   "why": "no pension fund activity"
+  },
+  {
+   "metric": "profit_before_tax",
+   "segment": "pension",
+   "why": "no pension fund activity"
+  },
+  {
+   "metric": "aum",
+   "segment": "pension",
+   "why": "no pension fund activity"
+  },
+  {
+   "metric": "selling_and_marketing_expenses",
+   "segment": "provident",
+   "why": "Ayalon Gemel began operating in July 2026; no selling/marketing split printed beyond 'other operating expenses' column"
+  },
+  {
+   "metric": "general_and_administrative_expenses",
+   "segment": "provident",
+   "why": "Ayalon Gemel began operating in July 2026; no G&A split printed beyond 'other operating expenses' column"
+  },
+  {
+   "metric": "management_fees / other_expenses / profit_before_tax",
+   "segment": "provident (2025 comparatives)",
+   "why": "Ayalon Gemel began operating in July 2026; the 2025 comparative segment tables print no gemel column"
+  },
+  {
+   "metric": "selling_and_marketing_expenses",
+   "segment": "investment_contracts",
+   "why": "not separated"
+  },
+  {
+   "metric": "general_and_administrative_expenses",
+   "segment": "investment_contracts",
+   "why": "not separated"
+  },
+  {
+   "metric": "aum",
+   "segment": "investment_contracts",
+   "why": "not separated in a managing-company table; the board report p24 chart prints yield-dependent investment contracts 7,584 only within the total AUM chart (not recorded as managing-company AUM)"
+  }
+ ]
+}

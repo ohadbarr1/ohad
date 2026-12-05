@@ -10,112 +10,21 @@ X-WR-TIMEZONE:Asia/Jerusalem
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:fox-analyst-2026Q3@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:אנליסט · דוח Q3'26 (אומדן)
+UID:fox-clal-2026FY@fox-research-il.web.app
+DTSTAMP:20261205T210108Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:כלל · דוח FY'26 (אומדן)
 DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
  ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
-  חלון 27.11.26 עד 30.11.26. לא מועד סטטוטורי. https://
- fox-research-il.web.app/company/analyst
-URL;VALUE=URI:https://fox-research-il.web.app/company/analyst
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fox-ayalon-2026Q3@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:איילון · דוח Q3'26 (אומדן)
-DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
- ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
-  חלון 23.11.26 עד 27.11.26. לא מועד סטטוטורי. https://
- fox-research-il.web.app/company/ayalon
-URL;VALUE=URI:https://fox-research-il.web.app/company/ayalon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fox-yelin-2026Q3@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:ילין לפידות · דוח Q3'26 (אומדן)
-DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
- ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
-  חלון 26.11.26 עד 27.11.26. לא מועד סטטוטורי. https://
- fox-research-il.web.app/company/yelin
-URL;VALUE=URI:https://fox-research-il.web.app/company/yelin
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fox-clal-2026Q3@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:כלל · דוח Q3'26 (אומדן)
-DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
- ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
-  חלון 25.11.26 עד 30.11.26. לא מועד סטטוטורי. https://
+  חלון 11.03.27 עד 29.03.27. לא מועד סטטוטורי. https://
  fox-research-il.web.app/company/clal
 URL;VALUE=URI:https://fox-research-il.web.app/company/clal
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fox-ibi-2026Q3@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:אי.בי.אי · דוח Q3'26 (אומדן)
-DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
- ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
-  חלון 26.11.26 עד 28.11.26. לא מועד סטטוטורי. https://
- fox-research-il.web.app/company/ibi
-URL;VALUE=URI:https://fox-research-il.web.app/company/ibi
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fox-hachshara-2026Q3@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:הכשרה · דוח Q3'26 (אומדן)
-DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
- ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
-  חלון 27.11.26 עד 30.11.26. לא מועד סטטוטורי. https://
- fox-research-il.web.app/company/hachshara
-URL;VALUE=URI:https://fox-research-il.web.app/company/hachshara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fox-more-2026Q3@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:מור · דוח Q3'26 (אומדן)
-DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
- ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
-  חלון 26.11.26 עד 30.11.26. לא מועד סטטוטורי. https://
- fox-research-il.web.app/company/more
-URL;VALUE=URI:https://fox-research-il.web.app/company/more
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fox-menora-2026Q3@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:מנורה מבטחים · דוח Q3'26 (אומדן)
-DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
- ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
-  חלון 28.11.26 עד 30.11.26. לא מועד סטטוטורי. https://
- fox-research-il.web.app/company/menora
-URL;VALUE=URI:https://fox-research-il.web.app/company/menora
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:fox-meitav-2026FY@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
+DTSTAMP:20261205T210108Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:מיטב · דוח FY'26 (אומדן)
@@ -128,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fox-altshuler-2026FY@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
+DTSTAMP:20261205T210108Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:אלטשולר שחם · דוח FY'26 (אומדן)
@@ -141,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fox-migdal-2026FY@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
+DTSTAMP:20261205T210108Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:מגדל · דוח FY'26 (אומדן)
@@ -154,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fox-more_gemel-2026FY@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
+DTSTAMP:20261205T210108Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:מור גמל ופנסיה · דוח FY'26 (אומדן)
@@ -166,8 +75,21 @@ URL;VALUE=URI:https://fox-research-il.web.app/company/more_gemel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fox-ibi-2026FY@fox-research-il.web.app
+DTSTAMP:20261205T210108Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:אי.בי.אי · דוח FY'26 (אומדן)
+DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
+ ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
+  חלון 22.03.27 עד 24.03.27. לא מועד סטטוטורי. https://
+ fox-research-il.web.app/company/ibi
+URL;VALUE=URI:https://fox-research-il.web.app/company/ibi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fox-harel-2026FY@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
+DTSTAMP:20261205T210108Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:הראל · דוח FY'26 (אומדן)
@@ -179,8 +101,21 @@ URL;VALUE=URI:https://fox-research-il.web.app/company/harel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fox-more-2026FY@fox-research-il.web.app
+DTSTAMP:20261205T210108Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:מור · דוח FY'26 (אומדן)
+DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
+ ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
+  חלון 24.03.27 עד 28.03.27. לא מועד סטטוטורי. https://
+ fox-research-il.web.app/company/more
+URL;VALUE=URI:https://fox-research-il.web.app/company/more
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fox-phoenix-2026FY@fox-research-il.web.app
-DTSTAMP:20261130T184527Z
+DTSTAMP:20261205T210108Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:הפניקס · דוח FY'26 (אומדן)
@@ -189,6 +124,71 @@ DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
   חלון 13.03.27 עד 28.03.27. לא מועד סטטוטורי. https://
  fox-research-il.web.app/company/phoenix
 URL;VALUE=URI:https://fox-research-il.web.app/company/phoenix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fox-analyst-2026FY@fox-research-il.web.app
+DTSTAMP:20261205T210108Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:אנליסט · דוח FY'26 (אומדן)
+DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
+ ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
+  חלון 19.03.27 עד 29.03.27. לא מועד סטטוטורי. https://
+ fox-research-il.web.app/company/analyst
+URL;VALUE=URI:https://fox-research-il.web.app/company/analyst
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fox-ayalon-2026FY@fox-research-il.web.app
+DTSTAMP:20261205T210108Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:איילון · דוח FY'26 (אומדן)
+DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
+ ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
+  חלון 18.03.27 עד 30.03.27. לא מועד סטטוטורי. https://
+ fox-research-il.web.app/company/ayalon
+URL;VALUE=URI:https://fox-research-il.web.app/company/ayalon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fox-yelin-2026FY@fox-research-il.web.app
+DTSTAMP:20261205T210108Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:ילין לפידות · דוח FY'26 (אומדן)
+DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
+ ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
+  חלון 27.03.27 עד 29.03.27. לא מועד סטטוטורי. https://
+ fox-research-il.web.app/company/yelin
+URL;VALUE=URI:https://fox-research-il.web.app/company/yelin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fox-menora-2026FY@fox-research-il.web.app
+DTSTAMP:20261205T210108Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:מנורה מבטחים · דוח FY'26 (אומדן)
+DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
+ ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
+  חלון 16.03.27 עד 01.04.27. לא מועד סטטוטורי. https://
+ fox-research-il.web.app/company/menora
+URL;VALUE=URI:https://fox-research-il.web.app/company/menora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fox-hachshara-2026FY@fox-research-il.web.app
+DTSTAMP:20261205T210108Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:הכשרה · דוח FY'26 (אומדן)
+DESCRIPTION:אומדן לפי 3 השנים האחרונות: חציון ה
+ ימים מסוף התקופה לפרסום במאיה\, אותו דוח\;
+  חלון 20.03.27 עד 01.04.27. לא מועד סטטוטורי. https://
+ fox-research-il.web.app/company/hachshara
+URL;VALUE=URI:https://fox-research-il.web.app/company/hachshara
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

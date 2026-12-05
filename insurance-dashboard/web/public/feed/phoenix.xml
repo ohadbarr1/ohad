@@ -5,11 +5,20 @@
 <link>https://fox-research-il.web.app/feed?co=phoenix</link>
 <description>כל שינוי בנתונים של הפניקס ב-fox, עם המקור של כל מספר.</description>
 <language>he</language>
-<lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0200</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0200</lastBuildDate>
 <ttl>360</ttl>
 <atom:link href="https://fox-research-il.web.app/feed/phoenix.xml" rel="self" type="application/rss+xml"/>
 <generator>fox pipeline/build_rss.py</generator>
 <image><url>https://fox-research-il.web.app/icons/icon-192.png</url><title>fox · הפניקס</title><link>https://fox-research-il.web.app/feed?co=phoenix</link></image>
+<item>
+<title>הפניקס · שבריריות: שחיקת דמי ניהול · פנסיה: תקין ← מעקב</title>
+<link>https://fox-research-il.web.app/fragility?c=phoenix&amp;s=fee</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/frag:phoenix:fee:2026Q3</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>מוניטור שבריריות</category>
+<category>הפניקס</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;שינוי YoY בתשואת דמי הניהול, נק׳ אחוז · פנסיה: −0.04 נק׳ אחוז (Q3'26), לעומת −0.03 (Q2'26)&lt;/p&gt;&lt;p&gt;מקור: מוניטור השבריריות של fox&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/fragility?c=phoenix&amp;amp;s=fee"&gt;https://fox-research-il.web.app/fragility?c=phoenix&amp;amp;s=fee&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
 <item>
 <title>הפניקס · הצגה מחדש: דוח רבעוני Q3'26 הציג מחדש תקופות קודמות</title>
 <link>https://fox-research-il.web.app/restatements?co=phoenix&amp;season=2026Q3</link>

@@ -497,6 +497,14 @@ def statements(comp):
             flipped = key in turned and rep_end is not None and rep_end < min(turned[key])
             return None if c is None else ((-c[1] if flipped else c[1]), c[2], c[3])
 
+        def restated_parts(key, pk, year, part):
+            """Flag 8 on a derived period: the part-year figure, or the year it was taken from, differs from its first print."""
+            prints = printed.get((key, pk), [])
+            first = min(prints, key=lambda c: c[0][1])[1] if prints else None
+            turn = key in turned and prints and min(prints, key=lambda c: c[0][1])[0][1] < min(turned[key])
+            changed = first is not None and abs(year[0] - (-first if turn else first)) > 1.5
+            return 8 if changed or part[3] & 8 else 0
+
         for key, by in cells.items():
             m = meta.get(key, {})
             if m.get("header") or m.get("eps") or m.get("shares") or NONFLOW.search(m.get("label", "")) or NONFLOW.search(key[0]):
@@ -506,11 +514,11 @@ def statements(comp):
                 n9 = by.get(p9)
                 if typ == "FY" and n9 and ("Q", date) not in by:
                     year = same_print(key, (typ, date), p9) or (fy[0], fy[1], fy[2])  # the year as printed by the nine months' own report
-                    by[("Q", date)] = (round(year[0] - n9[0], 3), year[1], year[2], 1, ("D", "FY-9M", (typ, date, year[0], year[2]), ("9M", p9[1], n9[0], n9[2])))
+                    by[("Q", date)] = (round(year[0] - n9[0], 3), year[1], year[2], 1 | restated_parts(key, (typ, date), year, n9), ("D", "FY-9M", (typ, date, year[0], year[2]), ("9M", p9[1], n9[0], n9[2])))
                 h1 = by.get(ph)
                 if typ == "FY" and h1 and ("H", date) not in by:  # the second half, likewise: the year less the first half
                     year = same_print(key, (typ, date), ph) or (fy[0], fy[1], fy[2])
-                    by[("H", date)] = (round(year[0] - h1[0], 3), year[1], year[2], 1, ("D", "FY-H1", (typ, date, year[0], year[2]), ("H", ph[1], h1[0], h1[2])))
+                    by[("H", date)] = (round(year[0] - h1[0], 3), year[1], year[2], 1 | restated_parts(key, (typ, date), year, h1), ("D", "FY-H1", (typ, date, year[0], year[2]), ("H", ph[1], h1[0], h1[2])))
     return out
 
 

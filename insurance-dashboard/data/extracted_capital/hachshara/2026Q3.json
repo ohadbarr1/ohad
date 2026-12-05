@@ -1,0 +1,16 @@
+{
+ "company": "hachshara",
+ "period": "2026Q3",
+ "report_id": 1785624,
+ "entity": "הכשרה חברה לביטוח בע\"מ",
+ "unit": "NIS millions",
+ "purpose": "distributions by the insurer subsidiary declared after its 30.6.2026 solvency report was published (the report already deducts those declared before)",
+ "facts": [],
+ "not_found": [
+  {
+   "metric": "insurer_dividend_after_solvency_report",
+   "segment": "insurer",
+   "why": "the Q3'26 report (board report section 8, solvency report p126 and the subsequent-events note) prints no dividend by the insurer declared after the solvency report's publication; the solvency report states no effect of capital actions between calculation and publication (p126)"
+  }
+ ]
+}

@@ -594,8 +594,14 @@ def example(I):
     L = I.lens
     g = next(i for i, x in enumerate(L["groups"]) if x["id"] == "more")
     rows = {r["q"]: r for r in L["rows"] if r["g"] == g and r["s"] == "pen"}
-    # More's latest reported quarter (the lens runs ahead of More during a season: Q3'26 opened before More reported)
-    q = next(x for x in reversed(L["quarters"]) if (rows.get(x) or {}).get("rep"))
+    # the claim quotes one quarter's figures (164% and −1.99): it is checked on that quarter, and the note states what More reported since
+    q = "Q2-2026"
+    latest = next(x for x in reversed(L["quarters"]) if (rows.get(x) or {}).get("rep"))
+    since = ""
+    if latest != q:
+        lr = rows[latest]
+        since = (f". מאז, ב-{latest[:2]}'{latest[-2:]}: יחס {(lr['rep']['sm'] + lr['rep']['ga']) / lr['rep']['fees'] * 100:.0f}% "
+                 f"ורווח {fm(lr['rep']['op'] * 4 / (lr['reg']['avg'] / 1000), 2)} מיליון ש\"ח למיליארד")
     r = rows[q]
     rp = r["rep"]
     qn = f"{q[:2]}'{q[-2:]}"
@@ -618,7 +624,7 @@ def example(I):
             "aum": r6(r["reg"]["avg"]), "first": {"q": f"{first[:2]}'{first[-2:]}", "ci": f0["ci"], "aum": f0["reg"]["avg"]},
             "pg_ci": pg.get("ci"), "pg_ppb": pg.get("ppb"),
             "roe": r6(more["nodes"]["roe"]["v"]),
-            "note": "מאומת בנתונים: הדוגמה היא קרן הפנסיה של מור, לא החברה כולה; פנסיה וגמל יחד ביחס של כ-87% ורווחיים, והחברה כולה ב-ROE של כ-43%. קרן צעירה שצמחה פי 12 בנכסים מ-Q1'23 והיחס ירד מ-671%"}
+            "note": "מאומת בנתונים: הדוגמה היא קרן הפנסיה של מור, לא החברה כולה; פנסיה וגמל יחד ביחס של כ-87% ורווחיים, והחברה כולה ב-ROE של כ-43%. קרן צעירה שצמחה פי 12 בנכסים מ-Q1'23 והיחס ירד מ-671%" + since}
 
 
 # ---------------------------------------------------------------- the whole screen

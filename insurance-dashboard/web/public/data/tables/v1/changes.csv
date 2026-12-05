@@ -1,4 +1,1322 @@
 ﻿build_date,table,change,entity_id,entity_name,dim_id,dim_label,metric_id,metric_label,period,period_label,old_value,new_value,unit
+2026-12-05,kpi,added,analyst,אנליסט,xbrl,קבוצה,cfo,תזרים מפעילות שוטפת,2026Q3,Q3'26,,16.377,₪m
+2026-12-05,kpi,added,analyst,אנליסט,xbrl,קבוצה,eps,רווח בסיסי למניה,2026Q3,Q3'26,,2.59,₪
+2026-12-05,kpi,added,analyst,אנליסט,xbrl,קבוצה,oci,רווח כולל לבעלי המניות,2026Q3,Q3'26,,32.647,₪m
+2026-12-05,kpi,added,analyst,אנליסט,xbrl,קבוצה,pretax,רווח לפני מס,2026Q3,Q3'26,,54.967,₪m
+2026-12-05,kpi,added,analyst,אנליסט,xbrl,קבוצה,profit,רווח נקי לבעלי המניות,2026Q3,Q3'26,,32.647,₪m
+2026-12-05,kpi,added,analyst,אנליסט,xbrl,קבוצה,revenue,הכנסות (תג XBRL Revenue),2026Q3,Q3'26,,173.496,₪m
+2026-12-05,kpi,added,ibi,אי.בי.אי,xbrl,קבוצה,cfo,תזרים מפעילות שוטפת,2026Q3,Q3'26,,34.233,₪m
+2026-12-05,kpi,added,ibi,אי.בי.אי,xbrl,קבוצה,eps,רווח בסיסי למניה,2026Q3,Q3'26,,3.31,₪
+2026-12-05,kpi,added,ibi,אי.בי.אי,xbrl,קבוצה,oci,רווח כולל לבעלי המניות,2026Q3,Q3'26,,46.89,₪m
+2026-12-05,kpi,added,ibi,אי.בי.אי,xbrl,קבוצה,pretax,רווח לפני מס,2026Q3,Q3'26,,111.324,₪m
+2026-12-05,kpi,added,ibi,אי.בי.אי,xbrl,קבוצה,profit,רווח נקי לבעלי המניות,2026Q3,Q3'26,,46.87,₪m
+2026-12-05,kpi,added,ibi,אי.בי.אי,xbrl,קבוצה,revenue,הכנסות (תג XBRL Revenue),2026Q3,Q3'26,,426.284,₪m
+2026-12-05,kpi,added,more_gemel,מור גמל ופנסיה,xbrl,קבוצה,cfo,תזרים מפעילות שוטפת,2026Q3,Q3'26,,97.429,₪m
+2026-12-05,kpi,added,more_gemel,מור גמל ופנסיה,xbrl,קבוצה,eps,רווח בסיסי למניה,2026Q3,Q3'26,,0.22,₪
+2026-12-05,kpi,added,more_gemel,מור גמל ופנסיה,xbrl,קבוצה,oci,רווח כולל לבעלי המניות,2026Q3,Q3'26,,28.103,₪m
+2026-12-05,kpi,added,more_gemel,מור גמל ופנסיה,xbrl,קבוצה,pretax,רווח לפני מס,2026Q3,Q3'26,,44.712,₪m
+2026-12-05,kpi,added,more_gemel,מור גמל ופנסיה,xbrl,קבוצה,profit,רווח נקי לבעלי המניות,2026Q3,Q3'26,,28.103,₪m
+2026-12-05,kpi,added,more_gemel,מור גמל ופנסיה,xbrl,קבוצה,revenue,הכנסות (תג XBRL Revenue),2026Q3,Q3'26,,212.627,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,group|entity,קבוצה · החברה המנהלת,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,90.74,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,group|entity,קבוצה · החברה המנהלת,expenses,הוצאות,2026Q3,Q3'26,,173.919,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,group|entity,קבוצה · החברה המנהלת,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,191.662,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,group|entity,קבוצה · החברה המנהלת,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,19.07,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,group|entity,קבוצה · החברה המנהלת,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,36.552,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,aum,נכסים מנוהלים,2025Q3,Q3'25,,167537.759,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,aum,נכסים מנוהלים,2026Q3,Q3'26,,144140.336,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,80.19,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,78.36,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,expenses,הוצאות,2025Q3,Q3'25,,179.709,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,expenses,הוצאות,2026Q3,Q3'26,,146.98,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,224.103,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,187.575,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,ga,הנהלה וכלליות,2025Q3,Q3'25,,93.66,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,ga,הנהלה וכלליות,2026Q3,Q3'26,,79.495,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,ga_pct,הנהלה וכלליות ÷ הכנסות,2025Q3,Q3'25,,41.79,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,ga_pct,הנהלה וכלליות ÷ הכנסות,2026Q3,Q3'26,,42.38,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,19.81,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,21.64,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,44.394,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,40.595,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,sm,שיווק ומכירה,2025Q3,Q3'25,,78.391,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,sm,שיווק ומכירה,2026Q3,Q3'26,,60.907,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,sm_pct,שיווק ומכירה ÷ הכנסות,2025Q3,Q3'25,,34.98,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,sm_pct,שיווק ומכירה ÷ הכנסות,2026Q3,Q3'26,,32.47,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,27.737,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,26.967,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension|pension,פנסיה · קרנות פנסיה,sm,שיווק ומכירה,2025Q3,Q3'25,,5.381,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension|pension,פנסיה · קרנות פנסיה,sm,שיווק ומכירה,2026Q3,Q3'26,,5.316,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension|pension,פנסיה · קרנות פנסיה,sm_pct,שיווק ומכירה ÷ הכנסות,2025Q3,Q3'25,,19.4,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,pension|pension,פנסיה · קרנות פנסיה,sm_pct,שיווק ומכירה ÷ הכנסות,2026Q3,Q3'26,,19.71,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,196.366,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,160.608,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,provident|provident,גמל · קופות גמל,sm,שיווק ומכירה,2025Q3,Q3'25,,73.01,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,provident|provident,גמל · קופות גמל,sm,שיווק ומכירה,2026Q3,Q3'26,,55.591,₪m
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,provident|provident,גמל · קופות גמל,sm_pct,שיווק ומכירה ÷ הכנסות,2025Q3,Q3'25,,37.18,%
+2026-12-01,savings_q,added,altshuler,אלטשולר שחם,provident|provident,גמל · קופות גמל,sm_pct,שיווק ומכירה ÷ הכנסות,2026Q3,Q3'26,,34.61,%
+2026-12-01,savings_q,added,analyst,אנליסט,group|entity,קבוצה · החברה המנהלת,expenses,הוצאות,2026Q3,Q3'26,,115.958,₪m
+2026-12-01,savings_q,added,analyst,אנליסט,group|entity,קבוצה · החברה המנהלת,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,46.936,₪m
+2026-12-01,savings_q,added,analyst,אנליסט,group|entity,קבוצה · החברה המנהלת,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,54.967,₪m
+2026-12-01,savings_q,added,analyst,אנליסט,provident|provident,גמל · קופות גמל,aum,נכסים מנוהלים,2025Q3,Q3'25,,76266,₪m
+2026-12-01,savings_q,added,analyst,אנליסט,provident|provident,גמל · קופות גמל,aum,נכסים מנוהלים,2026Q3,Q3'26,,92152,₪m
+2026-12-01,savings_q,added,analyst,אנליסט,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,135.815,₪m
+2026-12-01,savings_q,added,ayalon,איילון,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,90.06,%
+2026-12-01,savings_q,added,ayalon,איילון,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,93.8,%
+2026-12-01,savings_q,added,ayalon,איילון,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2025Q3,Q3'25,,2.764,₪m
+2026-12-01,savings_q,added,ayalon,איילון,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2026Q3,Q3'26,,12.002,₪m
+2026-12-01,savings_q,added,ayalon,איילון,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,3.069,₪m
+2026-12-01,savings_q,added,ayalon,איילון,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,12.795,₪m
+2026-12-01,savings_q,added,ayalon,איילון,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,9.94,%
+2026-12-01,savings_q,added,ayalon,איילון,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,6.2,%
+2026-12-01,savings_q,added,ayalon,איילון,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,0.305,₪m
+2026-12-01,savings_q,added,ayalon,איילון,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,0.793,₪m
+2026-12-01,savings_q,added,ayalon,איילון,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,344.87,%
+2026-12-01,savings_q,added,ayalon,איילון,provident|provident,גמל · קופות גמל,expenses,הוצאות,2026Q3,Q3'26,,3.528,₪m
+2026-12-01,savings_q,added,ayalon,איילון,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,1.023,₪m
+2026-12-01,savings_q,added,ayalon,איילון,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,-237.93,%
+2026-12-01,savings_q,added,ayalon,איילון,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,-2.434,₪m
+2026-12-01,savings_q,added,clal,כלל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,120,%
+2026-12-01,savings_q,added,clal,כלל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,132.26,%
+2026-12-01,savings_q,added,clal,כלל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2025Q3,Q3'25,,30,₪m
+2026-12-01,savings_q,added,clal,כלל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2026Q3,Q3'26,,41,₪m
+2026-12-01,savings_q,added,clal,כלל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,25,₪m
+2026-12-01,savings_q,added,clal,כלל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,31,₪m
+2026-12-01,savings_q,added,clal,כלל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,-20,%
+2026-12-01,savings_q,added,clal,כלל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,-32.26,%
+2026-12-01,savings_q,added,clal,כלל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,-5,₪m
+2026-12-01,savings_q,added,clal,כלל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,-10,₪m
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,aum,נכסים מנוהלים,2026Q3,Q3'26,,212000,₪m
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,deposits,דמי גמולים,2025Q3,Q3'25,,2902,₪m
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,deposits,דמי גמולים,2026Q3,Q3'26,,3210,₪m
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,88.5,%
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,85.6,%
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2025Q3,Q3'25,,100,₪m
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2026Q3,Q3'26,,107,₪m
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,113,₪m
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,125,₪m
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,14.16,%
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,14.4,%
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,16,₪m
+2026-12-01,savings_q,added,clal,כלל,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,18,₪m
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,deposits,דמי גמולים,2025Q3,Q3'25,,1112,₪m
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,deposits,דמי גמולים,2026Q3,Q3'26,,1564,₪m
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,101.3,%
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,95.88,%
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,expenses,הוצאות,2025Q3,Q3'25,,78,₪m
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,expenses,הוצאות,2026Q3,Q3'26,,93,₪m
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,77,₪m
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,97,₪m
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,-2.6,%
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,4.12,%
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,-2,₪m
+2026-12-01,savings_q,added,clal,כלל,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,4,₪m
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,aum,נכסים מנוהלים,2025Q3,Q3'25,,25250.3,₪m
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,aum,נכסים מנוהלים,2026Q3,Q3'26,,29778.2,₪m
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,deposits,דמי גמולים,2025Q3,Q3'25,,1560.931,₪m
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,deposits,דמי גמולים,2026Q3,Q3'26,,1223.095,₪m
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,80.46,%
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,76.2,%
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2025Q3,Q3'25,,44.903,₪m
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2026Q3,Q3'26,,48.27,₪m
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,55.81,₪m
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,63.344,₪m
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,19.54,%
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,23.8,%
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,10.907,₪m
+2026-12-01,savings_q,added,hachshara,הכשרה,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,15.074,₪m
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,deposits,דמי גמולים,2025Q3,Q3'25,,846,₪m
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,deposits,דמי גמולים,2026Q3,Q3'26,,1228,₪m
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,85.71,%
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,81.25,%
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2025Q3,Q3'25,,36,₪m
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2026Q3,Q3'26,,39,₪m
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,42,₪m
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,48,₪m
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,14.29,%
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,18.75,%
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,6,₪m
+2026-12-01,savings_q,added,harel,הראל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,9,₪m
+2026-12-01,savings_q,added,harel,הראל,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,77.42,%
+2026-12-01,savings_q,added,harel,הראל,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,77.03,%
+2026-12-01,savings_q,added,harel,הראל,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,expenses,הוצאות,2025Q3,Q3'25,,192,₪m
+2026-12-01,savings_q,added,harel,הראל,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,expenses,הוצאות,2026Q3,Q3'26,,228,₪m
+2026-12-01,savings_q,added,harel,הראל,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,296,₪m
+2026-12-01,savings_q,added,harel,הראל,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,20.56,%
+2026-12-01,savings_q,added,harel,הראל,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,19.93,%
+2026-12-01,savings_q,added,harel,הראל,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,51,₪m
+2026-12-01,savings_q,added,harel,הראל,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,59,₪m
+2026-12-01,savings_q,added,harel,הראל,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,75.68,%
+2026-12-01,savings_q,added,harel,הראל,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,73.01,%
+2026-12-01,savings_q,added,harel,הראל,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2025Q3,Q3'25,,112,₪m
+2026-12-01,savings_q,added,harel,הראל,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2026Q3,Q3'26,,119,₪m
+2026-12-01,savings_q,added,harel,הראל,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,148,₪m
+2026-12-01,savings_q,added,harel,הראל,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,163,₪m
+2026-12-01,savings_q,added,harel,הראל,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,21.62,%
+2026-12-01,savings_q,added,harel,הראל,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,22.7,%
+2026-12-01,savings_q,added,harel,הראל,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,32,₪m
+2026-12-01,savings_q,added,harel,הראל,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,37,₪m
+2026-12-01,savings_q,added,harel,הראל,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,80,%
+2026-12-01,savings_q,added,harel,הראל,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,81.95,%
+2026-12-01,savings_q,added,harel,הראל,provident|provident,גמל · קופות גמל,expenses,הוצאות,2025Q3,Q3'25,,80,₪m
+2026-12-01,savings_q,added,harel,הראל,provident|provident,גמל · קופות גמל,expenses,הוצאות,2026Q3,Q3'26,,109,₪m
+2026-12-01,savings_q,added,harel,הראל,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,100,₪m
+2026-12-01,savings_q,added,harel,הראל,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,133,₪m
+2026-12-01,savings_q,added,harel,הראל,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,19,%
+2026-12-01,savings_q,added,harel,הראל,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,16.54,%
+2026-12-01,savings_q,added,harel,הראל,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,19,₪m
+2026-12-01,savings_q,added,harel,הראל,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,22,₪m
+2026-12-01,savings_q,added,meitav,מיטב,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,aum,נכסים מנוהלים,2025Q3,Q3'25,,191100,₪m
+2026-12-01,savings_q,added,meitav,מיטב,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,aum,נכסים מנוהלים,2026Q3,Q3'26,,255000,₪m
+2026-12-01,savings_q,added,meitav,מיטב,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,285,₪m
+2026-12-01,savings_q,added,meitav,מיטב,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,33.01,%
+2026-12-01,savings_q,added,meitav,מיטב,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,34.74,%
+2026-12-01,savings_q,added,meitav,מיטב,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,68,₪m
+2026-12-01,savings_q,added,meitav,מיטב,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,99,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,deposits,דמי גמולים,2025Q3,Q3'25,,354.496,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,deposits,דמי גמולים,2026Q3,Q3'26,,704.91,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,90.69,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,77.02,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2025Q3,Q3'25,,11.159,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2026Q3,Q3'26,,12.346,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,12.304,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,16.03,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,9.31,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,22.95,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,1.145,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,3.679,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,61.42,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,59.85,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2025Q3,Q3'25,,132.627,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2026Q3,Q3'26,,146.979,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,215.949,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,245.593,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,40.95,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,40.2,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,88.43,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,98.722,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,73.12,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,68.62,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,provident|provident,גמל · קופות גמל,expenses,הוצאות,2025Q3,Q3'25,,44.093,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,provident|provident,גמל · קופות גמל,expenses,הוצאות,2026Q3,Q3'26,,49.957,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,60.306,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,72.799,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,31.03,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,28.56,%
+2026-12-01,savings_q,added,menora,מנורה מבטחים,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,18.713,₪m
+2026-12-01,savings_q,added,menora,מנורה מבטחים,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,20.788,₪m
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,deposits,דמי גמולים,2025Q3,Q3'25,,1636,₪m
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,deposits,דמי גמולים,2025FY,FY'25,,4782,₪m
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,deposits,דמי גמולים,2026Q3,Q3'26,,1621,₪m
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,50,%
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,114.29,%
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2025Q3,Q3'25,,12,₪m
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,expenses,הוצאות,2026Q3,Q3'26,,16,₪m
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,24,₪m
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,14,₪m
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,50,%
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,-28.57,%
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,12,₪m
+2026-12-01,savings_q,added,migdal,מגדל,investment_contracts|investment_contracts,פוליסות חיסכון (חוזי השקעה) · חוזי השקעה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,-4,₪m
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,aum,נכסים מנוהלים,2025Q4,Q4'25,,197000,₪m
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,aum,נכסים מנוהלים,2026Q3,Q3'26,,228000,₪m
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,deposits,דמי גמולים,2026Q3,Q3'26,,4039,₪m
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,90.08,%
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,85.62,%
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2025Q3,Q3'25,,118,₪m
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2026Q3,Q3'26,,131,₪m
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,131,₪m
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,153,₪m
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,12.21,%
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,16.34,%
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,16,₪m
+2026-12-01,savings_q,added,migdal,מגדל,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,25,₪m
+2026-12-01,savings_q,added,migdal,מגדל,provident|provident,גמל · קופות גמל,aum,נכסים מנוהלים,2025Q4,Q4'25,,46900,₪m
+2026-12-01,savings_q,added,migdal,מגדל,provident|provident,גמל · קופות גמל,aum,נכסים מנוהלים,2026Q3,Q3'26,,59500,₪m
+2026-12-01,savings_q,added,migdal,מגדל,provident|provident,גמל · קופות גמל,deposits,דמי גמולים,2026Q3,Q3'26,,1510,₪m
+2026-12-01,savings_q,added,migdal,מגדל,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,100,%
+2026-12-01,savings_q,added,migdal,מגדל,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,90.41,%
+2026-12-01,savings_q,added,migdal,מגדל,provident|provident,גמל · קופות גמל,expenses,הוצאות,2025Q3,Q3'25,,54,₪m
+2026-12-01,savings_q,added,migdal,מגדל,provident|provident,גמל · קופות גמל,expenses,הוצאות,2026Q3,Q3'26,,66,₪m
+2026-12-01,savings_q,added,migdal,מגדל,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,54,₪m
+2026-12-01,savings_q,added,migdal,מגדל,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,73,₪m
+2026-12-01,savings_q,added,migdal,מגדל,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,9.59,%
+2026-12-01,savings_q,added,migdal,מגדל,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,7,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,aum,נכסים מנוהלים,2026Q3,Q3'26,,141604.784,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,83.35,%
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,79.37,%
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,expenses,הוצאות,2025Q3,Q3'25,,141.188,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,expenses,הוצאות,2026Q3,Q3'26,,167.915,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,169.397,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,211.564,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,ga,הנהלה וכלליות,2025Q3,Q3'25,,52.788,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,ga,הנהלה וכלליות,2026Q3,Q3'26,,53.88,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,ga_pct,הנהלה וכלליות ÷ הכנסות,2025Q3,Q3'25,,31.16,%
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,ga_pct,הנהלה וכלליות ÷ הכנסות,2026Q3,Q3'26,,25.47,%
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,18.44,%
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,21.13,%
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,31.234,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,44.712,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,sm,שיווק ומכירה,2025Q3,Q3'25,,86.492,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,sm,שיווק ומכירה,2026Q3,Q3'26,,109.499,₪m
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,sm_pct,שיווק ומכירה ÷ הכנסות,2025Q3,Q3'25,,51.06,%
+2026-12-01,savings_q,added,more,מור,group|combined,קבוצה · מאוחד למגזר,sm_pct,שיווק ומכירה ÷ הכנסות,2026Q3,Q3'26,,51.76,%
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,aum,נכסים מנוהלים,2026Q3,Q3'26,,141604.784,₪m
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,83.35,%
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,79.37,%
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,expenses,הוצאות,2025Q3,Q3'25,,141.188,₪m
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,expenses,הוצאות,2026Q3,Q3'26,,167.915,₪m
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,169.397,₪m
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,211.564,₪m
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,ga,הנהלה וכלליות,2025Q3,Q3'25,,52.788,₪m
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,ga,הנהלה וכלליות,2026Q3,Q3'26,,53.88,₪m
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,ga_pct,הנהלה וכלליות ÷ הכנסות,2025Q3,Q3'25,,31.16,%
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,ga_pct,הנהלה וכלליות ÷ הכנסות,2026Q3,Q3'26,,25.47,%
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,18.44,%
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,21.13,%
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,31.234,₪m
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,44.712,₪m
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,sm,שיווק ומכירה,2025Q3,Q3'25,,86.492,₪m
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,sm,שיווק ומכירה,2026Q3,Q3'26,,109.499,₪m
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,sm_pct,שיווק ומכירה ÷ הכנסות,2025Q3,Q3'25,,51.06,%
+2026-12-01,savings_q,added,more,מור,group|entity,קבוצה · החברה המנהלת,sm_pct,שיווק ומכירה ÷ הכנסות,2026Q3,Q3'26,,51.76,%
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,aum,נכסים מנוהלים,2026Q3,Q3'26,,23217,₪m
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,173.01,%
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,118.06,%
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2025Q3,Q3'25,,19.348,₪m
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2026Q3,Q3'26,,20.577,₪m
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,11.183,₪m
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,17.429,₪m
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,ga,הנהלה וכלליות,2025Q3,Q3'25,,16.11,₪m
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,ga,הנהלה וכלליות,2026Q3,Q3'26,,15.384,₪m
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,ga_pct,הנהלה וכלליות ÷ הכנסות,2025Q3,Q3'25,,144.06,%
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,ga_pct,הנהלה וכלליות ÷ הכנסות,2026Q3,Q3'26,,88.27,%
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,-73.01,%
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,-18.06,%
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,-8.165,₪m
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,-3.148,₪m
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,sm,שיווק ומכירה,2025Q3,Q3'25,,2.858,₪m
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,sm,שיווק ומכירה,2026Q3,Q3'26,,4.043,₪m
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,sm_pct,שיווק ומכירה ÷ הכנסות,2025Q3,Q3'25,,25.56,%
+2026-12-01,savings_q,added,more,מור,pension|pension,פנסיה · קרנות פנסיה,sm_pct,שיווק ומכירה ÷ הכנסות,2026Q3,Q3'26,,23.2,%
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,aum,נכסים מנוהלים,2026Q3,Q3'26,,118388,₪m
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,76.98,%
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,75.86,%
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,expenses,הוצאות,2025Q3,Q3'25,,121.793,₪m
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,expenses,הוצאות,2026Q3,Q3'26,,147.262,₪m
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,158.214,₪m
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,194.135,₪m
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,ga,הנהלה וכלליות,2025Q3,Q3'25,,36.663,₪m
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,ga,הנהלה וכלליות,2026Q3,Q3'26,,38.478,₪m
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,ga_pct,הנהלה וכלליות ÷ הכנסות,2025Q3,Q3'25,,23.17,%
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,ga_pct,הנהלה וכלליות ÷ הכנסות,2026Q3,Q3'26,,19.82,%
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,23.02,%
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,24.14,%
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,36.421,₪m
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,46.873,₪m
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,sm,שיווק ומכירה,2025Q3,Q3'25,,83.634,₪m
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,sm,שיווק ומכירה,2026Q3,Q3'26,,105.456,₪m
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,sm_pct,שיווק ומכירה ÷ הכנסות,2025Q3,Q3'25,,52.86,%
+2026-12-01,savings_q,added,more,מור,provident|provident,גמל · קופות גמל,sm_pct,שיווק ומכירה ÷ הכנסות,2026Q3,Q3'26,,54.32,%
+2026-12-01,savings_q,added,phoenix,הפניקס,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,79.39,%
+2026-12-01,savings_q,added,phoenix,הפניקס,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,81.95,%
+2026-12-01,savings_q,added,phoenix,הפניקס,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,expenses,הוצאות,2025Q3,Q3'25,,192.055,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,expenses,הוצאות,2026Q3,Q3'26,,232.989,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,241.903,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,284.304,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,18.07,%
+2026-12-01,savings_q,added,phoenix,הפניקס,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,9.8,%
+2026-12-01,savings_q,added,phoenix,הפניקס,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,43.716,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,pension_provident|combined,פנסיה וגמל · מאוחד למגזר,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,27.875,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,81.98,%
+2026-12-01,savings_q,added,phoenix,הפניקס,pension|pension,פנסיה · קרנות פנסיה,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,84.29,%
+2026-12-01,savings_q,added,phoenix,הפניקס,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2025Q3,Q3'25,,85.647,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,pension|pension,פנסיה · קרנות פנסיה,expenses,הוצאות,2026Q3,Q3'26,,97.158,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,104.471,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,pension|pension,פנסיה · קרנות פנסיה,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,115.273,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,15.79,%
+2026-12-01,savings_q,added,phoenix,הפניקס,pension|pension,פנסיה · קרנות פנסיה,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,12.93,%
+2026-12-01,savings_q,added,phoenix,הפניקס,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,16.491,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,pension|pension,פנסיה · קרנות פנסיה,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,14.906,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2025Q3,Q3'25,,77.43,%
+2026-12-01,savings_q,added,phoenix,הפניקס,provident|provident,גמל · קופות גמל,exp_ratio,הוצאות ÷ הכנסות מדמי ניהול,2026Q3,Q3'26,,80.36,%
+2026-12-01,savings_q,added,phoenix,הפניקס,provident|provident,גמל · קופות גמל,expenses,הוצאות,2025Q3,Q3'25,,106.408,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,provident|provident,גמל · קופות גמל,expenses,הוצאות,2026Q3,Q3'26,,135.831,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,137.432,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,169.031,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2025Q3,Q3'25,,19.81,%
+2026-12-01,savings_q,added,phoenix,הפניקס,provident|provident,גמל · קופות גמל,margin,שיעור רווח (רווח ÷ הכנסות),2026Q3,Q3'26,,7.67,%
+2026-12-01,savings_q,added,phoenix,הפניקס,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,27.225,₪m
+2026-12-01,savings_q,added,phoenix,הפניקס,provident|provident,גמל · קופות גמל,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,12.969,₪m
+2026-12-01,savings_q,added,yelin,ילין לפידות,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2025Q3,Q3'25,,141.05,₪m
+2026-12-01,savings_q,added,yelin,ילין לפידות,provident|provident,גמל · קופות גמל,fees,הכנסות מדמי ניהול,2026Q3,Q3'26,,129.304,₪m
+2026-12-01,savings_q,added,yelin,ילין לפידות,yelin_total|entity,סה״כ · החברה המנהלת,aum,נכסים מנוהלים,2026Q3,Q3'26,,164900,₪m
+2026-12-01,savings_q,added,yelin,ילין לפידות,yelin_total|entity,סה״כ · החברה המנהלת,expenses,הוצאות,2025Q3,Q3'25,,132.99,₪m
+2026-12-01,savings_q,added,yelin,ילין לפידות,yelin_total|entity,סה״כ · החברה המנהלת,expenses,הוצאות,2026Q3,Q3'26,,136.02,₪m
+2026-12-01,savings_q,added,yelin,ילין לפידות,yelin_total|entity,סה״כ · החברה המנהלת,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2025Q3,Q3'25,,98.623,₪m
+2026-12-01,savings_q,added,yelin,ילין לפידות,yelin_total|entity,סה״כ · החברה המנהלת,profit,"רווח לפני מס (כפי שהודפס: אחרי רווחי השקעות, מימון והוצאות אחרות)",2026Q3,Q3'26,,96.539,₪m
+2026-11-30,ifrs17,changed,ayalon,איילון,life_investment_contracts|na,פוליסות חיסכון (חוזי השקעה),new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q3,Q3'25,11.106,11.615,₪m
+2026-11-30,ifrs17,changed,menora,מנורה מבטחים,group|net,group · נטו,insurance_service_result,תוצאות שירותי ביטוח,2025Q3,Q3'25,423.188,418.476,₪m
+2026-11-30,ifrs17,changed,menora,מנורה מבטחים,group|net,group · נטו,insurance_service_result,תוצאות שירותי ביטוח,2025Q4,Q4'25,390.773,403.978,₪m
+2026-11-30,ifrs17,changed,menora,מנורה מבטחים,pc|net,pc · נטו,insurance_service_result,תוצאות שירותי ביטוח,2025Q3,Q3'25,195.38,190.668,₪m
+2026-11-30,ifrs17,changed,menora,מנורה מבטחים,pc|net,pc · נטו,insurance_service_result,תוצאות שירותי ביטוח,2025Q4,Q4'25,157.617,170.822,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group_growth_products|gross,קבוצה: מוצרי צמיחה · ברוטו,csm_release,CSM: שחרור לרווח,2025Q3,Q3'25,,-25,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group_growth_products|gross,קבוצה: מוצרי צמיחה · ברוטו,csm_release,CSM: שחרור לרווח,2025Q4,Q4'25,,-24,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group_growth_products|gross,קבוצה: מוצרי צמיחה · ברוטו,csm_release,CSM: שחרור לרווח,2025FY,FY'25,,-87,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group_growth_products|gross,קבוצה: מוצרי צמיחה · ברוטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,-27,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group_run_off|gross,קבוצה: ראן-אוף · ברוטו,csm_release,CSM: שחרור לרווח,2025Q3,Q3'25,,-22,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group_run_off|gross,קבוצה: ראן-אוף · ברוטו,csm_release,CSM: שחרור לרווח,2025Q4,Q4'25,,-20,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group_run_off|gross,קבוצה: ראן-אוף · ברוטו,csm_release,CSM: שחרור לרווח,2025FY,FY'25,,-84,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group_run_off|gross,קבוצה: ראן-אוף · ברוטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,-24,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_changes_in_estimates,CSM: שינויי אומדן,2025Q3,Q3'25,,-64,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_changes_in_estimates,CSM: שינויי אומדן,2025Q4,Q4'25,,-126,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_changes_in_estimates,CSM: שינויי אומדן,2025FY,FY'25,,-35,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_changes_in_estimates,CSM: שינויי אומדן,2026Q3,Q3'26,,8,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,1502,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,1600,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_interest_accretion,CSM: צבירת ריבית,2025Q3,Q3'25,,14,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_interest_accretion,CSM: צבירת ריבית,2025Q4,Q4'25,,13,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_interest_accretion,CSM: צבירת ריבית,2025FY,FY'25,,50,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_interest_accretion,CSM: צבירת ריבית,2026Q3,Q3'26,,14,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_new_business,CSM: עסק חדש,2025Q3,Q3'25,,62,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_new_business,CSM: עסק חדש,2025Q4,Q4'25,,101,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_new_business,CSM: עסק חדש,2025FY,FY'25,,210,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_new_business,CSM: עסק חדש,2026Q3,Q3'26,,51,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_release,CSM: שחרור לרווח,2025Q3,Q3'25,,46.424,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_release,CSM: שחרור לרווח,2025Q4,Q4'25,,44.349,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|gross,group · ברוטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,50.994,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|na,group,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,1231.375,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|na,group,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,123.434,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|net,group · נטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,1095,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|net,group · נטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,1152,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|net,group · נטו,csm_opening,CSM: יתרת פתיחה,2025Q2,Q2'25,,1101,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|net,group · נטו,csm_opening,CSM: יתרת פתיחה,2026Q2,Q2'26,,1125,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|resolved,,csm_resolved,"CSM, יתרת סגירה",2025Q3,Q3'25,,1095,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,group|resolved,,csm_resolved,"CSM, יתרת סגירה",2026Q3,Q3'26,,1152,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,731.952,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,740.222,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,csm_release,CSM: שחרור לרווח,2025Q3,Q3'25,,21.885,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,csm_release,CSM: שחרור לרווח,2025Q4,Q4'25,,-125.977,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,24.237,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,loss_component,רכיב הפסד,2025Q3,Q3'25,,548.064,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,loss_component,רכיב הפסד,2026Q3,Q3'26,,457.367,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q3,Q3'25,,19.998,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q4,Q4'25,,19.668,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2026Q3,Q3'26,,22.844,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,risk_adjustment,התאמת סיכון (RA),2025Q3,Q3'25,,157.346,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|gross,health · ברוטו,risk_adjustment,התאמת סיכון (RA),2026Q3,Q3'26,,164.5,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|na,health,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,263.055,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|na,health,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,28.281,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|net,health · נטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,591,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,health|net,health · נטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,597,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life_investment_contracts|na,פוליסות חיסכון (חוזי השקעה),new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2026Q3,Q3'26,,13.516,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,770.409,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,860.242,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,csm_release,CSM: שחרור לרווח,2025Q3,Q3'25,,24.539,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,csm_release,CSM: שחרור לרווח,2025Q4,Q4'25,,-172.216,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,26.757,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,loss_component,רכיב הפסד,2025Q3,Q3'25,,4416.07,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,loss_component,רכיב הפסד,2026Q3,Q3'26,,4448.001,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q3,Q3'25,,9.717,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q4,Q4'25,,10.155,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2026Q3,Q3'26,,12.116,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,risk_adjustment,התאמת סיכון (RA),2025Q3,Q3'25,,96.936,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|gross,life · ברוטו,risk_adjustment,התאמת סיכון (RA),2026Q3,Q3'26,,72.646,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|na,life,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,142.275,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|na,life,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,23.566,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|net,life · נטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,504,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,life|net,life · נטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,555,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,pc_ayalon|na,איילון (כללי),insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,666.871,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,pc_ayalon|na,איילון (כללי),insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,76.174,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,pc_wesure|na,ווישור (כללי),insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,159.174,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,pc_wesure|na,ווישור (כללי),insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,-4.587,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,pc|gross,pc · ברוטו,loss_component,רכיב הפסד,2025Q3,Q3'25,,1475.219,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,pc|gross,pc · ברוטו,loss_component,רכיב הפסד,2026Q3,Q3'26,,1400.902,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,pc|gross,pc · ברוטו,risk_adjustment,התאמת סיכון (RA),2025Q3,Q3'25,,532.591,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,pc|gross,pc · ברוטו,risk_adjustment,התאמת סיכון (RA),2026Q3,Q3'26,,535.714,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,pc|na,pc,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,826.045,₪m
+2026-11-30,ifrs17,added,ayalon,איילון,pc|na,pc,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,71.587,₪m
+2026-11-30,ifrs17,added,clal,כלל,group|gross,group · ברוטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,266,₪m
+2026-11-30,ifrs17,added,clal,כלל,group|gross,group · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,2381,₪m
+2026-11-30,ifrs17,added,clal,כלל,group|net,group · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,416,₪m
+2026-11-30,ifrs17,added,clal,כלל,group|resolved,,csm_resolved,"CSM, יתרת סגירה",2026Q3,Q3'26,,10732,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|gross,health · ברוטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,4999,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|gross,health · ברוטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,4772,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|gross,health · ברוטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,124,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|gross,health · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,583,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|gross,health · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q3,Q3'25,,37,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|gross,health · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q4,Q4'25,,36,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|gross,health · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2026Q3,Q3'26,,40,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|na,health,loss_component,רכיב הפסד,2025Q3,Q3'25,,13,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|na,health,loss_component,רכיב הפסד,2026Q3,Q3'26,,18,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|na,health,risk_adjustment,התאמת סיכון (RA),2025Q3,Q3'25,,1504,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|na,health,risk_adjustment,התאמת סיכון (RA),2026Q3,Q3'26,,1463,₪m
+2026-11-30,ifrs17,added,clal,כלל,health|net,health · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,151,₪m
+2026-11-30,ifrs17,added,clal,כלל,investment_contracts|gross,פוליסות חיסכון (חוזי השקעה) · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2026Q3,Q3'26,,28,₪m
+2026-11-30,ifrs17,added,clal,כלל,life_health|gross,חיים ובריאות · ברוטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,10631,₪m
+2026-11-30,ifrs17,added,clal,כלל,life_health|gross,חיים ובריאות · ברוטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,11060,₪m
+2026-11-30,ifrs17,added,clal,כלל,life_health|net,חיים ובריאות · נטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,10732,₪m
+2026-11-30,ifrs17,added,clal,כלל,life_health|net,חיים ובריאות · נטו,csm_new_business,CSM: עסק חדש,2025Q3,Q3'25,,166,₪m
+2026-11-30,ifrs17,added,clal,כלל,life_health|net,חיים ובריאות · נטו,csm_new_business,CSM: עסק חדש,2025Q4,Q4'25,,160,₪m
+2026-11-30,ifrs17,added,clal,כלל,life_health|net,חיים ובריאות · נטו,csm_new_business,CSM: עסק חדש,2026Q3,Q3'26,,167,₪m
+2026-11-30,ifrs17,added,clal,כלל,life_health|net,חיים ובריאות · נטו,csm_opening,CSM: יתרת פתיחה,2025Q2,Q2'25,,10059,₪m
+2026-11-30,ifrs17,added,clal,כלל,life_health|net,חיים ובריאות · נטו,csm_opening,CSM: יתרת פתיחה,2026Q2,Q2'26,,10436,₪m
+2026-11-30,ifrs17,added,clal,כלל,life_health|net,חיים ובריאות · נטו,csm_release,CSM: שחרור לרווח,2025Q3,Q3'25,,-227,₪m
+2026-11-30,ifrs17,added,clal,כלל,life_health|net,חיים ובריאות · נטו,csm_release,CSM: שחרור לרווח,2025Q4,Q4'25,,-257,₪m
+2026-11-30,ifrs17,added,clal,כלל,life_health|net,חיים ובריאות · נטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,-232,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|gross,life · ברוטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,5632,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|gross,life · ברוטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,6288,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|gross,life · ברוטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,143,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|gross,life · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,828,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|gross,life · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q3,Q3'25,,37,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|gross,life · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q4,Q4'25,,37,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|gross,life · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2026Q3,Q3'26,,34,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|na,life,loss_component,רכיב הפסד,2025Q3,Q3'25,,24,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|na,life,loss_component,רכיב הפסד,2026Q3,Q3'26,,33,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|na,life,risk_adjustment,התאמת סיכון (RA),2025Q3,Q3'25,,969,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|na,life,risk_adjustment,התאמת סיכון (RA),2026Q3,Q3'26,,1016,₪m
+2026-11-30,ifrs17,added,clal,כלל,life|net,life · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,154,₪m
+2026-11-30,ifrs17,added,clal,כלל,pc|gross,pc · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,970,₪m
+2026-11-30,ifrs17,added,clal,כלל,pc|na,pc,loss_component,רכיב הפסד,2025Q3,Q3'25,,16,₪m
+2026-11-30,ifrs17,added,clal,כלל,pc|na,pc,loss_component,רכיב הפסד,2026Q3,Q3'26,,27,₪m
+2026-11-30,ifrs17,added,clal,כלל,pc|na,pc,risk_adjustment,התאמת סיכון (RA),2025Q3,Q3'25,,215,₪m
+2026-11-30,ifrs17,added,clal,כלל,pc|na,pc,risk_adjustment,התאמת סיכון (RA),2026Q3,Q3'26,,204,₪m
+2026-11-30,ifrs17,added,clal,כלל,pc|net,pc · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,112,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,group|gross,group · ברוטו,insurance_finance_result,הכנסות (הוצאות) מימון ביטוח,2026Q3,Q3'26,,50.762,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,group|gross,group · ברוטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,59.28,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,group|gross,group · ברוטו,losses_on_onerous_contracts,הפסדים מחוזים מכבידים,2026Q3,Q3'26,,0.874,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,group|na,group,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,443.332,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,group|net,group · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,17.164,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,group|resolved,,csm_resolved,"CSM, יתרת סגירה",2025Q3,Q3'25,,244.975,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,group|resolved,,csm_resolved,"CSM, יתרת סגירה",2026Q3,Q3'26,,199.591,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life_investment_contracts|na,פוליסות חיסכון (חוזי השקעה),new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2026Q3,Q3'26,,11.699,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life_investment_contracts|na,פוליסות חיסכון (חוזי השקעה),new_business_single_premiums,"פרמיות חד פעמיות, עסק חדש",2026Q3,Q3'26,,1179.62,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,insurance_finance_result,הכנסות (הוצאות) מימון ביטוח,2026Q3,Q3'26,,34.655,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,-5.179,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,losses_on_onerous_contracts,הפסדים מחוזים מכבידים,2026Q3,Q3'26,,1.678,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q3,Q3'25,,6.092,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q4,Q4'25,,4.059,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2026Q3,Q3'26,,9.003,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,new_business_single_premiums,"פרמיות חד פעמיות, עסק חדש",2025Q3,Q3'25,,8.261,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,new_business_single_premiums,"פרמיות חד פעמיות, עסק חדש",2025Q4,Q4'25,,0.105,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,new_business_single_premiums,"פרמיות חד פעמיות, עסק חדש",2026Q3,Q3'26,,8.261,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,rev_acquisition_cashflow_recovery,הכנסות: השבת תזרימי רכישה,2026Q3,Q3'26,,3.008,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,rev_csm_release,הכנסות: שחרור CSM,2026Q3,Q3'26,,6.954,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,rev_expected_claims_and_expenses,הכנסות: תביעות והוצאות צפויות,2026Q3,Q3'26,,48.707,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,rev_other,הכנסות: אחר,2026Q3,Q3'26,,0.221,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|gross,life · ברוטו,rev_ra_release,הכנסות: שחרור RA,2026Q3,Q3'26,,2.413,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|na,life,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,61.303,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|net,life · נטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,244.975,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|net,life · נטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,199.591,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|net,life · נטו,csm_new_business,CSM: עסק חדש,2025Q4,Q4'25,,3.475,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|net,life · נטו,csm_new_business,CSM: עסק חדש,2025FY,FY'25,,11.98,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|net,life · נטו,csm_other:אירועים מיוחדים,CSM: אחר · אירועים מיוחדים,2025Q4,Q4'25,,-72.692,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|net,life · נטו,csm_other:אירועים מיוחדים,CSM: אחר · אירועים מיוחדים,2025FY,FY'25,,24.484,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|net,life · נטו,csm_other:השפעות כלכליות ריבית ואחר,CSM: אחר · השפעות כלכליות ריבית ואחר,2025Q4,Q4'25,,41.813,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|net,life · נטו,csm_other:השפעות כלכליות ריבית ואחר,CSM: אחר · השפעות כלכליות ריבית ואחר,2025FY,FY'25,,-66.637,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|net,life · נטו,csm_release,CSM: שחרור לרווח,2025Q4,Q4'25,,-4.214,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|net,life · נטו,csm_release,CSM: שחרור לרווח,2025FY,FY'25,,-19.774,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|net,life · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,-7.033,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|reinsurance,life · ביטוח משנה,reins_expense_csm_release,ביטוח משנה: שחרור CSM,2026Q3,Q3'26,,3.045,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,life|reinsurance,life · ביטוח משנה,reins_expense_ra_release,ביטוח משנה: שחרור RA,2026Q3,Q3'26,,0.719,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,pc|gross,pc · ברוטו,insurance_finance_result,הכנסות (הוצאות) מימון ביטוח,2026Q3,Q3'26,,16.107,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,pc|gross,pc · ברוטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,64.459,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,pc|gross,pc · ברוטו,losses_on_onerous_contracts,הפסדים מחוזים מכבידים,2026Q3,Q3'26,,-0.804,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,pc|gross,pc · ברוטו,rev_paa,הכנסות: PAA,2026Q3,Q3'26,,382.029,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,pc|na,pc,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,382.029,₪m
+2026-11-30,ifrs17,added,hachshara,הכשרה,pc|net,pc · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,24.197,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|gross,סיכוני חיים ובריאות · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2025Q3,Q3'25,,857.45,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|gross,סיכוני חיים ובריאות · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2025Q4,Q4'25,,840.989,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|gross,סיכוני חיים ובריאות · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,863.219,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|gross,סיכוני חיים ובריאות · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q3,Q3'25,,54.537,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|gross,סיכוני חיים ובריאות · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q4,Q4'25,,57.552,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|gross,סיכוני חיים ובריאות · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2026Q3,Q3'26,,74.831,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_changes_in_estimates,CSM: שינויי אומדן,2025Q3,Q3'25,,-25.281,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_changes_in_estimates,CSM: שינויי אומדן,2025Q4,Q4'25,,-123.45,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_changes_in_estimates,CSM: שינויי אומדן,2026Q3,Q3'26,,-21.785,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,5603.963,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,5644.061,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_interest_accretion,CSM: צבירת ריבית,2025Q3,Q3'25,,47.029,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_interest_accretion,CSM: צבירת ריבית,2025Q4,Q4'25,,47.084,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_interest_accretion,CSM: צבירת ריבית,2026Q3,Q3'26,,51.474,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_new_business,CSM: עסק חדש,2025Q3,Q3'25,,203.446,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_new_business,CSM: עסק חדש,2025Q4,Q4'25,,201.177,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_new_business,CSM: עסק חדש,2026Q3,Q3'26,,179.176,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_release,CSM: שחרור לרווח,2025Q3,Q3'25,,-159.472,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_release,CSM: שחרור לרווח,2025Q4,Q4'25,,-156.966,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,-158.189,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,insurance_service_result,תוצאות שירותי ביטוח,2025Q3,Q3'25,,193.632,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,insurance_service_result,תוצאות שירותי ביטוח,2025Q4,Q4'25,,187.312,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Life and Health Risks|net,סיכוני חיים ובריאות · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,205.181,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings - investment contracts|gross,חיסכון ארוך טווח: פוליסות חיסכון (חוזי השקעה) · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q3,Q3'25,,4.219,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings - investment contracts|gross,חיסכון ארוך טווח: פוליסות חיסכון (חוזי השקעה) · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q4,Q4'25,,4.389,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings - investment contracts|gross,חיסכון ארוך טווח: פוליסות חיסכון (חוזי השקעה) · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2026Q3,Q3'26,,6.95,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|gross,חיסכון ארוך טווח · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2025Q3,Q3'25,,160.791,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|gross,חיסכון ארוך טווח · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2025Q4,Q4'25,,160.604,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|gross,חיסכון ארוך טווח · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,160.778,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|gross,חיסכון ארוך טווח · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q3,Q3'25,,0.023,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|gross,חיסכון ארוך טווח · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2025Q4,Q4'25,,1.447,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|gross,חיסכון ארוך טווח · ברוטו,new_business_annualized_premiums,"פרמיה משונתת, עסק חדש",2026Q3,Q3'26,,0.295,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_changes_in_estimates,CSM: שינויי אומדן,2025Q3,Q3'25,,102.457,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_changes_in_estimates,CSM: שינויי אומדן,2025Q4,Q4'25,,152.481,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_changes_in_estimates,CSM: שינויי אומדן,2026Q3,Q3'26,,96.422,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,977.7,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,1255.355,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_interest_accretion,CSM: צבירת ריבית,2025Q3,Q3'25,,1.837,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_interest_accretion,CSM: צבירת ריבית,2025Q4,Q4'25,,1.724,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_interest_accretion,CSM: צבירת ריבית,2026Q3,Q3'26,,1.623,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_new_business,CSM: עסק חדש,2025Q3,Q3'25,,0,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_new_business,CSM: עסק חדש,2025Q4,Q4'25,,4.323,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_new_business,CSM: עסק חדש,2026Q3,Q3'26,,0.616,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_release,CSM: שחרור לרווח,2025Q3,Q3'25,,-32.124,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_release,CSM: שחרור לרווח,2025Q4,Q4'25,,-35.61,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,-41.348,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,insurance_service_result,תוצאות שירותי ביטוח,2025Q3,Q3'25,,28.153,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,insurance_service_result,תוצאות שירותי ביטוח,2025Q4,Q4'25,,36.298,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,Long-Term Savings|net,חיסכון ארוך טווח · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,8.487,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|gross,group · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,2233.184,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_changes_in_estimates,CSM: שינויי אומדן,2025Q3,Q3'25,,77.175,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_changes_in_estimates,CSM: שינויי אומדן,2025Q4,Q4'25,,29.033,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_changes_in_estimates,CSM: שינויי אומדן,2026Q3,Q3'26,,74.637,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_closing,CSM: יתרת סגירה,2025Q3,Q3'25,,6581.663,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_closing,CSM: יתרת סגירה,2026Q3,Q3'26,,6899.416,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_interest_accretion,CSM: צבירת ריבית,2025Q3,Q3'25,,48.866,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_interest_accretion,CSM: צבירת ריבית,2025Q4,Q4'25,,48.808,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_interest_accretion,CSM: צבירת ריבית,2026Q3,Q3'26,,53.097,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_new_business,CSM: עסק חדש,2025Q3,Q3'25,,203.446,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_new_business,CSM: עסק חדש,2025Q4,Q4'25,,205.5,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_new_business,CSM: עסק חדש,2026Q3,Q3'26,,179.792,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_release,CSM: שחרור לרווח,2025Q3,Q3'25,,-191.596,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_release,CSM: שחרור לרווח,2025Q4,Q4'25,,-192.578,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,csm_release,CSM: שחרור לרווח,2026Q3,Q3'26,,-199.537,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|net,group · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,426.609,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|resolved,,csm_resolved,"CSM, יתרת סגירה",2025Q3,Q3'25,,6581.663,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,group|resolved,,csm_resolved,"CSM, יתרת סגירה",2026Q3,Q3'26,,6899.416,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,pc|gross,pc · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,1209.187,₪m
+2026-11-30,ifrs17,added,menora,מנורה מבטחים,pc|net,pc · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,204.89,₪m
+2026-11-30,kpi,changed,ayalon,איילון,health|gross,health · ברוטו,gross_written_premiums,פרמיות ברוטו,2025Q3,Q3'25,377.038,377.76,₪m
+2026-11-30,kpi,changed,ayalon,איילון,life|gross,life · ברוטו,gross_written_premiums,פרמיות ברוטו,2025Q3,Q3'25,172.812,173.695,₪m
+2026-11-30,kpi,changed,clal,כלל,company_def,קבוצה,adj_core_profit_before_tax,רווח מעסקי ליבה לפני מס (הגדרת החברה),2025Q3,Q3'25,569,562,₪m
+2026-11-30,kpi,changed,clal,כלל,life_insurance|na,ביטוח חיים,comprehensive_income_before_tax,רווח כולל לפני מס,2025Q3,Q3'25,314,313,₪m
+2026-11-30,kpi,changed,menora,מנורה מבטחים,Life and Health Risks|na,סיכוני חיים ובריאות,comprehensive_income_before_tax_after_allocation,"רווח כולל לפני מס, לאחר הקצאה",2025FY,FY'25,1232.376,1205.57,₪m
+2026-11-30,kpi,changed,menora,מנורה מבטחים,Long-Term Savings|na,חיסכון ארוך טווח,comprehensive_income_before_tax_after_allocation,"רווח כולל לפני מס, לאחר הקצאה",2025FY,FY'25,704.87,731.676,₪m
+2026-11-30,kpi,changed,menora,מנורה מבטחים,company_def,קבוצה,adj_profit_after_tax,רווח מותאם לאחר מס (הגדרת החברה),2025FY,FY'25,1759,1800,₪m
+2026-11-30,kpi,changed,menora,מנורה מבטחים,group|net,group · נטו,insurance_service_result,תוצאות שירותי ביטוח,2025Q3,Q3'25,423.188,418.476,₪m
+2026-11-30,kpi,changed,menora,מנורה מבטחים,group|net,group · נטו,insurance_service_result,תוצאות שירותי ביטוח,2025Q4,Q4'25,390.773,403.978,₪m
+2026-11-30,kpi,added,analyst,אנליסט,xbrl,קבוצה,assets,סך הנכסים,2026Q3,Q3'26,,706.549,₪m
+2026-11-30,kpi,added,analyst,אנליסט,xbrl,קבוצה,equity,הון לבעלי המניות,2026Q3,Q3'26,,537.284,₪m
+2026-11-30,kpi,added,analyst,אנליסט,xbrl,קבוצה,equity_all,סך ההון,2026Q3,Q3'26,,537.284,₪m
+2026-11-30,kpi,added,analyst,אנליסט,xbrl,קבוצה,liabilities,סך ההתחייבויות,2026Q3,Q3'26,,169.265,₪m
+2026-11-30,kpi,added,ayalon,איילון,company_def,קבוצה,adj_excess_financial_margin,מרווח פיננסי עודף (הגדרת החברה),2025Q3,Q3'25,,-5,₪m
+2026-11-30,kpi,added,ayalon,איילון,company_def,קבוצה,adj_excess_financial_margin,מרווח פיננסי עודף (הגדרת החברה),2026Q3,Q3'26,,-115,₪m
+2026-11-30,kpi,added,ayalon,איילון,company_def,קבוצה,core_profit,רווח ליבה (הגדרת החברה),2025Q3,Q3'25,,176,₪m
+2026-11-30,kpi,added,ayalon,איילון,company_def,קבוצה,core_profit,רווח ליבה (הגדרת החברה),2026Q3,Q3'26,,187,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,aum_total,"נכסים מנוהלים, סך הכול",2026Q3,Q3'26,,22867,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,comprehensive_income_attributable,רווח כולל לבעלי המניות,2026Q3,Q3'26,,51.603,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,71.633,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,dividend_declared,דיבידנד שהוכרז,2026Q3,Q3'26,,50,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,dividend_paid,דיבידנד ששולם,2026Q3,Q3'26,,50,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,equity_attributable,הון לבעלי המניות,2026Q3,Q3'26,,1792.344,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,1231.375,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,123.434,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,management_fees,דמי ניהול,2026Q3,Q3'26,,13.991,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,net_investment_and_finance_result,"תוצאות השקעה ומימון, נטו",2026Q3,Q3'26,,-35.333,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,profit_attributable,רווח נקי לבעלי המניות,2026Q3,Q3'26,,51.603,₪m
+2026-11-30,kpi,added,ayalon,איילון,group|na,group,total_assets,סך נכסים,2026Q3,Q3'26,,25827.289,₪m
+2026-11-30,kpi,added,ayalon,איילון,health|gross,health · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,402.409,₪m
+2026-11-30,kpi,added,ayalon,איילון,health|na,health,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,31.935,₪m
+2026-11-30,kpi,added,ayalon,איילון,life|gross,life · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,161.599,₪m
+2026-11-30,kpi,added,ayalon,איילון,life|na,life,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,4.937,₪m
+2026-11-30,kpi,added,ayalon,איילון,pc_ayalon|na,איילון (כללי),comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,38.794,₪m
+2026-11-30,kpi,added,ayalon,איילון,pc_wesure|na,ווישור (כללי),comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,-4.381,₪m
+2026-11-30,kpi,added,ayalon,איילון,pc|gross,pc · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,699.279,₪m
+2026-11-30,kpi,added,ayalon,איילון,pc|na,pc,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,34.413,₪m
+2026-11-30,kpi,added,ayalon,איילון,xbrl,קבוצה,assets,סך הנכסים,2026Q3,Q3'26,,25827.289,₪m
+2026-11-30,kpi,added,ayalon,איילון,xbrl,קבוצה,cfo,תזרים מפעילות שוטפת,2026Q3,Q3'26,,247.613,₪m
+2026-11-30,kpi,added,ayalon,איילון,xbrl,קבוצה,eps,רווח בסיסי למניה,2026Q3,Q3'26,,1.82,₪
+2026-11-30,kpi,added,ayalon,איילון,xbrl,קבוצה,equity,הון לבעלי המניות,2026Q3,Q3'26,,1792.344,₪m
+2026-11-30,kpi,added,ayalon,איילון,xbrl,קבוצה,equity_all,סך ההון,2026Q3,Q3'26,,1793.795,₪m
+2026-11-30,kpi,added,ayalon,איילון,xbrl,קבוצה,liabilities,סך ההתחייבויות,2026Q3,Q3'26,,24033.494,₪m
+2026-11-30,kpi,added,ayalon,איילון,xbrl,קבוצה,nci,זכויות שאינן מקנות שליטה,2026Q3,Q3'26,,1.451,₪m
+2026-11-30,kpi,added,ayalon,איילון,xbrl,קבוצה,oci,רווח כולל לבעלי המניות,2026Q3,Q3'26,,51.603,₪m
+2026-11-30,kpi,added,ayalon,איילון,xbrl,קבוצה,pretax,רווח לפני מס,2026Q3,Q3'26,,71.633,₪m
+2026-11-30,kpi,added,ayalon,איילון,xbrl,קבוצה,profit,רווח נקי לבעלי המניות,2026Q3,Q3'26,,51.603,₪m
+2026-11-30,kpi,added,ayalon,איילון,xbrl,קבוצה,revenue,הכנסות (תג XBRL Revenue),2026Q3,Q3'26,,1231.375,₪m
+2026-11-30,kpi,added,clal,כלל,agencies_other|na,סוכנויות ואחר,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,20,₪m
+2026-11-30,kpi,added,clal,כלל,company_def,קבוצה,adj_core_profit_before_tax,רווח מעסקי ליבה לפני מס (הגדרת החברה),2026Q3,Q3'26,,685,₪m
+2026-11-30,kpi,added,clal,כלל,company_def,קבוצה,adj_excess_financial_margin,מרווח פיננסי עודף (הגדרת החברה),2025Q3,Q3'25,,321,₪m
+2026-11-30,kpi,added,clal,כלל,company_def,קבוצה,adj_excess_financial_margin,מרווח פיננסי עודף (הגדרת החברה),2026Q3,Q3'26,,128,₪m
+2026-11-30,kpi,added,clal,כלל,credit_cards|na,כרטיסי אשראי,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,127,₪m
+2026-11-30,kpi,added,clal,כלל,group|gross,group · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,2381,₪m
+2026-11-30,kpi,added,clal,כלל,group|na,group,aum_total,"נכסים מנוהלים, סך הכול",2026Q3,Q3'26,,472000,₪m
+2026-11-30,kpi,added,clal,כלל,group|na,group,comprehensive_income_attributable,רווח כולל לבעלי המניות,2026Q3,Q3'26,,541,₪m
+2026-11-30,kpi,added,clal,כלל,group|na,group,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,812,₪m
+2026-11-30,kpi,added,clal,כלל,group|na,group,dividend_paid,דיבידנד ששולם,2026Q3,Q3'26,,4,₪m
+2026-11-30,kpi,added,clal,כלל,group|na,group,equity_attributable,הון לבעלי המניות,2026Q3,Q3'26,,11936,₪m
+2026-11-30,kpi,added,clal,כלל,group|na,group,management_fees,דמי ניהול,2026Q3,Q3'26,,253,₪m
+2026-11-30,kpi,added,clal,כלל,group|na,group,net_investment_and_finance_result,"תוצאות השקעה ומימון, נטו",2026Q3,Q3'26,,415,₪m
+2026-11-30,kpi,added,clal,כלל,group|na,group,profit_attributable,רווח נקי לבעלי המניות,2026Q3,Q3'26,,539,₪m
+2026-11-30,kpi,added,clal,כלל,group|na,group,roe_reported,"תשואה להון, כפי שדווחה",2026Q3,Q3'26,,18.7,%
+2026-11-30,kpi,added,clal,כלל,group|na,group,total_assets,סך נכסים,2026Q3,Q3'26,,195250,₪m
+2026-11-30,kpi,added,clal,כלל,group|net,group · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,416,₪m
+2026-11-30,kpi,added,clal,כלל,health|gross,health · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,534,₪m
+2026-11-30,kpi,added,clal,כלל,health|na,health,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,214,₪m
+2026-11-30,kpi,added,clal,כלל,investment_contracts|gross,פוליסות חיסכון (חוזי השקעה) · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,1097,₪m
+2026-11-30,kpi,added,clal,כלל,investment_contracts|na,פוליסות חיסכון (חוזי השקעה),comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,-10,₪m
+2026-11-30,kpi,added,clal,כלל,investment_contracts|na,פוליסות חיסכון (חוזי השקעה),management_fees,דמי ניהול,2026Q3,Q3'26,,31,₪m
+2026-11-30,kpi,added,clal,כלל,life_insurance|na,ביטוח חיים,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,294,₪m
+2026-11-30,kpi,added,clal,כלל,life_insurance|na,ביטוח חיים,management_fees,דמי ניהול,2026Q3,Q3'26,,143,₪m
+2026-11-30,kpi,added,clal,כלל,life|gross,life · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,1024,₪m
+2026-11-30,kpi,added,clal,כלל,life|na,life,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,307,₪m
+2026-11-30,kpi,added,clal,כלל,non_segmented|na,לא מיוחס למגזרים,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,38,₪m
+2026-11-30,kpi,added,clal,כלל,pc_motor_property|net,כללי: רכב רכוש · נטו,combined_ratio,יחס משולב,2026Q3,Q3'26,,89,%
+2026-11-30,kpi,added,clal,כלל,pc|gross,pc · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,928,₪m
+2026-11-30,kpi,added,clal,כלל,pc|na,pc,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,111,₪m
+2026-11-30,kpi,added,clal,כלל,pension|na,פנסיה,aum_pension,נכסים מנוהלים: פנסיה,2026Q3,Q3'26,,212000,₪m
+2026-11-30,kpi,added,clal,כלל,pension|na,פנסיה,management_fees,דמי ניהול,2026Q3,Q3'26,,125,₪m
+2026-11-30,kpi,added,clal,כלל,pension|na,פנסיה,pension_gemel_profit_before_tax,"רווח לפני מס, פנסיה וגמל",2026Q3,Q3'26,,18,₪m
+2026-11-30,kpi,added,clal,כלל,provident|na,גמל,management_fees,דמי ניהול,2026Q3,Q3'26,,97,₪m
+2026-11-30,kpi,added,clal,כלל,provident|na,גמל,pension_gemel_profit_before_tax,"רווח לפני מס, פנסיה וגמל",2026Q3,Q3'26,,4,₪m
+2026-11-30,kpi,added,clal,כלל,xbrl,קבוצה,assets,סך הנכסים,2026Q3,Q3'26,,195250,₪m
+2026-11-30,kpi,added,clal,כלל,xbrl,קבוצה,cfo,תזרים מפעילות שוטפת,2026Q3,Q3'26,,-714,₪m
+2026-11-30,kpi,added,clal,כלל,xbrl,קבוצה,eps,רווח בסיסי למניה,2026Q3,Q3'26,,6.63,₪
+2026-11-30,kpi,added,clal,כלל,xbrl,קבוצה,equity,הון לבעלי המניות,2026Q3,Q3'26,,11936,₪m
+2026-11-30,kpi,added,clal,כלל,xbrl,קבוצה,equity_all,סך ההון,2026Q3,Q3'26,,12024,₪m
+2026-11-30,kpi,added,clal,כלל,xbrl,קבוצה,liabilities,סך ההתחייבויות,2026Q3,Q3'26,,183226,₪m
+2026-11-30,kpi,added,clal,כלל,xbrl,קבוצה,nci,זכויות שאינן מקנות שליטה,2026Q3,Q3'26,,88,₪m
+2026-11-30,kpi,added,clal,כלל,xbrl,קבוצה,oci,רווח כולל לבעלי המניות,2026Q3,Q3'26,,540,₪m
+2026-11-30,kpi,added,clal,כלל,xbrl,קבוצה,pretax,רווח לפני מס,2026Q3,Q3'26,,809,₪m
+2026-11-30,kpi,added,clal,כלל,xbrl,קבוצה,profit,רווח נקי לבעלי המניות,2026Q3,Q3'26,,539,₪m
+2026-11-30,kpi,added,clal,כלל,xbrl,קבוצה,revenue,הכנסות (תג XBRL Revenue),2026Q3,Q3'26,,4575,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|gross,group · ברוטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,59.28,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,aum_total,"נכסים מנוהלים, סך הכול",2026Q3,Q3'26,,40400,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,comprehensive_income_attributable,רווח כולל לבעלי המניות,2026Q3,Q3'26,,20.496,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,30.053,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,equity_attributable,הון לבעלי המניות,2026Q3,Q3'26,,619.529,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,income_tax,מס הכנסה,2026Q3,Q3'26,,9.557,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,443.332,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,management_fees,דמי ניהול,2026Q3,Q3'26,,63.344,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,net_investment_and_finance_result,"תוצאות השקעה ומימון, נטו",2026Q3,Q3'26,,8.265,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,profit_attributable,רווח נקי לבעלי המניות,2026Q3,Q3'26,,20.496,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,profit_before_tax,רווח לפני מס,2026Q3,Q3'26,,30.053,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,total_assets,סך נכסים,2026Q3,Q3'26,,40447.56,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|na,group,total_assets_yield_linked,נכסים צמודי תשואה,2026Q3,Q3'26,,34949.772,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|net,group · נטו,"assumption_update:סה""כ","עדכון הנחות · סה""כ",2025Q3,Q3'25,,2.854,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|net,group · נטו,"assumption_update:סה""כ","עדכון הנחות · סה""כ",2026Q3,Q3'26,,8.482,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|net,group · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,17.164,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,group|reinsurance,group · ביטוח משנה,reinsurance_finance_result,תוצאות מימון ביטוח משנה,2026Q3,Q3'26,,4.738,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,surplus_vs_board_target,עודף מעל יעד הדירקטוריון,2026Q2,Q2'26,,44.814,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,life_insurance_contracts|na,life_insurance_contracts,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,4.957,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,life_investment_contracts|na,פוליסות חיסכון (חוזי השקעה),comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,15.074,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,life_investment_contracts|na,פוליסות חיסכון (חוזי השקעה),investment_contracts_liability,התחייבות בגין פוליסות חיסכון (חוזי השקעה),2026Q3,Q3'26,,29778.153,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,life_investment_contracts|na,פוליסות חיסכון (חוזי השקעה),management_fees,דמי ניהול,2026Q3,Q3'26,,63.344,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,life_investment_contracts|na,פוליסות חיסכון (חוזי השקעה),receipts_investment_contracts,תקבולים בגין חוזי השקעה,2026Q3,Q3'26,,1223.095,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,life|gross,life · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,79.912,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,life|na,life,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,20.031,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,life|na,life,net_investment_and_finance_result,"תוצאות השקעה ומימון, נטו",2026Q3,Q3'26,,11.99,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,life|net,life · נטו,assumption_update:שינוי בעקום ריבית ההיוון,עדכון הנחות · שינוי בעקום ריבית ההיוון,2025Q3,Q3'25,,2.854,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,life|net,life · נטו,assumption_update:שינוי בעקום ריבית ההיוון,עדכון הנחות · שינוי בעקום ריבית ההיוון,2026Q3,Q3'26,,8.482,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,life|reinsurance,life · ביטוח משנה,reinsurance_finance_result,תוצאות מימון ביטוח משנה,2026Q3,Q3'26,,0.158,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,pc:רכב רכוש|gross,רכב רכוש · ברוטו,combined_ratio,יחס משולב,2026Q3,Q3'26,,92.4,%
+2026-11-30,kpi,added,hachshara,הכשרה,pc:רכב רכוש|net,רכב רכוש · נטו,combined_ratio,יחס משולב,2026Q3,Q3'26,,93.5,%
+2026-11-30,kpi,added,hachshara,הכשרה,pc|gross,pc · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,406.1,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,pc|na,pc,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,15.283,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,pc|na,pc,net_investment_and_finance_result,"תוצאות השקעה ומימון, נטו",2026Q3,Q3'26,,-8.914,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,pc|net,pc · נטו,assumption_update:שינוי בעקום ריבית ההיוון,עדכון הנחות · שינוי בעקום ריבית ההיוון,2025Q3,Q3'25,,8.85,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,pc|net,pc · נטו,assumption_update:שינוי בעקום ריבית ההיוון,עדכון הנחות · שינוי בעקום ריבית ההיוון,2026Q3,Q3'26,,12.543,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,pc|reinsurance,pc · ביטוח משנה,reinsurance_finance_result,תוצאות מימון ביטוח משנה,2026Q3,Q3'26,,4.58,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,unallocated|na,לא מיוחס,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,-5.261,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,unallocated|na,לא מיוחס,net_investment_and_finance_result,"תוצאות השקעה ומימון, נטו",2026Q3,Q3'26,,5.189,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,xbrl,קבוצה,assets,סך הנכסים,2026Q3,Q3'26,,40447.56,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,xbrl,קבוצה,cfo,תזרים מפעילות שוטפת,2026Q3,Q3'26,,-157.696,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,xbrl,קבוצה,eps,רווח בסיסי למניה,2026Q3,Q3'26,,0.12,₪
+2026-11-30,kpi,added,hachshara,הכשרה,xbrl,קבוצה,equity,הון לבעלי המניות,2026Q3,Q3'26,,619.529,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,xbrl,קבוצה,equity_all,סך ההון,2026Q3,Q3'26,,619.529,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,xbrl,קבוצה,liabilities,סך ההתחייבויות,2026Q3,Q3'26,,39828.031,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,xbrl,קבוצה,nci,זכויות שאינן מקנות שליטה,2026Q3,Q3'26,,0,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,xbrl,קבוצה,oci,רווח כולל לבעלי המניות,2026Q3,Q3'26,,20.496,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,xbrl,קבוצה,pretax,רווח לפני מס,2026Q3,Q3'26,,30.053,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,xbrl,קבוצה,profit,רווח נקי לבעלי המניות,2026Q3,Q3'26,,20.496,₪m
+2026-11-30,kpi,added,hachshara,הכשרה,xbrl,קבוצה,revenue,הכנסות (תג XBRL Revenue),2026Q3,Q3'26,,509.956,₪m
+2026-11-30,kpi,added,ibi,אי.בי.אי,xbrl,קבוצה,assets,סך הנכסים,2026Q3,Q3'26,,2327.286,₪m
+2026-11-30,kpi,added,ibi,אי.בי.אי,xbrl,קבוצה,equity,הון לבעלי המניות,2026Q3,Q3'26,,950.966,₪m
+2026-11-30,kpi,added,ibi,אי.בי.אי,xbrl,קבוצה,equity_all,סך ההון,2026Q3,Q3'26,,1191.201,₪m
+2026-11-30,kpi,added,ibi,אי.בי.אי,xbrl,קבוצה,liabilities,סך ההתחייבויות,2026Q3,Q3'26,,1136.085,₪m
+2026-11-30,kpi,added,ibi,אי.בי.אי,xbrl,קבוצה,nci,זכויות שאינן מקנות שליטה,2026Q3,Q3'26,,240.235,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Credit|na,אשראי,comprehensive_income_before_tax,רווח כולל לפני מס,2025Q3,Q3'25,,49.139,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Credit|na,אשראי,comprehensive_income_before_tax,רווח כולל לפני מס,2025Q4,Q4'25,,45.234,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Credit|na,אשראי,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,63.378,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Investment contracts|na,פוליסות חיסכון (חוזי השקעה),management_fees,דמי ניהול,2026Q3,Q3'26,,16.03,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|gross,סיכוני חיים ובריאות · ברוטו,gross_written_premiums,פרמיות ברוטו,2025Q3,Q3'25,,743.418,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|gross,סיכוני חיים ובריאות · ברוטו,gross_written_premiums,פרמיות ברוטו,2025Q4,Q4'25,,748.26,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|gross,סיכוני חיים ובריאות · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,776.486,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|na,סיכוני חיים ובריאות,comprehensive_income_before_tax,רווח כולל לפני מס,2025Q3,Q3'25,,269.73,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|na,סיכוני חיים ובריאות,comprehensive_income_before_tax,רווח כולל לפני מס,2025Q4,Q4'25,,249.167,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|na,סיכוני חיים ובריאות,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,52.306,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|na,סיכוני חיים ובריאות,comprehensive_income_before_tax_after_allocation,"רווח כולל לפני מס, לאחר הקצאה",2025Q3,Q3'25,,296.936,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|na,סיכוני חיים ובריאות,comprehensive_income_before_tax_after_allocation,"רווח כולל לפני מס, לאחר הקצאה",2025Q4,Q4'25,,316.328,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|na,סיכוני חיים ובריאות,comprehensive_income_before_tax_after_allocation,"רווח כולל לפני מס, לאחר הקצאה",2026Q3,Q3'26,,40.593,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|na,סיכוני חיים ובריאות,management_fees,דמי ניהול,2025Q3,Q3'25,,16.685,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|na,סיכוני חיים ובריאות,management_fees,דמי ניהול,2025Q4,Q4'25,,16.998,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Life and Health Risks|na,סיכוני חיים ובריאות,management_fees,דמי ניהול,2026Q3,Q3'26,,17.068,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|gross,חיסכון ארוך טווח · ברוטו,gross_written_premiums,פרמיות ברוטו,2025Q3,Q3'25,,314.655,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|gross,חיסכון ארוך טווח · ברוטו,gross_written_premiums,פרמיות ברוטו,2025Q4,Q4'25,,527.599,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|gross,חיסכון ארוך טווח · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,408.415,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|na,חיסכון ארוך טווח,comprehensive_income_before_tax,רווח כולל לפני מס,2025Q3,Q3'25,,187.49,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|na,חיסכון ארוך טווח,comprehensive_income_before_tax,רווח כולל לפני מס,2025Q4,Q4'25,,203.516,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|na,חיסכון ארוך טווח,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,146.584,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|na,חיסכון ארוך טווח,comprehensive_income_before_tax_after_allocation,"רווח כולל לפני מס, לאחר הקצאה",2025Q3,Q3'25,,212.934,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|na,חיסכון ארוך טווח,comprehensive_income_before_tax_after_allocation,"רווח כולל לפני מס, לאחר הקצאה",2025Q4,Q4'25,,219.323,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|na,חיסכון ארוך טווח,comprehensive_income_before_tax_after_allocation,"רווח כולל לפני מס, לאחר הקצאה",2026Q3,Q3'26,,159.82,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|na,חיסכון ארוך טווח,management_fees,דמי ניהול,2025Q3,Q3'25,,288.559,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|na,חיסכון ארוך טווח,management_fees,דמי ניהול,2025Q4,Q4'25,,301.22,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Long-Term Savings|na,חיסכון ארוך טווח,management_fees,דמי ניהול,2026Q3,Q3'26,,334.422,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Non-segmented|na,לא מיוחס למגזרים,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,116.524,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Pension|na,פנסיה,management_fees,דמי ניהול,2026Q3,Q3'26,,245.593,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Pension|na,פנסיה,pension_gemel_profit_before_tax,"רווח לפני מס, פנסיה וגמל",2026Q3,Q3'26,,98.732,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Provident|na,גמל,management_fees,דמי ניהול,2026Q3,Q3'26,,72.799,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,Provident|na,גמל,pension_gemel_profit_before_tax,"רווח לפני מס, פנסיה וגמל",2026Q3,Q3'26,,20.792,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,company_def,קבוצה,adj_profit_after_tax,רווח מותאם לאחר מס (הגדרת החברה),2025Q3,Q3'25,,494,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,company_def,קבוצה,adj_profit_after_tax,רווח מותאם לאחר מס (הגדרת החברה),2026Q3,Q3'26,,526,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,company_def,קבוצה,adj_profit_before_tax,רווח מותאם לפני מס (הגדרת החברה),2025Q3,Q3'25,,757,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,company_def,קבוצה,adj_profit_before_tax,רווח מותאם לפני מס (הגדרת החברה),2026Q3,Q3'26,,802,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,company_def,קבוצה,adj_profit_before_tax_continuing_products,"רווח מותאם לפני מס, מוצרים ממשיכים (הגדרת החברה)",2025Q3,Q3'25,,691,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,company_def,קבוצה,adj_profit_before_tax_continuing_products,"רווח מותאם לפני מס, מוצרים ממשיכים (הגדרת החברה)",2026Q3,Q3'26,,750,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,company_def,קבוצה,adj_profit_before_tax_run_off,"רווח מותאם לפני מס, Run-off (הגדרת החברה)",2025Q3,Q3'25,,66,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,company_def,קבוצה,adj_profit_before_tax_run_off,"רווח מותאם לפני מס, Run-off (הגדרת החברה)",2026Q3,Q3'26,,52,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,company_def,קבוצה,adj_roe,תשואה להון מותאמת (הגדרת החברה),2025Q3,Q3'25,,26.6,%
+2026-11-30,kpi,added,menora,מנורה מבטחים,company_def,קבוצה,adj_roe,תשואה להון מותאמת (הגדרת החברה),2026Q3,Q3'26,,22.9,%
+2026-11-30,kpi,added,menora,מנורה מבטחים,group|gross,group · ברוטו,insurance_revenue,הכנסות משירותי ביטוח,2026Q3,Q3'26,,2233.184,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,group|na,group,comprehensive_income_attributable,רווח כולל לבעלי המניות,2026Q3,Q3'26,,373.77,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,group|na,group,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,561.859,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,group|na,group,dividend_declared,דיבידנד שהוכרז,2026Q3,Q3'26,,500.009,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,group|na,group,dividend_paid,דיבידנד ששולם,2026Q3,Q3'26,,500.009,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,group|na,group,equity_attributable,הון לבעלי המניות,2026Q3,Q3'26,,9383.04,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,group|na,group,management_fees,דמי ניהול,2026Q3,Q3'26,,351.735,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,group|na,group,net_investment_and_finance_result,"תוצאות השקעה ומימון, נטו",2026Q3,Q3'26,,50.064,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,group|na,group,profit_attributable,רווח נקי לבעלי המניות,2026Q3,Q3'26,,375.825,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,group|na,group,total_assets,סך נכסים,2026Q3,Q3'26,,84362.736,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,group|net,group · נטו,insurance_service_result,תוצאות שירותי ביטוח,2026Q3,Q3'26,,426.609,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,pc|gross,pc · ברוטו,gross_written_premiums,פרמיות ברוטו,2026Q3,Q3'26,,1124.151,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,pc|na,pc,comprehensive_income_before_tax,רווח כולל לפני מס,2026Q3,Q3'26,,184.09,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,pc|na,pc,comprehensive_income_before_tax_after_allocation,"רווח כולל לפני מס, לאחר הקצאה",2025Q3,Q3'25,,232.177,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,pc|na,pc,comprehensive_income_before_tax_after_allocation,"רווח כולל לפני מס, לאחר הקצאה",2025Q4,Q4'25,,305.092,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,pc|na,pc,comprehensive_income_before_tax_after_allocation,"רווח כולל לפני מס, לאחר הקצאה",2026Q3,Q3'26,,184.584,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,xbrl,קבוצה,assets,סך הנכסים,2026Q3,Q3'26,,84362.736,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,xbrl,קבוצה,cfo,תזרים מפעילות שוטפת,2026Q3,Q3'26,,-371.911,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,xbrl,קבוצה,eps,רווח בסיסי למניה,2026Q3,Q3'26,,6.01,₪
+2026-11-30,kpi,added,menora,מנורה מבטחים,xbrl,קבוצה,equity,הון לבעלי המניות,2026Q3,Q3'26,,9383.04,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,xbrl,קבוצה,equity_all,סך ההון,2026Q3,Q3'26,,9552.483,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,xbrl,קבוצה,liabilities,סך ההתחייבויות,2026Q3,Q3'26,,74810.253,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,xbrl,קבוצה,nci,זכויות שאינן מקנות שליטה,2026Q3,Q3'26,,169.443,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,xbrl,קבוצה,oci,רווח כולל לבעלי המניות,2026Q3,Q3'26,,373.77,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,xbrl,קבוצה,pretax,רווח לפני מס,2026Q3,Q3'26,,562.789,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,xbrl,קבוצה,profit,רווח נקי לבעלי המניות,2026Q3,Q3'26,,375.825,₪m
+2026-11-30,kpi,added,menora,מנורה מבטחים,xbrl,קבוצה,revenue,הכנסות (תג XBRL Revenue),2026Q3,Q3'26,,2233.184,₪m
+2026-11-30,kpi,added,more,מור,xbrl,קבוצה,assets,סך הנכסים,2026Q3,Q3'26,,1228.241,₪m
+2026-11-30,kpi,added,more,מור,xbrl,קבוצה,cfo,תזרים מפעילות שוטפת,2026Q3,Q3'26,,136.169,₪m
+2026-11-30,kpi,added,more,מור,xbrl,קבוצה,eps,רווח בסיסי למניה,2026Q3,Q3'26,,0.68,₪
+2026-11-30,kpi,added,more,מור,xbrl,קבוצה,equity,הון לבעלי המניות,2026Q3,Q3'26,,332.055,₪m
+2026-11-30,kpi,added,more,מור,xbrl,קבוצה,equity_all,סך ההון,2026Q3,Q3'26,,417.22,₪m
+2026-11-30,kpi,added,more,מור,xbrl,קבוצה,liabilities,סך ההתחייבויות,2026Q3,Q3'26,,811.021,₪m
+2026-11-30,kpi,added,more,מור,xbrl,קבוצה,nci,זכויות שאינן מקנות שליטה,2026Q3,Q3'26,,85.165,₪m
+2026-11-30,kpi,added,more,מור,xbrl,קבוצה,oci,רווח כולל לבעלי המניות,2026Q3,Q3'26,,49.956,₪m
+2026-11-30,kpi,added,more,מור,xbrl,קבוצה,pretax,רווח לפני מס,2026Q3,Q3'26,,94.074,₪m
+2026-11-30,kpi,added,more,מור,xbrl,קבוצה,profit,רווח נקי לבעלי המניות,2026Q3,Q3'26,,49.956,₪m
+2026-11-30,kpi,added,more,מור,xbrl,קבוצה,revenue,הכנסות (תג XBRL Revenue),2026Q3,Q3'26,,326.34,₪m
+2026-11-30,kpi,added,yelin,ילין לפידות,xbrl,קבוצה,assets,סך הנכסים,2026Q3,Q3'26,,264.158,₪m
+2026-11-30,kpi,added,yelin,ילין לפידות,xbrl,קבוצה,cfo,תזרים מפעילות שוטפת,2026Q3,Q3'26,,29.179,₪m
+2026-11-30,kpi,added,yelin,ילין לפידות,xbrl,קבוצה,eps,רווח בסיסי למניה,2026Q3,Q3'26,,1.95,₪
+2026-11-30,kpi,added,yelin,ילין לפידות,xbrl,קבוצה,equity,הון לבעלי המניות,2026Q3,Q3'26,,263.659,₪m
+2026-11-30,kpi,added,yelin,ילין לפידות,xbrl,קבוצה,equity_all,סך ההון,2026Q3,Q3'26,,263.659,₪m
+2026-11-30,kpi,added,yelin,ילין לפידות,xbrl,קבוצה,liabilities,סך ההתחייבויות,2026Q3,Q3'26,,0.499,₪m
+2026-11-30,kpi,added,yelin,ילין לפידות,xbrl,קבוצה,nci,זכויות שאינן מקנות שליטה,2026Q3,Q3'26,,0,₪m
+2026-11-30,kpi,added,yelin,ילין לפידות,xbrl,קבוצה,oci,רווח כולל לבעלי המניות,2026Q3,Q3'26,,28.709,₪m
+2026-11-30,kpi,added,yelin,ילין לפידות,xbrl,קבוצה,pretax,רווח לפני מס,2026Q3,Q3'26,,28.709,₪m
+2026-11-30,kpi,added,yelin,ילין לפידות,xbrl,קבוצה,profit,רווח נקי לבעלי המניות,2026Q3,Q3'26,,28.709,₪m
+2026-11-30,kpi,added,yelin,ילין לפידות,xbrl,קבוצה,revenue,הכנסות (תג XBRL Revenue),2026Q3,Q3'26,,29.668,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,managing_company|gem,גמל והשתלמות,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,160.608,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,managing_company|gem,גמל והשתלמות,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,15.824,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,managing_company|pen,פנסיה,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,26.967,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,managing_company|pen,פנסיה,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,5.556,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,managing_company|pg,פנסיה וגמל,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,187.575,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,managing_company|pg,פנסיה וגמל,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,21.38,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|gem,גמל והשתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,9.555,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|gem,גמל והשתלמות,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.5882,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|gem,גמל והשתלמות,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.5864,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|gem,גמל והשתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,-54.131,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|gem,גמל והשתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,109220,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|gem,גמל והשתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,106868,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|gem,גמל והשתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,62.5,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|gem,גמל והשתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-7007.9,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|hish,קרנות השתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,7.391,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|hish,קרנות השתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,-60.326,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|hish,קרנות השתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,40369.5,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|hish,קרנות השתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,39159.5,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|hish,קרנות השתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,111,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|hish,קרנות השתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-3411.7,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pen,פנסיה,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,2.852,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pen,פנסיה,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.2876,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pen,פנסיה,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.2869,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pen,פנסיה,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,-6.8,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pen,פנסיה,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,37499.9,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pen,פנסיה,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,37297.7,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pen,פנסיה,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,719.6,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pen,פנסיה,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-2195.7,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pg,פנסיה וגמל,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,5.942,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pg,פנסיה וגמל,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.5114,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pg,פנסיה וגמל,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.5099,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pg,פנסיה וגמל,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,-24.383,%
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pg,פנסיה וגמל,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,146719.8,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pg,פנסיה וגמל,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,144165.7,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pg,פנסיה וגמל,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,782.2,₪m
+2026-11-30,savings_q,added,altshuler,אלטשולר שחם,regulator|pg,פנסיה וגמל,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-9203.5,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,managing_company|gem,גמל והשתלמות,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,135.815,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,managing_company|gem,גמל והשתלמות,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,38.108,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|gem,גמל והשתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,8.239,%
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|gem,גמל והשתלמות,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.5937,%
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|gem,גמל והשתלמות,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.5929,%
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|gem,גמל והשתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,3.284,%
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|gem,גמל והשתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,91500.6,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|gem,גמל והשתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,92152.2,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|gem,גמל והשתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,963.6,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|gem,גמל והשתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-542.3,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|hish,קרנות השתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,8.459,%
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|hish,קרנות השתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,2.285,%
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|hish,קרנות השתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,44545.5,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|hish,קרנות השתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,44821.4,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|hish,קרנות השתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,539.6,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|hish,קרנות השתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-414.6,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|pg,פנסיה וגמל,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,3.798,%
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|pg,פנסיה וגמל,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,1.22,%
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|pg,פנסיה וגמל,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,91500.6,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|pg,פנסיה וגמל,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,92152.2,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|pg,פנסיה וגמל,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,963.6,₪m
+2026-11-30,savings_q,added,analyst,אנליסט,regulator|pg,פנסיה וגמל,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-542.3,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|gem,גמל והשתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,0.2,%
+2026-11-30,savings_q,added,ayalon,איילון,regulator|gem,גמל והשתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,17.47,%
+2026-11-30,savings_q,added,ayalon,איילון,regulator|gem,גמל והשתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,680.5,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|gem,גמל והשתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,2238.3,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|gem,גמל והשתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,184.5,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|gem,גמל והשתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,2057.1,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|hish,קרנות השתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,0.153,%
+2026-11-30,savings_q,added,ayalon,איילון,regulator|hish,קרנות השתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,14.813,%
+2026-11-30,savings_q,added,ayalon,איילון,regulator|hish,קרנות השתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,247,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|hish,קרנות השתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,809.6,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|hish,קרנות השתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,18.8,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|hish,קרנות השתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,791.7,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,2.087,%
+2026-11-30,savings_q,added,ayalon,איילון,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.7593,%
+2026-11-30,savings_q,added,ayalon,איילון,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,11654,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,12408.8,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|pg,פנסיה וגמל,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,0.092,%
+2026-11-30,savings_q,added,ayalon,איילון,regulator|pg,פנסיה וגמל,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,6.49,%
+2026-11-30,savings_q,added,ayalon,איילון,regulator|pg,פנסיה וגמל,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,680.5,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|pg,פנסיה וגמל,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,2238.3,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|pg,פנסיה וגמל,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,184.5,₪m
+2026-11-30,savings_q,added,ayalon,איילון,regulator|pg,פנסיה וגמל,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,2057.1,₪m
+2026-11-30,savings_q,added,clal,כלל,managing_company|gem,גמל והשתלמות,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,98.125,₪m
+2026-11-30,savings_q,added,clal,כלל,managing_company|gem,גמל והשתלמות,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,4.73,₪m
+2026-11-30,savings_q,added,clal,כלל,managing_company|pen,פנסיה,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,121.256,₪m
+2026-11-30,savings_q,added,clal,כלל,managing_company|pen,פנסיה,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,14.191,₪m
+2026-11-30,savings_q,added,clal,כלל,managing_company|pg,פנסיה וגמל,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,219.381,₪m
+2026-11-30,savings_q,added,clal,כלל,managing_company|pg,פנסיה וגמל,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,18.921,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|gem,גמל והשתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,7.293,%
+2026-11-30,savings_q,added,clal,כלל,regulator|gem,גמל והשתלמות,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.5022,%
+2026-11-30,savings_q,added,clal,כלל,regulator|gem,גמל והשתלמות,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.5007,%
+2026-11-30,savings_q,added,clal,כלל,regulator|gem,גמל והשתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,42.43,%
+2026-11-30,savings_q,added,clal,כלל,regulator|gem,גמל והשתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,78150.3,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|gem,גמל והשתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,81569.7,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|gem,גמל והשתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,1068.4,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|gem,גמל והשתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,4375.7,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|hish,קרנות השתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,7.271,%
+2026-11-30,savings_q,added,clal,כלל,regulator|hish,קרנות השתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,57.424,%
+2026-11-30,savings_q,added,clal,כלל,regulator|hish,קרנות השתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,36567.5,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|hish,קרנות השתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,38527.8,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|hish,קרנות השתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,756.1,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|hish,קרנות השתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,2385.8,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,17.88,%
+2026-11-30,savings_q,added,clal,כלל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.7851,%
+2026-11-30,savings_q,added,clal,כלל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,106304.8,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,106314.7,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|pen,פנסיה,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,15.22,%
+2026-11-30,savings_q,added,clal,כלל,regulator|pen,פנסיה,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.2503,%
+2026-11-30,savings_q,added,clal,כלל,regulator|pen,פנסיה,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.2498,%
+2026-11-30,savings_q,added,clal,כלל,regulator|pen,פנסיה,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,28.004,%
+2026-11-30,savings_q,added,clal,כלל,regulator|pen,פנסיה,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,193739.9,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|pen,פנסיה,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,199030.3,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|pen,פנסיה,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,1067.3,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|pen,פנסיה,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,5011.6,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|pg,פנסיה וגמל,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,11.566,%
+2026-11-30,savings_q,added,clal,כלל,regulator|pg,פנסיה וגמל,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.3227,%
+2026-11-30,savings_q,added,clal,כלל,regulator|pg,פנסיה וגמל,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.322,%
+2026-11-30,savings_q,added,clal,כלל,regulator|pg,פנסיה וגמל,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,33.363,%
+2026-11-30,savings_q,added,clal,כלל,regulator|pg,פנסיה וגמל,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,271890.2,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|pg,פנסיה וגמל,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,280600,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|pg,פנסיה וגמל,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,2135.7,₪m
+2026-11-30,savings_q,added,clal,כלל,regulator|pg,פנסיה וגמל,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,9387.3,₪m
+2026-11-30,savings_q,added,hachshara,הכשרה,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,5.858,%
+2026-11-30,savings_q,added,hachshara,הכשרה,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.8609,%
+2026-11-30,savings_q,added,hachshara,הכשרה,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,34402.2,₪m
+2026-11-30,savings_q,added,hachshara,הכשרה,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,34833.4,₪m
+2026-11-30,savings_q,added,harel,הראל,managing_company|gem,גמל והשתלמות,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,128.523,₪m
+2026-11-30,savings_q,added,harel,הראל,managing_company|gem,גמל והשתלמות,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,15.581,₪m
+2026-11-30,savings_q,added,harel,הראל,managing_company|pen,פנסיה,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,160.238,₪m
+2026-11-30,savings_q,added,harel,הראל,managing_company|pen,פנסיה,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,30.374,₪m
+2026-11-30,savings_q,added,harel,הראל,managing_company|pg,פנסיה וגמל,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,288.761,₪m
+2026-11-30,savings_q,added,harel,הראל,managing_company|pg,פנסיה וגמל,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,45.955,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|gem,גמל והשתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,9.753,%
+2026-11-30,savings_q,added,harel,הראל,regulator|gem,גמל והשתלמות,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.4842,%
+2026-11-30,savings_q,added,harel,הראל,regulator|gem,גמל והשתלמות,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.5274,%
+2026-11-30,savings_q,added,harel,הראל,regulator|gem,גמל והשתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,36.522,%
+2026-11-30,savings_q,added,harel,הראל,regulator|gem,גמל והשתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,106169.1,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|gem,גמל והשתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,109084.3,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|gem,גמל והשתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,1632.7,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|gem,גמל והשתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,3053.4,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|hish,קרנות השתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,8.734,%
+2026-11-30,savings_q,added,harel,הראל,regulator|hish,קרנות השתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,36.431,%
+2026-11-30,savings_q,added,harel,הראל,regulator|hish,קרנות השתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,44960.9,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|hish,קרנות השתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,46279.2,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|hish,קרנות השתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,770.4,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|hish,קרנות השתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,1222.9,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,15.12,%
+2026-11-30,savings_q,added,harel,הראל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.7647,%
+2026-11-30,savings_q,added,harel,הראל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,89943.9,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,89903.9,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|pen,פנסיה,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,17.104,%
+2026-11-30,savings_q,added,harel,הראל,regulator|pen,פנסיה,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.292,%
+2026-11-30,savings_q,added,harel,הראל,regulator|pen,פנסיה,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.2688,%
+2026-11-30,savings_q,added,harel,הראל,regulator|pen,פנסיה,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,13.228,%
+2026-11-30,savings_q,added,harel,הראל,regulator|pen,פנסיה,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,219538.7,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|pen,פנסיה,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,223670.9,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|pen,פנסיה,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,3136.8,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|pen,פנסיה,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-265.3,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|pg,פנסיה וגמל,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,13.715,%
+2026-11-30,savings_q,added,harel,הראל,regulator|pg,פנסיה וגמל,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.3546,%
+2026-11-30,savings_q,added,harel,הראל,regulator|pg,פנסיה וגמל,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.3438,%
+2026-11-30,savings_q,added,harel,הראל,regulator|pg,פנסיה וגמל,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,21.882,%
+2026-11-30,savings_q,added,harel,הראל,regulator|pg,פנסיה וגמל,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,325707.8,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|pg,פנסיה וגמל,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,332755.2,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|pg,פנסיה וגמל,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,4769.5,₪m
+2026-11-30,savings_q,added,harel,הראל,regulator|pg,פנסיה וגמל,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,2788.1,₪m
+2026-11-30,savings_q,added,meitav,מיטב,managing_company|gem,גמל והשתלמות,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,227.345,₪m
+2026-11-30,savings_q,added,meitav,מיטב,managing_company|gem,גמל והשתלמות,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,99.419,₪m
+2026-11-30,savings_q,added,meitav,מיטב,managing_company|pen,פנסיה,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,57.618,₪m
+2026-11-30,savings_q,added,meitav,מיטב,managing_company|pen,פנסיה,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,45.475,₪m
+2026-11-30,savings_q,added,meitav,מיטב,managing_company|pg,פנסיה וגמל,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,284.963,₪m
+2026-11-30,savings_q,added,meitav,מיטב,managing_company|pg,פנסיה וגמל,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,144.894,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|gem,גמל והשתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,14.618,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|gem,גמל והשתלמות,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.5704,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|gem,גמל והשתלמות,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.5694,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|gem,גמל והשתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,42.359,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|gem,גמל והשתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,159431.1,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|gem,גמל והשתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,163502.6,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|gem,גמל והשתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,1219.6,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|gem,גמל והשתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,4215.4,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|hish,קרנות השתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,12.844,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|hish,קרנות השתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,42.817,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|hish,קרנות השתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,66307.2,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|hish,קרנות השתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,68053.4,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|hish,קרנות השתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,537.2,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|hish,קרנות השתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,1805.5,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pen,פנסיה,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,6.999,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pen,פנסיה,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.2596,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pen,פנסיה,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.259,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pen,פנסיה,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,13.665,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pen,פנסיה,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,88769.5,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pen,פנסיה,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,91522.3,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pen,פנסיה,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,1616.5,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pen,פנסיה,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,1349.8,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pg,פנסיה וגמל,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,10.511,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pg,פנסיה וגמל,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.4592,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pg,פנסיה וגמל,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.4584,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pg,פנסיה וגמל,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,24.325,%
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pg,פנסיה וגמל,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,248200.6,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pg,פנסיה וגמל,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,255024.9,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pg,פנסיה וגמל,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,2836.1,₪m
+2026-11-30,savings_q,added,meitav,מיטב,regulator|pg,פנסיה וגמל,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,5565.2,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,managing_company|gem,גמל והשתלמות,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,69.604,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,managing_company|gem,גמל והשתלמות,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,21.2,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,managing_company|pen,פנסיה,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,245.593,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,managing_company|pen,פנסיה,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,98.614,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,managing_company|pg,פנסיה וגמל,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,315.197,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,managing_company|pg,פנסיה וגמל,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,119.814,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|gem,גמל והשתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,5.519,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|gem,גמל והשתלמות,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.4588,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|gem,גמל והשתלמות,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.4779,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|gem,גמל והשתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,8.215,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|gem,גמל והשתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,60683.9,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|gem,גמל והשתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,61731.2,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|gem,גמל והשתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,552,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|gem,גמל והשתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,502.1,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|hish,קרנות השתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,5.322,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|hish,קרנות השתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,11.865,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|hish,קרנות השתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,27628.6,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|hish,קרנות השתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,28198.3,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|hish,קרנות השתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,505.1,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|hish,קרנות השתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,144.1,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,6.563,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.7684,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,38823.5,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,39022.7,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pen,פנסיה,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,26.047,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pen,פנסיה,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.2923,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pen,פנסיה,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.2953,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pen,פנסיה,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,9.609,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pen,פנסיה,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,336032,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pen,פנסיה,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,340604.6,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pen,פנסיה,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,560.6,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pen,פנסיה,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,1525.2,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pg,פנסיה וגמל,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,16.583,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pg,פנסיה וגמל,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.3178,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pg,פנסיה וגמל,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.3225,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pg,פנסיה וגמל,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,9.091,%
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pg,פנסיה וגמל,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,396715.9,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pg,פנסיה וגמל,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,402335.8,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pg,פנסיה וגמל,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,1112.6,₪m
+2026-11-30,savings_q,added,menora,מנורה מבטחים,regulator|pg,פנסיה וגמל,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,2027.3,₪m
+2026-11-30,savings_q,added,migdal,מגדל,managing_company|gem,גמל והשתלמות,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,72.209,₪m
+2026-11-30,savings_q,added,migdal,מגדל,managing_company|gem,גמל והשתלמות,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,6.275,₪m
+2026-11-30,savings_q,added,migdal,מגדל,managing_company|pen,פנסיה,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,152.414,₪m
+2026-11-30,savings_q,added,migdal,מגדל,managing_company|pen,פנסיה,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,21.209,₪m
+2026-11-30,savings_q,added,migdal,מגדל,managing_company|pg,פנסיה וגמל,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,224.623,₪m
+2026-11-30,savings_q,added,migdal,מגדל,managing_company|pg,פנסיה וגמל,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,27.484,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|gem,גמל והשתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,5.316,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|gem,גמל והשתלמות,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.5058,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|gem,גמל והשתלמות,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.5057,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|gem,גמל והשתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,29.917,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|gem,גמל והשתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,57105.2,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|gem,גמל והשתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,59453.3,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|gem,גמל והשתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,960.7,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|gem,גמל והשתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,2877.9,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|hish,קרנות השתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,6.4,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|hish,קרנות השתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,26.759,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|hish,קרנות השתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,32890.6,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|hish,קרנות השתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,33911.2,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|hish,קרנות השתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,509.8,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|hish,קרנות השתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,954.3,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,28.957,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.3523,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,171909.4,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,172176.4,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pen,פנסיה,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,17.274,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pen,פנסיה,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.2758,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pen,פנסיה,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.2731,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pen,פנסיה,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,23.167,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pen,פנסיה,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,221082,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pen,פנסיה,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,225888.2,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pen,פנסיה,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,2782.1,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pen,פנסיה,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,2246.7,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pg,פנסיה וגמל,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,11.761,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pg,פנסיה וגמל,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.323,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pg,פנסיה וגמל,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.3205,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pg,פנסיה וגמל,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,25.675,%
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pg,פנסיה וגמל,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,278187.2,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pg,פנסיה וגמל,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,285341.5,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pg,פנסיה וגמל,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,3742.9,₪m
+2026-11-30,savings_q,added,migdal,מגדל,regulator|pg,פנסיה וגמל,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,5124.6,₪m
+2026-11-30,savings_q,added,more,מור,managing_company|gem,גמל והשתלמות,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,194.135,₪m
+2026-11-30,savings_q,added,more,מור,managing_company|gem,גמל והשתלמות,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,50.201,₪m
+2026-11-30,savings_q,added,more,מור,managing_company|pen,פנסיה,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,17.429,₪m
+2026-11-30,savings_q,added,more,מור,managing_company|pen,פנסיה,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,-1.998,₪m
+2026-11-30,savings_q,added,more,מור,managing_company|pg,פנסיה וגמל,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,211.564,₪m
+2026-11-30,savings_q,added,more,מור,managing_company|pg,פנסיה וגמל,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,48.203,₪m
+2026-11-30,savings_q,added,more,מור,regulator|gem,גמל והשתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,10.585,%
+2026-11-30,savings_q,added,more,מור,regulator|gem,גמל והשתלמות,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.665,%
+2026-11-30,savings_q,added,more,מור,regulator|gem,גמל והשתלמות,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.6641,%
+2026-11-30,savings_q,added,more,מור,regulator|gem,גמל והשתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,7.283,%
+2026-11-30,savings_q,added,more,מור,regulator|gem,גמל והשתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,116780.8,₪m
+2026-11-30,savings_q,added,more,מור,regulator|gem,גמל והשתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,118387.4,₪m
+2026-11-30,savings_q,added,more,מור,regulator|gem,גמל והשתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,904.5,₪m
+2026-11-30,savings_q,added,more,מור,regulator|gem,גמל והשתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,30,₪m
+2026-11-30,savings_q,added,more,מור,regulator|hish,קרנות השתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,9.657,%
+2026-11-30,savings_q,added,more,מור,regulator|hish,קרנות השתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,8.976,%
+2026-11-30,savings_q,added,more,מור,regulator|hish,קרנות השתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,50455.9,₪m
+2026-11-30,savings_q,added,more,מור,regulator|hish,קרנות השתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,51166.4,₪m
+2026-11-30,savings_q,added,more,מור,regulator|hish,קרנות השתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,479.4,₪m
+2026-11-30,savings_q,added,more,מור,regulator|hish,קרנות השתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,11.7,₪m
+2026-11-30,savings_q,added,more,מור,regulator|pen,פנסיה,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,1.777,%
+2026-11-30,savings_q,added,more,מור,regulator|pen,פנסיה,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.3173,%
+2026-11-30,savings_q,added,more,מור,regulator|pen,פנסיה,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.3173,%
+2026-11-30,savings_q,added,more,מור,regulator|pen,פנסיה,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,9.039,%
+2026-11-30,savings_q,added,more,מור,regulator|pen,פנסיה,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,21970.1,₪m
+2026-11-30,savings_q,added,more,מור,regulator|pen,פנסיה,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,23236.1,₪m
+2026-11-30,savings_q,added,more,מור,regulator|pen,פנסיה,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,570.4,₪m
+2026-11-30,savings_q,added,more,מור,regulator|pen,פנסיה,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,1391.8,₪m
+2026-11-30,savings_q,added,more,מור,regulator|pg,פנסיה וגמל,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,5.837,%
+2026-11-30,savings_q,added,more,מור,regulator|pg,פנסיה וגמל,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.6099,%
+2026-11-30,savings_q,added,more,מור,regulator|pg,פנסיה וגמל,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.6092,%
+2026-11-30,savings_q,added,more,מור,regulator|pg,פנסיה וגמל,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,8.387,%
+2026-11-30,savings_q,added,more,מור,regulator|pg,פנסיה וגמל,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,138750.9,₪m
+2026-11-30,savings_q,added,more,מור,regulator|pg,פנסיה וגמל,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,141623.5,₪m
+2026-11-30,savings_q,added,more,מור,regulator|pg,פנסיה וגמל,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,1474.9,₪m
+2026-11-30,savings_q,added,more,מור,regulator|pg,פנסיה וגמל,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,1421.8,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,managing_company|gem,גמל והשתלמות,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,164.63,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,managing_company|gem,גמל והשתלמות,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,34.66,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,managing_company|pen,פנסיה,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,115.273,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,managing_company|pen,פנסיה,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,19.411,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,managing_company|pg,פנסיה וגמל,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,279.903,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,managing_company|pg,פנסיה וגמל,op_mc,רווח תפעולי: דמי ניהול − שיווק ומכירה − הנהלה וכלליות · דוח החברה המנהלת,2026Q3,Q3'26,,54.071,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|gem,גמל והשתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,10.054,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|gem,גמל והשתלמות,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.5923,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|gem,גמל והשתלמות,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.574,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|gem,גמל והשתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,4.143,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|gem,גמל והשתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,111184.4,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|gem,גמל והשתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,112450.9,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|gem,גמל והשתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,1024.9,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|gem,גמל והשתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-493.3,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|hish,קרנות השתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,9.415,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|hish,קרנות השתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,1.515,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|hish,קרנות השתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,49346.4,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|hish,קרנות השתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,49883.5,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|hish,קרנות השתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,632.7,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|hish,קרנות השתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-549.8,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,23.446,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.7465,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,138150.7,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|ins,ביטוחי מנהלים ופוליסות חיסכון,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,139405.6,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pen,פנסיה,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,12.548,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pen,פנסיה,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.286,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pen,פנסיה,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.2803,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pen,פנסיה,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,8.842,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pen,פנסיה,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,161230.1,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pen,פנסיה,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,164093.4,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pen,פנסיה,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,2481.7,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pen,פנסיה,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-562.4,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pg,פנסיה וגמל,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,11.398,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pg,פנסיה וגמל,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.411,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pg,פנסיה וגמל,fee_yield_rep,"תשואת דמי ניהול על נכסים מדווחים, שנתי",2026Q3,Q3'26,,0.4009,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pg,פנסיה וגמל,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,7.096,%
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pg,פנסיה וגמל,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,272414.6,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pg,פנסיה וגמל,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,276544.3,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pg,פנסיה וגמל,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,3506.6,₪m
+2026-11-30,savings_q,added,phoenix,הפניקס,regulator|pg,פנסיה וגמל,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-1055.8,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,managing_company|gem,גמל והשתלמות,fees_mc,"הכנסות מדמי ניהול, נטו · דוח החברה המנהלת (באור מגזרים)",2026Q3,Q3'26,,129.304,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|gem,גמל והשתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,6.904,%
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|gem,גמל והשתלמות,fee_yield_reg,"תשואת דמי ניהול על נכסי הרשות, שנתי",2026Q3,Q3'26,,0.65,%
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|gem,גמל והשתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,-42.386,%
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|gem,גמל והשתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,79569.1,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|gem,גמל והשתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,77222.8,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|gem,גמל והשתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,137.5,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|gem,גמל והשתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-5576,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|hish,קרנות השתלמות,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,7.503,%
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|hish,קרנות השתלמות,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,-53.109,%
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|hish,קרנות השתלמות,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,40988.4,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|hish,קרנות השתלמות,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,39753.8,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|hish,קרנות השתלמות,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,228.7,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|hish,קרנות השתלמות,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-3134.5,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|pg,פנסיה וגמל,aum_share,נתח מנכסי השוק,2026Q3,Q3'26,,3.183,%
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|pg,פנסיה וגמל,flow_share,נתח מהצבירה נטו של השוק,2026Q3,Q3'26,,-15.746,%
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|pg,פנסיה וגמל,reg_aum_avg,"נכסים ממוצעים ברבעון (רשות, טרפז על ארבעה סופי חודש)",2026Q3,Q3'26,,79569.1,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|pg,פנסיה וגמל,reg_aum_end,נכסים לסוף הרבעון (רשות),2026Q3,Q3'26,,77222.8,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|pg,פנסיה וגמל,reg_organic,צבירה אורגנית ברבעון (רשות),2026Q3,Q3'26,,137.5,₪m
+2026-11-30,savings_q,added,yelin,ילין לפידות,regulator|pg,פנסיה וגמל,reg_transfers,העברות נטו ברבעון (רשות),2026Q3,Q3'26,,-5576,₪m
+2026-11-30,solvency,changed,clal,כלל,clal_insurance|na,כלל ביטוח,mcr,סף הון (MCR),2025Q4,Q4'25,2650,2473,₪m
+2026-11-30,solvency,changed,clal,כלל,clal_insurance|na,כלל ביטוח,mcr,סף הון (MCR),2025FY,FY'25,2650,2473,₪m
+2026-11-30,solvency,added,ayalon,איילון,group|na,group,solvency_ratio_with_transitional,"יחס כושר פירעון, עם הוראות מעבר",2026Q2,Q2'26,,157,%
+2026-11-30,solvency,added,ayalon,איילון,group|na,group,solvency_ratio_without_transitional,"יחס כושר פירעון, ללא הוראות מעבר",2026Q2,Q2'26,,151,%
+2026-11-30,solvency,added,ayalon,איילון,group|na,group,solvency_surplus,עודף הון,2026Q2,Q2'26,,1082.095,₪m
+2026-11-30,solvency,added,ayalon,איילון,statements,,sr_w,"יחס כושר פירעון, עם הוראות מעבר",2026Q2,Q2'26,,157,%
+2026-11-30,solvency,added,ayalon,איילון,statements,,sr_wo,"יחס כושר פירעון, ללא הוראות מעבר",2026Q2,Q2'26,,151,%
+2026-11-30,solvency,added,clal,כלל,clal_insurance_without_transitional|na,"כלל ביטוח, ללא הוראות מעבר",solvency_surplus,עודף הון,2026Q2,Q2'26,,5935,₪m
+2026-11-30,solvency,added,clal,כלל,clal_insurance|na,כלל ביטוח,mcr,סף הון (MCR),2026Q2,Q2'26,,2533,₪m
+2026-11-30,solvency,added,clal,כלל,clal_insurance|na,כלל ביטוח,own_funds,הון עצמי לעניין SCR,2026Q2,Q2'26,,18147,₪m
+2026-11-30,solvency,added,clal,כלל,clal_insurance|na,כלל ביטוח,own_funds_for_mcr,הון עצמי לעניין MCR,2025Q4,Q4'25,,12261,₪m
+2026-11-30,solvency,added,clal,כלל,clal_insurance|na,כלל ביטוח,own_funds_for_mcr,הון עצמי לעניין MCR,2025FY,FY'25,,12261,₪m
+2026-11-30,solvency,added,clal,כלל,clal_insurance|na,כלל ביטוח,own_funds_for_mcr,הון עצמי לעניין MCR,2026Q2,Q2'26,,14158,₪m
+2026-11-30,solvency,added,clal,כלל,clal_insurance|na,כלל ביטוח,scr,הון נדרש (SCR),2026Q2,Q2'26,,10133,₪m
+2026-11-30,solvency,added,clal,כלל,clal_insurance|na,כלל ביטוח,solvency_ratio_with_transitional,"יחס כושר פירעון, עם הוראות מעבר",2026Q2,Q2'26,,179,%
+2026-11-30,solvency,added,clal,כלל,clal_insurance|na,כלל ביטוח,solvency_ratio_without_transitional,"יחס כושר פירעון, ללא הוראות מעבר",2026Q2,Q2'26,,155,%
+2026-11-30,solvency,added,clal,כלל,clal_insurance|na,כלל ביטוח,solvency_surplus,עודף הון,2026Q2,Q2'26,,8014,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,bscr,BSCR (לפני תפעולי והתאמות),2026Q2,Q2'26,,12651.789,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,eco_assets,סך כל הנכסים,2025Q4,Q4'25,,164230.063,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,eco_assets,סך כל הנכסים,2026Q2,Q2'26,,169507.224,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,eco_be,התחייבויות בגין חוזי ביטוח וחוזי השקעה שאינם תלויי תשואה,2025Q4,Q4'25,,124326.962,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,eco_be,התחייבויות בגין חוזי ביטוח וחוזי השקעה שאינם תלויי תשואה,2026Q2,Q2'26,,128220.71,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,eco_excess,סך כל ההון,2025Q4,Q4'25,,11307.379,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,eco_excess,סך כל ההון,2026Q2,Q2'26,,11553.644,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,eco_rm,מרווח סיכון RM,2025Q4,Q4'25,,7492.759,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,eco_rm,מרווח סיכון RM,2026Q2,Q2'26,,7555.698,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,m_counterparty,SCR · צד נגדי,2026Q2,Q2'26,,351.211,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,m_div,SCR · השפעת פיזור,2026Q2,Q2'26,,-6112.266,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,m_health,SCR · חיתום בריאות,2026Q2,Q2'26,,5883.234,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,m_intangible,SCR · בלתי מוחשיים,2026Q2,Q2'26,,15.734,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,m_lac_dt,"SCR · ספיגת הפסדים, מס נדחה",2026Q2,Q2'26,,-3190.378,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,m_life,SCR · חיתום חיים,2026Q2,Q2'26,,4339.783,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,m_managers,SCR · חברות מנהלות,2026Q2,Q2'26,,299.883,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,m_market,SCR · שוק,2026Q2,Q2'26,,6972.804,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,m_nonlife,SCR · חיתום כללי,2026Q2,Q2'26,,1201.289,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,m_operational,SCR · תפעולי,2026Q2,Q2'26,,371.399,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,mcr,MCR,2026Q2,Q2'26,,2533.173,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,of_w,הון עצמי לעניין SCR,2026Q2,Q2'26,,18146.776,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,of_wo,"הון עצמי לעניין SCR, ללא הוראות מעבר",2026Q2,Q2'26,,16728.035,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,ofa_w,הון עצמי לעניין הון נדרש לכושר פירעון,2026Q2,Q2'26,,18146.776,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,ofa_wo,הון עצמי לעניין הון נדרש לכושר פירעון,2026Q2,Q2'26,,16728.035,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,ofm,הון עצמי לעניין MCR,2026Q2,Q2'26,,14157.513,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,rdf_wo,חברת ביטוח תהיה רשאית לחלק דיבידנד רק אם לאחר ביצוע החלוקה יש לחברה יחס כושר פירעון לפי חו,2026Q2,Q2'26,,100,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,scr_w,SCR,2026Q2,Q2'26,,10132.693,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,scr_wo,"SCR, ללא הוראות מעבר",2026Q2,Q2'26,,10793.126,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,sr_w,"יחס כושר פירעון, עם הוראות מעבר",2026Q2,Q2'26,,179,%
+2026-11-30,solvency,added,clal,כלל,solvency_report,,sr_wo,"יחס כושר פירעון, ללא הוראות מעבר",2026Q2,Q2'26,,155,%
+2026-11-30,solvency,added,clal,כלל,solvency_report,,sra_w,יחס כושר פירעון ב,2026Q2,Q2'26,,179,%
+2026-11-30,solvency,added,clal,כלל,solvency_report,,sra_wo,יחס כושר פירעון כלכלי ב,2026Q2,Q2'26,,155,%
+2026-11-30,solvency,added,clal,כלל,solvency_report,,su_w,עודף הון,2026Q2,Q2'26,,8014.083,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,su_wo,"עודף הון, ללא הוראות מעבר",2026Q2,Q2'26,,5934.909,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,sua_w,עודף,2026Q2,Q2'26,,8014.083,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,sua_wo,עודף,2026Q2,Q2'26,,5934.909,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,sut_wo,"עודף הון ביחס ליעד (אלפי ש""ח)",2026Q2,Q2'26,,4315.94,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,t1,רובד 1,2026Q2,Q2'26,,13650.879,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,t1b,רובד 1 בסיסי,2026Q2,Q2'26,,11313.114,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,t1r,רובד 1 נוסף,2026Q2,Q2'26,,2337.765,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,t2,רובד 2,2026Q2,Q2'26,,4495.897,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,tdt,ניכוי בתקופת הפריסה,2026Q2,Q2'26,,-1900.527,₪m
+2026-11-30,solvency,added,clal,כלל,solvency_report,,tg_wo,יעד יחס כושר הפירעון הכלכלי של הדירקטוריון (אחוזים),2026Q2,Q2'26,,115,%
+2026-11-30,solvency,added,clal,כלל,solvency_report,,tgm_w,נקבע יעד יחס כושר פירעון מינימאלי יציבותי של 135%,2026Q2,Q2'26,,135,%
+2026-11-30,solvency,added,clal,כלל,solvency_report,,tgr_w,שיחס כושר פירעון כלכלי של החברה יעמוד בטווח של 150%-170%,2026Q2,Q2'26,,150,%
+2026-11-30,solvency,added,clal,כלל,statements,,of,הון עצמי כלכלי מוכר,2026Q2,Q2'26,,18147,₪m
+2026-11-30,solvency,added,clal,כלל,statements,,scr,הון נדרש (SCR),2026Q2,Q2'26,,10133,₪m
+2026-11-30,solvency,added,clal,כלל,statements,,sr_w,"יחס כושר פירעון, עם הוראות מעבר",2026Q2,Q2'26,,179,%
+2026-11-30,solvency,added,clal,כלל,statements,,sr_wo,"יחס כושר פירעון, ללא הוראות מעבר",2026Q2,Q2'26,,155,%
+2026-11-30,solvency,added,clal,כלל,statements,,su,עודף הון,2026Q2,Q2'26,,8014,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,mcr,סף הון (MCR),2026Q2,Q2'26,,536.976,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,own_funds,הון עצמי לעניין SCR,2026Q2,Q2'26,,1368.529,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,own_funds_for_mcr,הון עצמי לעניין MCR,2026Q2,Q2'26,,1013.534,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,own_funds_with_transitional,"הון עצמי לעניין SCR, עם הוראות מעבר",2026Q2,Q2'26,,1435.029,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,own_funds_with_transitional_after_capital_actions,"הון עצמי לעניין SCR, עם הוראות מעבר, אחרי פעולות הון",2026Q2,Q2'26,,1435.029,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,scr,הון נדרש (SCR),2026Q2,Q2'26,,1203.377,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,scr_with_transitional,"הון נדרש (SCR), עם הוראות מעבר",2026Q2,Q2'26,,1193.28,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,solvency_ratio_with_transitional,"יחס כושר פירעון, עם הוראות מעבר",2026Q2,Q2'26,,120.3,%
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,solvency_ratio_with_transitional_after_capital_actions,"יחס כושר פירעון, עם הוראות מעבר, לאחר פעולות הון",2026Q2,Q2'26,,120.3,%
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,solvency_ratio_without_transitional,"יחס כושר פירעון, ללא הוראות מעבר",2026Q2,Q2'26,,113.7,%
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,solvency_ratio_without_transitional_after_capital_actions,"יחס כושר פירעון, ללא הוראות מעבר, לאחר פעולות הון",2026Q2,Q2'26,,113.7,%
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,solvency_surplus,עודף הון,2026Q2,Q2'26,,165.152,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,solvency_surplus_with_transitional,"עודף הון, עם הוראות מעבר",2026Q2,Q2'26,,241.749,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,hachshara_insurance|na,hachshara_insurance,solvency_surplus_with_transitional_after_capital_actions,"עודף הון, עם הוראות מעבר, לאחר פעולות הון",2026Q2,Q2'26,,241.749,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,statements,,of,הון עצמי כלכלי מוכר,2026Q2,Q2'26,,1435.029,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,statements,,scr,הון נדרש (SCR),2026Q2,Q2'26,,1203.377,₪m
+2026-11-30,solvency,added,hachshara,הכשרה,statements,,sr_w,"יחס כושר פירעון, עם הוראות מעבר",2026Q2,Q2'26,,120.3,%
+2026-11-30,solvency,added,hachshara,הכשרה,statements,,sr_wo,"יחס כושר פירעון, ללא הוראות מעבר",2026Q2,Q2'26,,113.7,%
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|na,מנורה ביטוח,mcr,סף הון (MCR),2026Q2,Q2'26,,1413.546,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|na,מנורה ביטוח,solvency_ratio_with_transitional,"יחס כושר פירעון, עם הוראות מעבר",2026Q2,Q2'26,,171.8,%
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|na,מנורה ביטוח,solvency_ratio_with_transitional_after_capital_actions,"יחס כושר פירעון, עם הוראות מעבר, לאחר פעולות הון",2025Q4,Q4'25,,172.3,%
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|na,מנורה ביטוח,solvency_ratio_with_transitional_after_capital_actions,"יחס כושר פירעון, עם הוראות מעבר, לאחר פעולות הון",2025FY,FY'25,,172.3,%
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|na,מנורה ביטוח,solvency_ratio_with_transitional_after_capital_actions,"יחס כושר פירעון, עם הוראות מעבר, לאחר פעולות הון",2026Q2,Q2'26,,175.6,%
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|na,מנורה ביטוח,solvency_ratio_without_transitional,"יחס כושר פירעון, ללא הוראות מעבר",2026Q2,Q2'26,,163.3,%
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|na,מנורה ביטוח,solvency_surplus,עודף הון,2026Q2,Q2'26,,3846.065,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|na,מנורה ביטוח,solvency_surplus_without_transitional,"עודף הון, ללא הוראות מעבר",2026Q2,Q2'26,,3467.025,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|with_transitional,מנורה ביטוח · with_transitional,own_funds,הון עצמי לעניין SCR,2025Q4,Q4'25,,9077.805,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|with_transitional,מנורה ביטוח · with_transitional,own_funds,הון עצמי לעניין SCR,2025FY,FY'25,,9077.805,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|with_transitional,מנורה ביטוח · with_transitional,own_funds,הון עצמי לעניין SCR,2026Q2,Q2'26,,9201.065,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|with_transitional,מנורה ביטוח · with_transitional,scr,הון נדרש (SCR),2025Q4,Q4'25,,5267.207,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|with_transitional,מנורה ביטוח · with_transitional,scr,הון נדרש (SCR),2025FY,FY'25,,5267.207,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|with_transitional,מנורה ביטוח · with_transitional,scr,הון נדרש (SCR),2026Q2,Q2'26,,5355,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|without_transitional,מנורה ביטוח · without_transitional,own_funds,הון עצמי לעניין SCR,2025Q4,Q4'25,,8806.507,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|without_transitional,מנורה ביטוח · without_transitional,own_funds,הון עצמי לעניין SCR,2025FY,FY'25,,8806.507,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|without_transitional,מנורה ביטוח · without_transitional,own_funds,הון עצמי לעניין SCR,2026Q2,Q2'26,,8941.248,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|without_transitional,מנורה ביטוח · without_transitional,scr,הון נדרש (SCR),2025Q4,Q4'25,,5399.539,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|without_transitional,מנורה ביטוח · without_transitional,scr,הון נדרש (SCR),2025FY,FY'25,,5399.539,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,Menora Insurance|without_transitional,מנורה ביטוח · without_transitional,scr,הון נדרש (SCR),2026Q2,Q2'26,,5474.223,₪m
+2026-11-30,solvency,added,menora,מנורה מבטחים,statements,,sr_w,"יחס כושר פירעון, עם הוראות מעבר",2026Q2,Q2'26,,171.8,%
+2026-11-30,solvency,added,menora,מנורה מבטחים,statements,,sr_wo,"יחס כושר פירעון, ללא הוראות מעבר",2026Q2,Q2'26,,163.3,%
 2026-11-27,ifrs17,changed,ayalon,איילון,group|resolved,,csm_resolved,"CSM, יתרת סגירה",2024Q1,Q1'24,1209.509,1020.699,₪m
 2026-11-27,ifrs17,changed,ayalon,איילון,group|resolved,,csm_resolved,"CSM, יתרת סגירה",2024Q3,Q3'24,1282.845,1080.177,₪m
 2026-11-27,ifrs17,changed,ayalon,איילון,health|gross,health · ברוטו,csm_closing,CSM: יתרת סגירה,2024Q4,Q4'24,560.877,560.876,₪m

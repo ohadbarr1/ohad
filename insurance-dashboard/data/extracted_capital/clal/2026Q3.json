@@ -1,0 +1,23 @@
+{
+ "company": "clal",
+ "period": "2026Q3",
+ "report_id": 1785194,
+ "entity": "כלל חברה לביטוח בע\"מ",
+ "unit": "NIS millions",
+ "purpose": "distributions by the insurer subsidiary declared after the 30.06.2026 calculation date of its economic solvency report (the report states the 18.08.2026 distribution was taken into account in the 30.06.2026 ratio)",
+ "facts": [
+  {
+   "metric": "insurer_dividend_after_solvency_report",
+   "segment": "insurer",
+   "basis": "na",
+   "window": "instant",
+   "date": "2026-08-18",
+   "value": 200,
+   "page_he": 6,
+   "label": "ביום 18 באוגוסט 2026 אישר דירקטוריון כלל ביטוח חלוקת דיבידנד ביניים, בסך של 200 מיליוני ש\"ח",
+   "source": "text",
+   "note": "Paid 19 Aug 2026; approx. 22% of Clal Insurance comprehensive income for the six months to 30 Jun 2026. Also stated in the solvency report (rid 1785227, section 8.2) as taken into account in the 30 Jun 2026 ratio."
+  }
+ ],
+ "not_found": []
+}

@@ -5,11 +5,254 @@
 <link>https://fox-research-il.web.app/feed</link>
 <description>כל שינוי שהנתונים של fox נושאים: דוחות כספיים במאיה, הצגות מחדש, חודשי נתוני רשות שוק ההון, דמי ניהול, יחסי כושר פירעון, יעדי הנהלה. כל מספר עם המקור שלו.</description>
 <language>he</language>
-<lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0200</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0200</lastBuildDate>
 <ttl>360</ttl>
 <atom:link href="https://fox-research-il.web.app/feed.xml" rel="self" type="application/rss+xml"/>
 <generator>fox pipeline/build_rss.py</generator>
 <image><url>https://fox-research-il.web.app/icons/icon-192.png</url><title>fox · מה השתנה</title><link>https://fox-research-il.web.app/feed</link></image>
+<item>
+<title>הכשרה · כושר פירעון: יחס כושר פירעון ליום Q2'26, דוח רבעוני Q3'26 (120.1% → 120.3%)</title>
+<link>https://fox-research-il.web.app/card/hachshara/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/solv:hachshara:2026-06-30</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>יחס כושר פירעון</category>
+<category>הכשרה</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר: 120.3% (Q2'26), לעומת 120.1% (Q4'25); שינוי +0.20&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1785001-1786000/P1785624-00.pdf#page=15"&gt;הכשרה, דוח רבעוני Q3'26 · עמ׳ 15&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: 2026-06-30 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/hachshara/2026Q3"&gt;https://fox-research-il.web.app/card/hachshara/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>כלל · כושר פירעון: יחס כושר פירעון ליום Q2'26, דוח רבעוני Q3'26 (180.0% → 179.0%)</title>
+<link>https://fox-research-il.web.app/card/clal/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/solv:clal:2026-06-30</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>יחס כושר פירעון</category>
+<category>כלל</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר: 179.0% (Q2'26), לעומת 180.0% (Q1'26); שינוי −1.00&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1785001-1786000/P1785194-00.pdf#page=24"&gt;כלל, דוח רבעוני Q3'26 · עמ׳ 24&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: 2026-06-30 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/clal/2026Q3"&gt;https://fox-research-il.web.app/card/clal/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>הכשרה · הצגה מחדש: דוח רבעוני Q3'26 הציג מחדש תקופות קודמות</title>
+<link>https://fox-research-il.web.app/restatements?co=hachshara&amp;season=2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/restate:hachshara:1785624</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>הצגה מחדש</category>
+<category>הכשרה</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 3&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 1&lt;/p&gt;&lt;p&gt;מזומנים נטו שנבעו מפעילות (ששימשו לפעילות) שוטפת: · FY'25: 530.9 מיליוני ש"ח (לראשונה), לעומת 480.9 (מחדש); שינוי −50.0 (−9.4%)&lt;/p&gt;&lt;p&gt;פרמיות ברוטו · כללי · ברוטו · 9M'25: 1,213 מיליוני ש"ח (לראשונה), לעומת 1,213 (מחדש); שינוי 0.0 (0.0%)&lt;/p&gt;&lt;p&gt;פרמיות ברוטו · כללי · ברוטו · Q3'25: 366.9 מיליוני ש"ח (לראשונה), לעומת 366.9 (מחדש); שינוי 0.0 (0.0%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1785001-1786000/P1785624-00.pdf"&gt;הכשרה, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=hachshara&amp;amp;season=2026Q3"&gt;https://fox-research-il.web.app/restatements?co=hachshara&amp;amp;season=2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>כלל · הצגה מחדש: דוח רבעוני Q3'26 הציג מחדש תקופות קודמות</title>
+<link>https://fox-research-il.web.app/restatements?co=clal&amp;season=2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/restate:clal:1785194</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>הצגה מחדש</category>
+<category>כלל</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 3&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 3&lt;/p&gt;&lt;p&gt;CSM: יתרת פתיחה · חיים ובריאות · בשייר · Q2'25: 10,312 מיליוני ש"ח (לראשונה), לעומת 10,059 (מחדש); שינוי −253.0 (−2.5%)&lt;/p&gt;&lt;p&gt;סף הון (MCR) · כלל ביטוח · Q4'25: 2,650 מיליוני ש"ח (לראשונה), לעומת 2,473 (מחדש); שינוי −177.0 (−6.7%)&lt;/p&gt;&lt;p&gt;פרמיה משונתת, עסק חדש · חיים וחיסכון · ברוטו · FY'25: 147.0 מיליוני ש"ח (לראשונה), לעומת 152.0 (מחדש); שינוי +5.0 (+3.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1785001-1786000/P1785194-00.pdf"&gt;כלל, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=clal&amp;amp;season=2026Q3"&gt;https://fox-research-il.web.app/restatements?co=clal&amp;amp;season=2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>הכשרה · דוח: דוח רבעוני Q3'26</title>
+<link>https://fox-research-il.web.app/card/hachshara/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1785624</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>דוח כספי חדש</category>
+<category>הכשרה</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 20.5 מיליוני ש"ח (Q3'26), לעומת 37.3 (Q2'26); שינוי −16.8 (−45.0%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 20.5 מיליוני ש"ח (Q3'26), לעומת 37.3 (Q2'26); שינוי −16.8 (−45.0%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 17.2 מיליוני ש"ח (Q3'26), לעומת 71.6 (Q2'26); שינוי −54.4 (−76.0%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 619.5 מיליוני ש"ח (Q3'26), לעומת 599.0 (Q2'26); שינוי +20.5 (+3.4%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · חיים וחיסכון): 199.6 מיליוני ש"ח (Q3'26), לעומת 200.3 (Q2'26); שינוי −0.7 (−0.3%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 120.3% (Q2'26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1785001-1786000/P1785624-00.pdf"&gt;הכשרה, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/hachshara/2026Q3"&gt;https://fox-research-il.web.app/card/hachshara/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>כלל · דוח: דוח רבעוני Q3'26</title>
+<link>https://fox-research-il.web.app/card/clal/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1785194</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>דוח כספי חדש</category>
+<category>כלל</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 539.0 מיליוני ש"ח (Q3'26), לעומת 617.0 (Q2'26); שינוי −78.0 (−12.6%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 541.0 מיליוני ש"ח (Q3'26), לעומת 614.0 (Q2'26); שינוי −73.0 (−11.9%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 416.0 מיליוני ש"ח (Q3'26), לעומת 466.0 (Q2'26); שינוי −50.0 (−10.7%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 11,936 מיליוני ש"ח (Q3'26), לעומת 11,542 (Q2'26); שינוי +394.0 (+3.4%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · חיים ובריאות): 10,732 מיליוני ש"ח (Q3'26), לעומת 10,436 (Q2'26); שינוי +296.0 (+2.8%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 179.0% (Q2'26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1785001-1786000/P1785194-00.pdf"&gt;כלל, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/clal/2026Q3"&gt;https://fox-research-il.web.app/card/clal/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>Q3'26 הכשרה · 8 שינויים</title>
+<link>https://fox-research-il.web.app/company/hachshara?p=2026Q3#rd-changes</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:hachshara:2026Q3</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>שינויים מהותיים בדוח</category>
+<category>הכשרה</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווחים אחרים מהשקעות, נטו: 1.4 מיליוני ש"ח (Q3'26), לעומת 54.5 (Q3'25); שינוי −53.1 (−97.5%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 17.2 מיליוני ש"ח (Q3'26), לעומת 36.4 (Q3'25); שינוי −19.3 (−52.9%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 619.5 מיליוני ש"ח (Q3'26), לעומת 599.0 (Q2'26); שינוי +20.5 (+3.4%)&lt;/p&gt;&lt;p&gt;הוצאות משירותי ביטוח: 384.1 מיליוני ש"ח (Q3'26), לעומת 356.4 (Q3'25); שינוי +27.7 (+7.8%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח לפני ביטוחי משנה מוחזקים: 59.3 מיליוני ש"ח (Q3'26), לעומת 80.1 (Q3'25); שינוי −20.9 (−26.0%)&lt;/p&gt;&lt;p&gt;הכנסות מדמי ניהול: 63.3 מיליוני ש"ח (Q3'26), לעומת 55.8 (Q3'25); שינוי +7.5 (+13.5%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 20.5 מיליוני ש"ח (Q3'26), לעומת 27.4 (Q3'25); שינוי −6.9 (−25.1%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 20.5 מיליוני ש"ח (Q3'26), לעומת 27.4 (Q3'25); שינוי −6.9 (−25.1%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1785001-1786000/P1785624-00.pdf"&gt;הכשרה, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/hachshara?p=2026Q3#rd-changes"&gt;https://fox-research-il.web.app/company/hachshara?p=2026Q3#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>Q3'26 כלל · 8 שינויים</title>
+<link>https://fox-research-il.web.app/company/clal?p=2026Q3#rd-changes</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:clal:2026Q3</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>שינויים מהותיים בדוח</category>
+<category>כלל</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · חיים ובריאות): 10,732 מיליוני ש"ח (Q3'26), לעומת 10,436 (Q2'26); שינוי +296.0 (+2.8%)&lt;/p&gt;&lt;p&gt;רווחים (הפסדים) אחרים מהשקעות, נטו: 183.0 מיליוני ש"ח (Q3'26), לעומת 701.0 (Q3'25); שינוי −518.0 (−73.9%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 11,936 מיליוני ש"ח (Q3'26), לעומת 11,542 (Q2'26); שינוי +394.0 (+3.4%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 416.0 מיליוני ש"ח (Q3'26), לעומת 292.0 (Q3'25); שינוי +124.0 (+42.5%)&lt;/p&gt;&lt;p&gt;הוצאות תפעוליות אחרות: −527.0 מיליוני ש"ח (Q3'26), לעומת −418.0 (Q3'25); שינוי −109.0&lt;/p&gt;&lt;p&gt;הכנסות משירותי ביטוח: 2,381 מיליוני ש"ח (Q3'26), לעומת 2,218 (Q3'25); שינוי +163.0 (+7.3%)&lt;/p&gt;&lt;p&gt;רווח מהשקעות ומימון, נטו: 415.0 מיליוני ש"ח (Q3'26), לעומת 546.0 (Q3'25); שינוי −131.0 (−24.0%)&lt;/p&gt;&lt;p&gt;ROE, LTM: 21.2% (LTM Q3'26), לעומת 18.6% (LTM Q3'25); שינוי +2.59&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1785001-1786000/P1785194-00.pdf"&gt;כלל, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/clal?p=2026Q3#rd-changes"&gt;https://fox-research-il.web.app/company/clal?p=2026Q3#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>ילין לפידות · הצגה מחדש: דוח רבעוני Q3'26 הציג מחדש תקופות קודמות</title>
+<link>https://fox-research-il.web.app/restatements?co=yelin&amp;season=2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/restate:yelin:1785028</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>הצגה מחדש</category>
+<category>ילין לפידות</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 17&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 17&lt;/p&gt;&lt;p&gt;רווח לפני מסים על ההכנסה · FY'25: 306.3 מיליוני ש"ח (לראשונה), לעומת 371.3 (מחדש); שינוי +65.0 (+21.2%)&lt;/p&gt;&lt;p&gt;הוצאות תפעול, שיווק הנהלה וכלליות · FY'25: 594.5 מיליוני ש"ח (לראשונה), לעומת 529.5 (מחדש); שינוי −65.0 (−10.9%)&lt;/p&gt;&lt;p&gt;הוצאות מסים על ההכנסה · FY'25: 79.2 מיליוני ש"ח (לראשונה), לעומת 144.2 (מחדש); שינוי +65.0 (+82.1%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1785001-1786000/P1785028-00.pdf"&gt;ילין לפידות, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=yelin&amp;amp;season=2026Q3"&gt;https://fox-research-il.web.app/restatements?co=yelin&amp;amp;season=2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>ילין לפידות · דוח: דוח רבעוני Q3'26</title>
+<link>https://fox-research-il.web.app/card/yelin/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1785028</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>דוח כספי חדש</category>
+<category>ילין לפידות</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 59.3 מיליוני ש"ח (Q3'26), לעומת 60.9 (Q2'26); שינוי −1.7 (−2.7%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 59.3 מיליוני ש"ח (Q3'26), לעומת 60.9 (Q2'26); שינוי −1.7 (−2.7%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1785001-1786000/P1785028-00.pdf"&gt;ילין לפידות, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/yelin/2026Q3"&gt;https://fox-research-il.web.app/card/yelin/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>Q3'26 ילין לפידות · 2 שינויים</title>
+<link>https://fox-research-il.web.app/company/yelin?p=2026Q3#rd-changes</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:yelin:2026Q3</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>שינויים מהותיים בדוח</category>
+<category>ילין לפידות</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;הכנסות מניהול קרנות נאמנות: 79.3 מיליוני ש"ח (Q3'26), לעומת 68.1 (Q3'25); שינוי +11.1 (+16.3%)&lt;/p&gt;&lt;p&gt;הכנסות מניהול קופות גמל: 129.3 מיליוני ש"ח (Q3'26), לעומת 141.1 (Q3'25); שינוי −11.7 (−8.3%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1785001-1786000/P1785028-00.pdf"&gt;ילין לפידות, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/yelin?p=2026Q3#rd-changes"&gt;https://fox-research-il.web.app/company/yelin?p=2026Q3#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>אנליסט · דוח: דוח רבעוני Q3'26</title>
+<link>https://fox-research-il.web.app/card/analyst/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1784229</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>דוח כספי חדש</category>
+<category>אנליסט</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 32.6 מיליוני ש"ח (Q3'26), לעומת 38.3 (Q2'26); שינוי −5.7 (−14.8%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 32.6 מיליוני ש"ח (Q3'26), לעומת 38.3 (Q2'26); שינוי −5.7 (−14.8%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1784001-1785000/P1784229-00.pdf"&gt;אנליסט, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/analyst/2026Q3"&gt;https://fox-research-il.web.app/card/analyst/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>אי.בי.אי · דוח: דוח רבעוני Q3'26</title>
+<link>https://fox-research-il.web.app/card/ibi/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1784194</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>דוח כספי חדש</category>
+<category>אי.בי.אי</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 46.9 מיליוני ש"ח (Q3'26), לעומת 64.9 (Q2'26); שינוי −18.1 (−27.8%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 46.9 מיליוני ש"ח (Q3'26), לעומת 64.6 (Q2'26); שינוי −17.7 (−27.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1784001-1785000/P1784194-00.pdf"&gt;אי.בי.אי, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/ibi/2026Q3"&gt;https://fox-research-il.web.app/card/ibi/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>Q3'26 אי.בי.אי · 4 שינויים</title>
+<link>https://fox-research-il.web.app/company/ibi?p=2026Q3#rd-changes</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:ibi:2026Q3</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>שינויים מהותיים בדוח</category>
+<category>אי.בי.אי</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;משרותי בורסה ודמי ניהול: 426.0 מיליוני ש"ח (Q3'26), לעומת 357.1 (Q3'25); שינוי +69.0 (+19.3%)&lt;/p&gt;&lt;p&gt;שיווק, תפעול הנהלה וכלליות: 307.0 מיליוני ש"ח (Q3'26), לעומת 272.9 (Q3'25); שינוי +34.1 (+12.5%)&lt;/p&gt;&lt;p&gt;מסים על ההכנסה: 46.9 מיליוני ש"ח (Q3'26), לעומת 29.9 (Q3'25); שינוי +17.0 (+56.6%)&lt;/p&gt;&lt;p&gt;רווח תפעולי: 119.3 מיליוני ש"ח (Q3'26), לעומת 105.0 (Q3'25); שינוי +14.3 (+13.6%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1784001-1785000/P1784194-00.pdf"&gt;אי.בי.אי, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/ibi?p=2026Q3#rd-changes"&gt;https://fox-research-il.web.app/company/ibi?p=2026Q3#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>Q3'26 אנליסט · 7 שינויים</title>
+<link>https://fox-research-il.web.app/company/analyst?p=2026Q3#rd-changes</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:analyst:2026Q3</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>שינויים מהותיים בדוח</category>
+<category>אנליסט</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;הון, סך הכל: 537.3 מיליוני ש"ח (Q3'26), לעומת 504.6 (Q2'26); שינוי +32.7 (+6.5%)&lt;/p&gt;&lt;p&gt;הכנסות: ניהול קופות גמל: 135.8 מיליוני ש"ח (Q3'26), לעומת 107.4 (Q3'25); שינוי +28.4 (+26.4%)&lt;/p&gt;&lt;p&gt;הוצאות הנהלה וכלליות, מכירה ושיווק: 116.0 מיליוני ש"ח (Q3'26), לעומת 96.3 (Q3'25); שינוי +19.6 (+20.4%)&lt;/p&gt;&lt;p&gt;רווח מפעולות לפני רווח מניירות ערך סחירים, נטו: 57.5 מיליוני ש"ח (Q3'26), לעומת 39.1 (Q3'25); שינוי +18.4 (+47.2%)&lt;/p&gt;&lt;p&gt;רווח מניירות ערך סחירים, נטו: −3.1 מיליוני ש"ח (Q3'26), לעומת 7.6 (Q3'25); שינוי −10.7&lt;/p&gt;&lt;p&gt;הכנסות: ניהול קרנות נאמנות: 34.8 מיליוני ש"ח (Q3'26), לעומת 25.8 (Q3'25); שינוי +9.0 (+35.0%)&lt;/p&gt;&lt;p&gt;רווח מפעולות: 54.4 מיליוני ש"ח (Q3'26), לעומת 46.7 (Q3'25); שינוי +7.7 (+16.6%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1784001-1785000/P1784229-00.pdf"&gt;אנליסט, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/analyst?p=2026Q3#rd-changes"&gt;https://fox-research-il.web.app/company/analyst?p=2026Q3#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>מנורה מבטחים · כושר פירעון: יחס כושר פירעון ליום Q2'26, דוח רבעוני Q3'26 (173.2% → 171.8%)</title>
+<link>https://fox-research-il.web.app/card/menora/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/solv:menora:2026-06-30</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>יחס כושר פירעון</category>
+<category>מנורה מבטחים</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר: 171.8% (Q2'26), לעומת 173.2% (Q1'26); שינוי −1.40&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783734-00.pdf#page=11"&gt;מנורה מבטחים, דוח רבעוני Q3'26 · עמ׳ 11&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: 2026-06-30 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/menora/2026Q3"&gt;https://fox-research-il.web.app/card/menora/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>איילון · כושר פירעון: יחס כושר פירעון ליום Q2'26, דוח רבעוני Q3'26 (150.0% → 157.0%)</title>
+<link>https://fox-research-il.web.app/card/ayalon/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/solv:ayalon:2026-06-30</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>יחס כושר פירעון</category>
+<category>איילון</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר: 157.0% (Q2'26), לעומת 150.0% (Q1'26); שינוי +7.00&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783730-00.pdf#page=21"&gt;איילון, דוח רבעוני Q3'26 · עמ׳ 21&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: 2026-06-30 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/ayalon/2026Q3"&gt;https://fox-research-il.web.app/card/ayalon/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>מנורה מבטחים · הצגה מחדש: דוח רבעוני Q3'26 הציג מחדש תקופות קודמות</title>
+<link>https://fox-research-il.web.app/restatements?co=menora&amp;season=2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/restate:menora:1783734</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>הצגה מחדש</category>
+<category>מנורה מבטחים</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 33&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 15&lt;/p&gt;&lt;p&gt;תמורות ממימוש (רכישות), נטו של השקעות פיננסיות · FY'25: −872.9 מיליוני ש"ח (לראשונה), לעומת −1,555 (מחדש); שינוי −682.2&lt;/p&gt;&lt;p&gt;תזרימי מזומנים שנבעו מפעילות (ששימשו לפעילות) שוטפת · FY'25: 2,227 מיליוני ש"ח (לראשונה), לעומת 1,545 (מחדש); שינוי −682.2 (−30.6%)&lt;/p&gt;&lt;p&gt;סך הכל תזרימי מזומנים שנבעו מפעילות (ששימשו לפעילות) שוטפת · FY'25: 2,227 מיליוני ש"ח (לראשונה), לעומת 1,545 (מחדש); שינוי −682.2 (−30.6%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783734-00.pdf"&gt;מנורה מבטחים, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=menora&amp;amp;season=2026Q3"&gt;https://fox-research-il.web.app/restatements?co=menora&amp;amp;season=2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>איילון · הצגה מחדש: דוח רבעוני Q3'26 הציג מחדש תקופות קודמות</title>
+<link>https://fox-research-il.web.app/restatements?co=ayalon&amp;season=2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/restate:ayalon:1783730</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>הצגה מחדש</category>
+<category>איילון</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 12&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 4&lt;/p&gt;&lt;p&gt;תזרימי מזומנים מפעילות שוטפת · Q3'25: −18.0 מיליוני ש"ח (לראשונה), לעומת −30.6 (מחדש); שינוי −12.6&lt;/p&gt;&lt;p&gt;סך הכל תזרימי מזומנים שנבעו מפעילות (ששימשו לפעילות) שוטפת · Q3'25: −18.0 מיליוני ש"ח (לראשונה), לעומת −30.6 (מחדש); שינוי −12.6&lt;/p&gt;&lt;p&gt;יתרת מזומנים ושווי מזומנים לתחילת התקופה · Q3'25: 918.8 מיליוני ש"ח (לראשונה), לעומת 931.4 (מחדש); שינוי +12.6 (+1.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783730-00.pdf"&gt;איילון, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=ayalon&amp;amp;season=2026Q3"&gt;https://fox-research-il.web.app/restatements?co=ayalon&amp;amp;season=2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>הפניקס · שבריריות: שחיקת דמי ניהול · פנסיה: תקין ← מעקב</title>
+<link>https://fox-research-il.web.app/fragility?c=phoenix&amp;s=fee</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/frag:phoenix:fee:2026Q3</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>מוניטור שבריריות</category>
+<category>הפניקס</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;שינוי YoY בתשואת דמי הניהול, נק׳ אחוז · פנסיה: −0.04 נק׳ אחוז (Q3'26), לעומת −0.03 (Q2'26)&lt;/p&gt;&lt;p&gt;מקור: מוניטור השבריריות של fox&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/fragility?c=phoenix&amp;amp;s=fee"&gt;https://fox-research-il.web.app/fragility?c=phoenix&amp;amp;s=fee&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>מנורה מבטחים · דוח: דוח רבעוני Q3'26</title>
+<link>https://fox-research-il.web.app/card/menora/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1783734</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>דוח כספי חדש</category>
+<category>מנורה מבטחים</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 375.8 מיליוני ש"ח (Q3'26), לעומת 789.5 (Q2'26); שינוי −413.7 (−52.4%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 373.8 מיליוני ש"ח (Q3'26), לעומת 785.1 (Q2'26); שינוי −411.3 (−52.4%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 426.6 מיליוני ש"ח (Q3'26), לעומת 526.8 (Q2'26); שינוי −100.2 (−19.0%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 9,383 מיליוני ש"ח (Q3'26), לעומת 9,678 (Q2'26); שינוי −295.2 (−3.1%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 6,899 מיליוני ש"ח (Q3'26), לעומת 6,791 (Q2'26); שינוי +108.0 (+1.6%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 171.8% (Q2'26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783734-00.pdf"&gt;מנורה מבטחים, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/menora/2026Q3"&gt;https://fox-research-il.web.app/card/menora/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>איילון · דוח: דוח רבעוני Q3'26</title>
+<link>https://fox-research-il.web.app/card/ayalon/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1783730</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>דוח כספי חדש</category>
+<category>איילון</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 51.6 מיליוני ש"ח (Q3'26), לעומת 135.9 (Q2'26); שינוי −84.3 (−62.0%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 51.6 מיליוני ש"ח (Q3'26), לעומת 135.9 (Q2'26); שינוי −84.3 (−62.0%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 123.4 מיליוני ש"ח (Q3'26), לעומת 118.8 (Q2'26); שינוי +4.6 (+3.9%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 1,792 מיליוני ש"ח (Q3'26), לעומת 1,789 (Q2'26); שינוי +3.5 (+0.2%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 1,152 מיליוני ש"ח (Q3'26), לעומת 1,125 (Q2'26); שינוי +27.0 (+2.4%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 157.0% (Q2'26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783730-00.pdf"&gt;איילון, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/ayalon/2026Q3"&gt;https://fox-research-il.web.app/card/ayalon/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>Q3'26 מנורה מבטחים · 10 שינויים</title>
+<link>https://fox-research-il.web.app/company/menora?p=2026Q3#rd-changes</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:menora:2026Q3</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>שינויים מהותיים בדוח</category>
+<category>מנורה מבטחים</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווחים (הפסדים) אחרים מהשקעות, נטו: −6.3 מיליוני ש"ח (Q3'26), לעומת 447.3 (Q3'25); שינוי −453.5. הוצג מחדש&lt;/p&gt;&lt;p&gt;רווח מהשקעות ומימון, נטו: 50.1 מיליוני ש"ח (Q3'26), לעומת 466.8 (Q3'25); שינוי −416.8 (−89.3%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 9,383 מיליוני ש"ח (Q3'26), לעומת 9,678 (Q2'26); שינוי −295.2 (−3.1%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 6,899 מיליוני ש"ח (Q3'26), לעומת 6,791 (Q2'26); שינוי +108.0 (+1.6%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 373.8 מיליוני ש"ח (Q3'26), לעומת 587.2 (Q3'25); שינוי −213.4 (−36.3%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 375.8 מיליוני ש"ח (Q3'26), לעומת 589.0 (Q3'25); שינוי −213.1 (−36.2%)&lt;/p&gt;&lt;p&gt;זכויות שאינן מקנות שליטה: 169.4 מיליוני ש"ח (Q3'26), לעומת 237.8 (Q2'26); שינוי −68.4 (−28.8%)&lt;/p&gt;&lt;p&gt;ROE, LTM: 25.4% (LTM Q3'26), לעומת 30.0% (LTM Q3'25); שינוי −4.68&lt;/p&gt;&lt;p&gt;מסים על הכנסה: 174.5 מיליוני ש"ח (Q3'26), לעומת 296.7 (Q3'25); שינוי −122.2 (−41.2%)&lt;/p&gt;&lt;p&gt;הוצאות מימון אחרות: −25.8 מיליוני ש"ח (Q3'26), לעומת −78.1 (Q3'25); שינוי +52.3&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783734-00.pdf"&gt;מנורה מבטחים, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/menora?p=2026Q3#rd-changes"&gt;https://fox-research-il.web.app/company/menora?p=2026Q3#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>Q3'26 איילון · 10 שינויים</title>
+<link>https://fox-research-il.web.app/company/ayalon?p=2026Q3#rd-changes</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:ayalon:2026Q3</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>שינויים מהותיים בדוח</category>
+<category>איילון</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח מהשקעות ומימון, נטו: −35.3 מיליוני ש"ח (Q3'26), לעומת 111.5 (Q3'25); שינוי −146.8&lt;/p&gt;&lt;p&gt;רווחים אחרים מהשקעות, נטו: 6.5 מיליוני ש"ח (Q3'26), לעומת 163.6 (Q3'25); שינוי −157.1 (−96.0%). הוצג מחדש&lt;/p&gt;&lt;p&gt;הוצאות נטו מחוזי ביטוח משנה מוחזקים: −75.6 מיליוני ש"ח (Q3'26), לעומת −141.3 (Q3'25); שינוי +65.7&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 51.6 מיליוני ש"ח (Q3'26), לעומת 118.9 (Q3'25); שינוי −67.3 (−56.6%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 51.6 מיליוני ש"ח (Q3'26), לעומת 118.9 (Q3'25); שינוי −67.3 (−56.6%)&lt;/p&gt;&lt;p&gt;הכנסות מביטוח משנה: 273.4 מיליוני ש"ח (Q3'26), לעומת 200.1 (Q3'25); שינוי +73.3 (+36.6%)&lt;/p&gt;&lt;p&gt;מסים על הכנסה: 20.0 מיליוני ש"ח (Q3'26), לעומת 51.7 (Q3'25); שינוי −31.6 (−61.3%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 1,152 מיליוני ש"ח (Q3'26), לעומת 1,125 (Q2'26); שינוי +27.0 (+2.4%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר: 157.0% (Q2'26), לעומת 150.0% (Q1'26); שינוי +7.00. מטקסט הדוח&lt;/p&gt;&lt;p&gt;ROE, LTM: 23.1% (LTM Q3'26), לעומת 29.5% (LTM Q3'25); שינוי −6.41&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783730-00.pdf"&gt;איילון, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/ayalon?p=2026Q3#rd-changes"&gt;https://fox-research-il.web.app/company/ayalon?p=2026Q3#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>מור · הצגה מחדש: דוח רבעוני Q3'26 הציג מחדש תקופות קודמות</title>
+<link>https://fox-research-il.web.app/restatements?co=more&amp;season=2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/restate:more:1783596</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>הצגה מחדש</category>
+<category>מור</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 43&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 28&lt;/p&gt;&lt;p&gt;סך הכל נכסים · Q4'25: 1,241 מיליוני ש"ח (לראשונה), לעומת 1,251 (מחדש); שינוי +10.3 (+0.8%)&lt;/p&gt;&lt;p&gt;סך הכל התחייבויות והון · Q4'25: 1,241 מיליוני ש"ח (לראשונה), לעומת 1,251 (מחדש); שינוי +10.3 (+0.8%)&lt;/p&gt;&lt;p&gt;סה"כ נכסים שוטפים · Q4'25: 714.3 מיליוני ש"ח (לראשונה), לעומת 724.6 (מחדש); שינוי +10.3 (+1.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783596-00.pdf"&gt;מור, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=more&amp;amp;season=2026Q3"&gt;https://fox-research-il.web.app/restatements?co=more&amp;amp;season=2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>מור · דוח: דוח רבעוני Q3'26</title>
+<link>https://fox-research-il.web.app/card/more/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1783596</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>דוח כספי חדש</category>
+<category>מור</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 50.0 מיליוני ש"ח (Q3'26), לעומת 38.0 (Q2'26); שינוי +12.0 (+31.6%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 50.0 מיליוני ש"ח (Q3'26), לעומת 38.0 (Q2'26); שינוי +12.0 (+31.6%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783596-00.pdf"&gt;מור, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/more/2026Q3"&gt;https://fox-research-il.web.app/card/more/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>Q3'26 מור · 10 שינויים</title>
+<link>https://fox-research-il.web.app/company/more?p=2026Q3#rd-changes</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:more:2026Q3</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>שינויים מהותיים בדוח</category>
+<category>מור</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;הכנסות ורווחים: מפעילות: 326.3 מיליוני ש"ח (Q3'26), לעומת 251.6 (Q3'25); שינוי +74.6 (+29.6%)&lt;/p&gt;&lt;p&gt;רווח מפעולות: 98.7 מיליוני ש"ח (Q3'26), לעומת 51.4 (Q3'25); שינוי +47.2 (+91.8%)&lt;/p&gt;&lt;p&gt;רווח מפעולות לפני רווח מנכסים פיננסיים הנמדדים בשווי הוגן דרך רווח או הפסד, נטו: 97.3 מיליוני ש"ח (Q3'26), לעומת 52.1 (Q3'25); שינוי +45.3 (+86.9%)&lt;/p&gt;&lt;p&gt;רווח לפני ניכוי מסים על ההכנסה: 94.1 מיליוני ש"ח (Q3'26), לעומת 51.3 (Q3'25); שינוי +42.8 (+83.4%). הוצג מחדש&lt;/p&gt;&lt;p&gt;שיווק, תפעול, הנהלה וכלליות: 225.5 מיליוני ש"ח (Q3'26), לעומת 182.3 (Q3'25); שינוי +43.2 (+23.7%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 50.0 מיליוני ש"ח (Q3'26), לעומת 24.4 (Q3'25); שינוי +25.6 (+104.7%). הוצג מחדש&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 50.0 מיליוני ש"ח (Q3'26), לעומת 24.4 (Q3'25); שינוי +25.6 (+104.7%). הוצג מחדש&lt;/p&gt;&lt;p&gt;מסים על ההכנסה: 34.6 מיליוני ש"ח (Q3'26), לעומת 20.3 (Q3'25); שינוי +14.4 (+70.9%). הוצג מחדש&lt;/p&gt;&lt;p&gt;הוצאות בגין תשלום מבוסס מניות: 3.5 מיליוני ש"ח (Q3'26), לעומת 17.7 (Q3'25); שינוי −14.3 (−80.5%)&lt;/p&gt;&lt;p&gt;הוצאות מימון: 7.1 מיליוני ש"ח (Q3'26), לעומת 2.7 (Q3'25); שינוי +4.3 (+158.2%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783596-00.pdf"&gt;מור, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/more?p=2026Q3#rd-changes"&gt;https://fox-research-il.web.app/company/more?p=2026Q3#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
 <item>
 <title>הפניקס · הצגה מחדש: דוח רבעוני Q3'26 הציג מחדש תקופות קודמות</title>
 <link>https://fox-research-il.web.app/restatements?co=phoenix&amp;season=2026Q3</link>
@@ -126,6 +369,15 @@
 <category>הצגה מחדש</category>
 <category>אלטשולר שחם</category>
 <description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 27&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 15&lt;/p&gt;&lt;p&gt;קבלת הלוואות מבנק · Q3'25: 109.7 מיליוני ש"ח (לראשונה), לעומת 88.8 (מחדש); שינוי −20.9 (−19.1%)&lt;/p&gt;&lt;p&gt;פירעון הלוואות מבנקים ואחרים · Q3'25: −53.8 מיליוני ש"ח (לראשונה), לעומת −32.9 (מחדש); שינוי +20.9&lt;/p&gt;&lt;p&gt;סך הכול · FY'25: 37.8 מיליוני ש"ח (לראשונה), לעומת 41.3 (מחדש); שינוי +3.5 (+9.3%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1782001-1783000/P1782350-00.pdf"&gt;אלטשולר שחם, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 25.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=altshuler&amp;amp;season=2026Q3"&gt;https://fox-research-il.web.app/restatements?co=altshuler&amp;amp;season=2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>אלטשולר שחם · שבריריות: שחיקת דמי ניהול · גמל והשתלמות: תקין ← מעקב</title>
+<link>https://fox-research-il.web.app/fragility?c=altshuler&amp;s=fee</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/frag:altshuler:fee:2026Q3</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0200</pubDate>
+<category>מוניטור שבריריות</category>
+<category>אלטשולר שחם</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;שינוי YoY בתשואת דמי הניהול, נק׳ אחוז · גמל והשתלמות: −0.02 נק׳ אחוז (Q3'26), לעומת −0.02 (Q2'26)&lt;/p&gt;&lt;p&gt;מקור: מוניטור השבריריות של fox&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 25.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/fragility?c=altshuler&amp;amp;s=fee"&gt;https://fox-research-il.web.app/fragility?c=altshuler&amp;amp;s=fee&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>אלטשולר שחם · דוח: דוח רבעוני Q3'26</title>
@@ -323,7 +575,7 @@
 <pubDate>Thu, 27 Aug 2026 00:00:00 +0300</pubDate>
 <category>הצגה מחדש</category>
 <category>ילין לפידות</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 27&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 27&lt;/p&gt;&lt;p&gt;רווח לפני מסים על ההכנסה · FY'25: 306.3 מיליוני ש"ח (לראשונה), לעומת 371.3 (מחדש); שינוי +65.0 (+21.2%)&lt;/p&gt;&lt;p&gt;הוצאות תפעול, שיווק הנהלה וכלליות · FY'25: 594.5 מיליוני ש"ח (לראשונה), לעומת 529.5 (מחדש); שינוי −65.0 (−10.9%)&lt;/p&gt;&lt;p&gt;הוצאות מסים על ההכנסה · FY'25: 79.2 מיליוני ש"ח (לראשונה), לעומת 144.2 (מחדש); שינוי +65.0 (+82.1%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1766001-1767000/P1766813-00.pdf"&gt;ילין לפידות, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 27.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=yelin&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=yelin&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 20&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 20&lt;/p&gt;&lt;p&gt;רווח לפני מסים על ההכנסה · H1'25: 146.1 מיליוני ש"ח (לראשונה), לעומת 177.3 (מחדש); שינוי +31.3 (+21.4%)&lt;/p&gt;&lt;p&gt;רווח לפני הכנסות (הוצאות) מימון · H1'25: 142.8 מיליוני ש"ח (לראשונה), לעומת 174.0 (מחדש); שינוי +31.3 (+21.9%)&lt;/p&gt;&lt;p&gt;הוצאות תפעול, שיווק הנהלה וכלליות · H1'25: 286.0 מיליוני ש"ח (לראשונה), לעומת 254.7 (מחדש); שינוי −31.3 (−10.9%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1766001-1767000/P1766813-00.pdf"&gt;ילין לפידות, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 27.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=yelin&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=yelin&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>ילין לפידות · דוח: דוח רבעוני Q2'26</title>
@@ -368,7 +620,7 @@
 <pubDate>Wed, 26 Aug 2026 00:00:00 +0300</pubDate>
 <category>הצגה מחדש</category>
 <category>הכשרה</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 28&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 23&lt;/p&gt;&lt;p&gt;מזומנים ושווי מזומנים עבור חוזים תלויי תשואה · Q2'25: 1,565 מיליוני ש"ח (לראשונה), לעומת 1,750 (מחדש); שינוי +184.8 (+11.8%)&lt;/p&gt;&lt;p&gt;יתרת מזומנים ושווי מזומנים לסוף התקופה · Q2'25: 1,782 מיליוני ש"ח (לראשונה), לעומת 1,924 (מחדש); שינוי +142.3 (+8.0%)&lt;/p&gt;&lt;p&gt;מזומנים נטו שנבעו מפעילות (ששימשו לפעילות) שוטפת: · FY'25: 530.9 מיליוני ש"ח (לראשונה), לעומת 480.9 (מחדש); שינוי −50.0 (−9.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1766001-1767000/P1766421-00.pdf"&gt;הכשרה, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 26.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=hachshara&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=hachshara&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 27&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 22&lt;/p&gt;&lt;p&gt;מזומנים ושווי מזומנים עבור חוזים תלויי תשואה · Q2'25: 1,565 מיליוני ש"ח (לראשונה), לעומת 1,750 (מחדש); שינוי +184.8 (+11.8%)&lt;/p&gt;&lt;p&gt;יתרת מזומנים ושווי מזומנים לסוף התקופה · Q2'25: 1,782 מיליוני ש"ח (לראשונה), לעומת 1,924 (מחדש); שינוי +142.3 (+8.0%)&lt;/p&gt;&lt;p&gt;מזומנים ושווי מזומנים אחרים · Q2'25: 216.8 מיליוני ש"ח (לראשונה), לעומת 174.3 (מחדש); שינוי −42.5 (−19.6%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1766001-1767000/P1766421-00.pdf"&gt;הכשרה, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 26.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=hachshara&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=hachshara&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>הכשרה · דוח: דוח רבעוני Q2'26</title>
@@ -404,7 +656,7 @@
 <pubDate>Wed, 26 Aug 2026 00:00:00 +0300</pubDate>
 <category>שינויים מהותיים בדוח</category>
 <category>הכשרה</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח משירותי ביטוח לפני ביטוחי משנה מוחזקים: 127.7 מיליוני ש"ח (Q2'26), לעומת 89.6 (Q2'25); שינוי +38.1 (+42.5%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 71.6 מיליוני ש"ח (Q2'26), לעומת 48.5 (Q2'25); שינוי +23.1 (+47.6%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 599.0 מיליוני ש"ח (Q2'26), לעומת 561.8 (Q1'26); שינוי +37.3 (+6.6%)&lt;/p&gt;&lt;p&gt;הוצאות משירותי ביטוח: 301.6 מיליוני ש"ח (Q2'26), לעומת 338.6 (Q2'25); שינוי −37.0 (−10.9%)&lt;/p&gt;&lt;p&gt;הכנסות מדמי ניהול: 61.8 מיליוני ש"ח (Q2'26), לעומת 47.0 (Q2'25); שינוי +14.8 (+31.5%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 37.3 מיליוני ש"ח (Q2'26), לעומת 21.9 (Q2'25); שינוי +15.4 (+70.2%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 37.3 מיליוני ש"ח (Q2'26), לעומת 21.9 (Q2'25); שינוי +15.4 (+70.2%)&lt;/p&gt;&lt;p&gt;נכסים בלתי מוחשיים ומוניטין: 248.3 מיליוני ש"ח (Q2'26), לעומת 242.9 (Q1'26); שינוי +5.4 (+2.2%)&lt;/p&gt;&lt;p&gt;מסים על הכנסה: 18.9 מיליוני ש"ח (Q2'26), לעומת 8.2 (Q2'25); שינוי +10.7 (+130.6%)&lt;/p&gt;&lt;p&gt;ROE, LTM: 22.9% (LTM Q2'26), לעומת 18.2% (LTM Q2'25); שינוי +4.74&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1766001-1767000/P1766421-00.pdf"&gt;הכשרה, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 26.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/hachshara?p=2026Q2#rd-changes"&gt;https://fox-research-il.web.app/company/hachshara?p=2026Q2#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח משירותי ביטוח לפני ביטוחי משנה מוחזקים: 127.7 מיליוני ש"ח (Q2'26), לעומת 89.6 (Q2'25); שינוי +38.1 (+42.5%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 71.6 מיליוני ש"ח (Q2'26), לעומת 48.5 (Q2'25); שינוי +23.1 (+47.6%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 599.0 מיליוני ש"ח (Q2'26), לעומת 561.8 (Q1'26); שינוי +37.3 (+6.6%)&lt;/p&gt;&lt;p&gt;הוצאות משירותי ביטוח: 301.6 מיליוני ש"ח (Q2'26), לעומת 338.6 (Q2'25); שינוי −37.0 (−10.9%)&lt;/p&gt;&lt;p&gt;הכנסות מדמי ניהול: 61.8 מיליוני ש"ח (Q2'26), לעומת 47.0 (Q2'25); שינוי +14.8 (+31.5%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 37.3 מיליוני ש"ח (Q2'26), לעומת 21.9 (Q2'25); שינוי +15.4 (+70.2%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 37.3 מיליוני ש"ח (Q2'26), לעומת 21.9 (Q2'25); שינוי +15.4 (+70.2%)&lt;/p&gt;&lt;p&gt;מסים על הכנסה: 18.9 מיליוני ש"ח (Q2'26), לעומת 8.2 (Q2'25); שינוי +10.7 (+130.6%)&lt;/p&gt;&lt;p&gt;ROE, LTM: 22.9% (LTM Q2'26), לעומת 18.2% (LTM Q2'25); שינוי +4.74&lt;/p&gt;&lt;p&gt;הוצאות תפעוליות אחרות: 49.4 מיליוני ש"ח (Q2'26), לעומת 41.7 (Q2'25); שינוי +7.7 (+18.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1766001-1767000/P1766421-00.pdf"&gt;הכשרה, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 26.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/hachshara?p=2026Q2#rd-changes"&gt;https://fox-research-il.web.app/company/hachshara?p=2026Q2#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>הפניקס · כושר פירעון: יחס כושר פירעון ליום Q1'26, דוח רבעוני Q2'26 (175.0% → 177.0%)</title>
@@ -440,7 +692,7 @@
 <pubDate>Tue, 25 Aug 2026 00:00:00 +0300</pubDate>
 <category>הצגה מחדש</category>
 <category>מנורה מבטחים</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 34&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 10&lt;/p&gt;&lt;p&gt;רווחים אחרים מהשקעות, נטו · H1'25: 1,004 מיליוני ש"ח (לראשונה), לעומת 896.9 (מחדש); שינוי −107.0 (−10.7%)&lt;/p&gt;&lt;p&gt;הכנסות ריבית שחושבו תוך שימוש בשיטת הריבית האפקטיבית · H1'25: 360.1 מיליוני ש"ח (לראשונה), לעומת 433.5 (מחדש); שינוי +73.4 (+20.4%)&lt;/p&gt;&lt;p&gt;רווחים אחרים מהשקעות, נטו · Q2'25: 852.9 מיליוני ש"ח (לראשונה), לעומת 781.4 (מחדש); שינוי −71.4 (−8.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1765001-1766000/P1765736-00.pdf"&gt;מנורה מבטחים, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 25.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=menora&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=menora&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 24&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 9&lt;/p&gt;&lt;p&gt;רווחים (הפסדים) אחרים מהשקעות, נטו · H1'25: 1,004 מיליוני ש"ח (לראשונה), לעומת 896.9 (מחדש); שינוי −107.0 (−10.7%)&lt;/p&gt;&lt;p&gt;הכנסות ריבית שחושבו תוך שימוש בשיטת הריבית האפקטיבית · H1'25: 360.1 מיליוני ש"ח (לראשונה), לעומת 433.5 (מחדש); שינוי +73.4 (+20.4%)&lt;/p&gt;&lt;p&gt;רווחים (הפסדים) אחרים מהשקעות, נטו · Q2'25: 852.9 מיליוני ש"ח (לראשונה), לעומת 781.4 (מחדש); שינוי −71.4 (−8.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1765001-1766000/P1765736-00.pdf"&gt;מנורה מבטחים, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 25.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=menora&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=menora&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>הפניקס · דוח: דוח רבעוני Q2'26</title>
@@ -503,7 +755,7 @@
 <pubDate>Thu, 20 Aug 2026 00:00:00 +0300</pubDate>
 <category>הצגה מחדש</category>
 <category>איילון</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 17&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 7&lt;/p&gt;&lt;p&gt;עליה במזומנים ושווי מזומנים · H1'25: 210.5 מיליוני ש"ח (לראשונה), לעומת 223.1 (מחדש); שינוי +12.6 (+6.0%)&lt;/p&gt;&lt;p&gt;סך הכל תזרימי מזומנים שנבעו מפעילות (ששימשו לפעילות) שוטפת · H1'25: 323.6 מיליוני ש"ח (לראשונה), לעומת 336.3 (מחדש); שינוי +12.6 (+3.9%)&lt;/p&gt;&lt;p&gt;יתרת מזומנים ושווי מזומנים לתחילת התקופה · H1'25: 720.9 מיליוני ש"ח (לראשונה), לעומת 708.3 (מחדש); שינוי −12.6 (−1.7%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764938-00.pdf"&gt;איילון, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 20.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=ayalon&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=ayalon&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 16&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 7&lt;/p&gt;&lt;p&gt;עליה במזומנים ושווי מזומנים · H1'25: 210.5 מיליוני ש"ח (לראשונה), לעומת 223.1 (מחדש); שינוי +12.6 (+6.0%)&lt;/p&gt;&lt;p&gt;סך הכל תזרימי מזומנים שנבעו מפעילות (ששימשו לפעילות) שוטפת · H1'25: 323.6 מיליוני ש"ח (לראשונה), לעומת 336.3 (מחדש); שינוי +12.6 (+3.9%)&lt;/p&gt;&lt;p&gt;יתרת מזומנים ושווי מזומנים לתחילת התקופה · H1'25: 720.9 מיליוני ש"ח (לראשונה), לעומת 708.3 (מחדש); שינוי −12.6 (−1.7%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764938-00.pdf"&gt;איילון, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 20.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=ayalon&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=ayalon&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>איילון · דוח: דוח רבעוני Q2'26</title>
@@ -551,13 +803,13 @@
 <description>&lt;div dir="rtl"&gt;&lt;p&gt;משרותי בורסה ודמי ניהול: 467.4 מיליוני ש"ח (Q2'26), לעומת 318.3 (Q2'25); שינוי +149.0 (+46.8%)&lt;/p&gt;&lt;p&gt;רווח תפעולי: 155.6 מיליוני ש"ח (Q2'26), לעומת 80.3 (Q2'25); שינוי +75.3 (+93.8%)&lt;/p&gt;&lt;p&gt;התחייבויות פיננסיות לזמן קצר: 119.6 מיליוני ש"ח (Q2'26), לעומת 82.8 (Q1'26); שינוי +36.7 (+44.3%)&lt;/p&gt;&lt;p&gt;מסים על ההכנסה: 46.9 מיליוני ש"ח (Q2'26), לעומת 20.4 (Q2'25); שינוי +26.5 (+129.9%)&lt;/p&gt;&lt;p&gt;שיווק, תפעול הנהלה וכלליות: 323.8 מיליוני ש"ח (Q2'26), לעומת 268.5 (Q2'25); שינוי +55.3 (+20.6%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 64.9 מיליוני ש"ח (Q2'26), לעומת 36.9 (Q2'25); שינוי +28.1 (+76.0%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 64.6 מיליוני ש"ח (Q2'26), לעומת 36.8 (Q2'25); שינוי +27.8 (+75.6%)&lt;/p&gt;&lt;p&gt;הכנסות ורווחים: אחרים: 0.6 מיליוני ש"ח (Q2'26), לעומת 13.6 (Q2'25); שינוי −13.0 (−95.9%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764704-00.pdf"&gt;אי.בי.אי, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 20.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/ibi?p=2026Q2#rd-changes"&gt;https://fox-research-il.web.app/company/ibi?p=2026Q2#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
-<title>Q2'26 איילון · 8 שינויים</title>
+<title>Q2'26 איילון · 9 שינויים</title>
 <link>https://fox-research-il.web.app/company/ayalon?p=2026Q2#rd-changes</link>
 <guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:ayalon:2026Q2</guid>
 <pubDate>Thu, 20 Aug 2026 00:00:00 +0300</pubDate>
 <category>שינויים מהותיים בדוח</category>
 <category>איילון</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;הון לבעלי המניות: 1,789 מיליוני ש"ח (Q2'26), לעומת 1,602 (Q1'26); שינוי +186.5 (+11.6%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 1,125 מיליוני ש"ח (Q2'26), לעומת 1,079 (Q1'26); שינוי +46.0 (+4.3%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר: 150.0% (Q1'26), לעומת 136.0% (Q4'25); שינוי +14.00. מטקסט הדוח&lt;/p&gt;&lt;p&gt;הוצאות משירותי ביטוח: 891.5 מיליוני ש"ח (Q2'26), לעומת 942.2 (Q2'25); שינוי −50.7 (−5.4%)&lt;/p&gt;&lt;p&gt;הוצאות נטו מחוזי ביטוח משנה מוחזקים: −185.9 מיליוני ש"ח (Q2'26), לעומת −157.5 (Q2'25); שינוי −28.5&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח לפני ביטוחי משנה מוחזקים: 304.7 מיליוני ש"ח (Q2'26), לעומת 269.7 (Q2'25); שינוי +35.0 (+13.0%)&lt;/p&gt;&lt;p&gt;הכנסות מדמי ניהול: 9.3 מיליוני ש"ח (Q2'26), לעומת 2.8 (Q2'25); שינוי +6.5 (+228.7%)&lt;/p&gt;&lt;p&gt;רווח מהשקעות ומימון, נטו: 102.8 מיליוני ש"ח (Q2'26), לעומת 119.2 (Q2'25); שינוי −16.4 (−13.8%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764938-00.pdf"&gt;איילון, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 20.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/ayalon?p=2026Q2#rd-changes"&gt;https://fox-research-il.web.app/company/ayalon?p=2026Q2#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;הון לבעלי המניות: 1,789 מיליוני ש"ח (Q2'26), לעומת 1,602 (Q1'26); שינוי +186.5 (+11.6%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 1,125 מיליוני ש"ח (Q2'26), לעומת 1,079 (Q1'26); שינוי +46.0 (+4.3%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר: 150.0% (Q1'26), לעומת 136.0% (Q4'25); שינוי +14.00. מטקסט הדוח&lt;/p&gt;&lt;p&gt;CSM: עסק חדש: 62.0 מיליוני ש"ח (Q2'26), לעומת 29.0 (Q2'25); שינוי +33.0 (+113.8%)&lt;/p&gt;&lt;p&gt;הוצאות משירותי ביטוח: 891.5 מיליוני ש"ח (Q2'26), לעומת 942.2 (Q2'25); שינוי −50.7 (−5.4%)&lt;/p&gt;&lt;p&gt;הוצאות נטו מחוזי ביטוח משנה מוחזקים: −185.9 מיליוני ש"ח (Q2'26), לעומת −157.5 (Q2'25); שינוי −28.5&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח לפני ביטוחי משנה מוחזקים: 304.7 מיליוני ש"ח (Q2'26), לעומת 269.7 (Q2'25); שינוי +35.0 (+13.0%)&lt;/p&gt;&lt;p&gt;הכנסות מדמי ניהול: 9.3 מיליוני ש"ח (Q2'26), לעומת 2.8 (Q2'25); שינוי +6.5 (+228.7%)&lt;/p&gt;&lt;p&gt;רווח מהשקעות ומימון, נטו: 102.8 מיליוני ש"ח (Q2'26), לעומת 119.2 (Q2'25); שינוי −16.4 (−13.8%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764938-00.pdf"&gt;איילון, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 20.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/ayalon?p=2026Q2#rd-changes"&gt;https://fox-research-il.web.app/company/ayalon?p=2026Q2#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>Q2'26 אנליסט · 10 שינויים</title>
@@ -593,7 +845,7 @@
 <pubDate>Wed, 19 Aug 2026 00:00:00 +0300</pubDate>
 <category>הצגה מחדש</category>
 <category>כלל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 3&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 3&lt;/p&gt;&lt;p&gt;פרמיות ברוטו · חיים וחיסכון · ברוטו · H1'25: 2,223 מיליוני ש"ח (לראשונה), לעומת 2,118 (מחדש); שינוי −105.0 (−4.7%)&lt;/p&gt;&lt;p&gt;פרמיות ברוטו · חיים וחיסכון · ברוטו · Q2'25: 1,099 מיליוני ש"ח (לראשונה), לעומת 1,040 (מחדש); שינוי −59.0 (−5.4%)&lt;/p&gt;&lt;p&gt;פרמיה משונתת, עסק חדש · חיים וחיסכון · ברוטו · FY'25: 147.0 מיליוני ש"ח (לראשונה), לעומת 152.0 (מחדש); שינוי +5.0 (+3.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764359-00.pdf"&gt;כלל, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 19.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=clal&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=clal&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 2&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 2&lt;/p&gt;&lt;p&gt;פרמיות ברוטו · חיים וחיסכון · ברוטו · H1'25: 2,223 מיליוני ש"ח (לראשונה), לעומת 2,118 (מחדש); שינוי −105.0 (−4.7%)&lt;/p&gt;&lt;p&gt;פרמיות ברוטו · חיים וחיסכון · ברוטו · Q2'25: 1,099 מיליוני ש"ח (לראשונה), לעומת 1,040 (מחדש); שינוי −59.0 (−5.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764359-00.pdf"&gt;כלל, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 19.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=clal&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=clal&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>כלל · דוח: דוח רבעוני Q2'26</title>
@@ -620,7 +872,7 @@
 <pubDate>Tue, 18 Aug 2026 00:00:00 +0300</pubDate>
 <category>הצגה מחדש</category>
 <category>מור</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 51&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 35&lt;/p&gt;&lt;p&gt;סך הכל נכסים · Q4'25: 1,241 מיליוני ש"ח (לראשונה), לעומת 1,251 (מחדש); שינוי +10.3 (+0.8%)&lt;/p&gt;&lt;p&gt;סך הכל התחייבויות והון · Q4'25: 1,241 מיליוני ש"ח (לראשונה), לעומת 1,251 (מחדש); שינוי +10.3 (+0.8%)&lt;/p&gt;&lt;p&gt;סה"כ נכסים שוטפים · Q4'25: 714.3 מיליוני ש"ח (לראשונה), לעומת 724.6 (מחדש); שינוי +10.3 (+1.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764286-00.pdf"&gt;מור, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 18.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=more&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=more&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 28&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 21&lt;/p&gt;&lt;p&gt;סך הכל נכסים · Q2'25: 798.0 מיליוני ש"ח (לראשונה), לעומת 805.8 (מחדש); שינוי +7.8 (+1.0%)&lt;/p&gt;&lt;p&gt;סך הכל התחייבויות והון · Q2'25: 798.0 מיליוני ש"ח (לראשונה), לעומת 805.8 (מחדש); שינוי +7.8 (+1.0%)&lt;/p&gt;&lt;p&gt;סה"כ נכסים שוטפים · Q2'25: 364.8 מיליוני ש"ח (לראשונה), לעומת 372.6 (מחדש); שינוי +7.8 (+2.1%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764286-00.pdf"&gt;מור, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 18.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=more&amp;amp;season=2026Q2"&gt;https://fox-research-il.web.app/restatements?co=more&amp;amp;season=2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>מור · דוח: דוח רבעוני Q2'26</title>
@@ -632,13 +884,13 @@
 <description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 38.0 מיליוני ש"ח (Q2'26), לעומת 49.9 (Q1'26); שינוי −11.9 (−23.9%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 38.0 מיליוני ש"ח (Q2'26), לעומת 49.9 (Q1'26); שינוי −11.9 (−23.9%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764286-00.pdf"&gt;מור, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 18.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/more/2026Q2"&gt;https://fox-research-il.web.app/card/more/2026Q2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
-<title>Q2'26 מור · 7 שינויים</title>
+<title>Q2'26 מור · 8 שינויים</title>
 <link>https://fox-research-il.web.app/company/more?p=2026Q2#rd-changes</link>
 <guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:more:2026Q2</guid>
 <pubDate>Tue, 18 Aug 2026 00:00:00 +0300</pubDate>
 <category>שינויים מהותיים בדוח</category>
 <category>מור</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;הכנסות ורווחים: מפעילות: 309.2 מיליוני ש"ח (Q2'26), לעומת 250.1 (Q2'25); שינוי +59.0 (+23.6%)&lt;/p&gt;&lt;p&gt;שיווק, תפעול, הנהלה וכלליות: 226.0 מיליוני ש"ח (Q2'26), לעומת 179.0 (Q2'25); שינוי +47.0 (+26.3%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 335.9 מיליוני ש"ח (Q2'26), לעומת 353.3 (Q1'26); שינוי −17.4 (−4.9%)&lt;/p&gt;&lt;p&gt;הוצאות מימון: 7.2 מיליוני ש"ח (Q2'26), לעומת 2.3 (Q2'25); שינוי +4.9 (+217.0%)&lt;/p&gt;&lt;p&gt;רווח מנכסים פיננסיים הנמדדים בשווי הוגן דרך רווח או הפסד, נטו: 5.4 מיליוני ש"ח (Q2'26), לעומת 0.8 (Q2'25); שינוי +4.6&lt;/p&gt;&lt;p&gt;רווח מפעולות: 73.3 מיליוני ש"ח (Q2'26), לעומת 68.0 (Q2'25); שינוי +5.4 (+7.9%)&lt;/p&gt;&lt;p&gt;התחייבויות לא שוטפות: אגרות חוב להמרה: 357.4 מיליוני ש"ח (Q2'26), לעומת 353.8 (Q1'26); שינוי +3.7 (+1.0%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764286-00.pdf"&gt;מור, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 18.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/more?p=2026Q2#rd-changes"&gt;https://fox-research-il.web.app/company/more?p=2026Q2#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;הכנסות ורווחים: מפעילות: 309.2 מיליוני ש"ח (Q2'26), לעומת 250.1 (Q2'25); שינוי +59.0 (+23.6%)&lt;/p&gt;&lt;p&gt;שיווק, תפעול, הנהלה וכלליות: 226.0 מיליוני ש"ח (Q2'26), לעומת 179.0 (Q2'25); שינוי +47.0 (+26.3%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 335.9 מיליוני ש"ח (Q2'26), לעומת 353.3 (Q1'26); שינוי −17.4 (−4.9%)&lt;/p&gt;&lt;p&gt;הוצאות מימון: 7.2 מיליוני ש"ח (Q2'26), לעומת 2.3 (Q2'25); שינוי +4.9 (+217.0%)&lt;/p&gt;&lt;p&gt;רווח מנכסים פיננסיים הנמדדים בשווי הוגן דרך רווח או הפסד, נטו: 5.4 מיליוני ש"ח (Q2'26), לעומת 0.8 (Q2'25); שינוי +4.6&lt;/p&gt;&lt;p&gt;הוצאות בגין תשלום מבוסס מניות: 11.5 מיליוני ש"ח (Q2'26), לעומת 4.8 (Q2'25); שינוי +6.6 (+137.4%)&lt;/p&gt;&lt;p&gt;רווח מפעולות: 73.3 מיליוני ש"ח (Q2'26), לעומת 68.0 (Q2'25); שינוי +5.4 (+7.9%)&lt;/p&gt;&lt;p&gt;התחייבויות לא שוטפות: אגרות חוב להמרה: 357.4 מיליוני ש"ח (Q2'26), לעומת 353.8 (Q1'26); שינוי +3.7 (+1.0%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1764001-1765000/P1764286-00.pdf"&gt;מור, דוח רבעוני Q2'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 18.08.26 · תקופה: Q2'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/more?p=2026Q2#rd-changes"&gt;https://fox-research-il.web.app/company/more?p=2026Q2#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>מגדל · כושר פירעון: יחס כושר פירעון ליום Q1'26, דוח רבעוני Q2'26 (138.0% → 144.0%)</title>
@@ -1070,7 +1322,7 @@
 <pubDate>Wed, 27 May 2026 00:00:00 +0300</pubDate>
 <category>דוח כספי חדש</category>
 <category>איילון</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 81.5 מיליוני ש"ח (Q1'26), לעומת 106.2 (Q4'25); שינוי −24.7 (−23.3%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 81.5 מיליוני ש"ח (Q1'26)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 98.8 מיליוני ש"ח (Q1'26), לעומת 85.2 (Q4'25); שינוי +13.6 (+16.0%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 1,602 מיליוני ש"ח (Q1'26), לעומת 1,519 (Q4'25); שינוי +83.0 (+5.5%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 1,079 מיליוני ש"ח (Q1'26), לעומת 1,058 (Q4'25); שינוי +21.0 (+2.0%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 136.0% (Q4'25)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1743001-1744000/P1743839-00.pdf"&gt;איילון, דוח רבעוני Q1'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 27.05.26 · תקופה: Q1'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/ayalon/2026Q1"&gt;https://fox-research-il.web.app/card/ayalon/2026Q1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 81.5 מיליוני ש"ח (Q1'26), לעומת 106.2 (Q4'25); שינוי −24.7 (−23.3%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 81.5 מיליוני ש"ח (Q1'26), לעומת 111.3 (Q4'25); שינוי −29.8 (−26.8%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 98.8 מיליוני ש"ח (Q1'26), לעומת 85.2 (Q4'25); שינוי +13.6 (+16.0%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 1,602 מיליוני ש"ח (Q1'26), לעומת 1,519 (Q4'25); שינוי +83.0 (+5.5%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 1,079 מיליוני ש"ח (Q1'26), לעומת 1,058 (Q4'25); שינוי +21.0 (+2.0%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 136.0% (Q4'25)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1743001-1744000/P1743839-00.pdf"&gt;איילון, דוח רבעוני Q1'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 27.05.26 · תקופה: Q1'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/ayalon/2026Q1"&gt;https://fox-research-il.web.app/card/ayalon/2026Q1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>Q1'26 הראל · 4 שינויים</title>
@@ -1082,13 +1334,13 @@
 <description>&lt;div dir="rtl"&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 17,469 מיליוני ש"ח (Q1'26), לעומת 17,177 (Q4'25); שינוי +292.0 (+1.7%)&lt;/p&gt;&lt;p&gt;ROE, LTM: 27.0% (LTM Q1'26), לעומת 19.1% (LTM Q1'25); שינוי +7.86&lt;/p&gt;&lt;p&gt;CSM: עסק חדש: 514.0 מיליוני ש"ח (Q1'26), לעומת 409.0 (Q1'25); שינוי +105.0 (+25.7%)&lt;/p&gt;&lt;p&gt;רווח מהשקעות ומימון, נטו: 558.0 מיליוני ש"ח (Q1'26), לעומת 358.0 (Q1'25); שינוי +200.0 (+55.9%). הוצג מחדש&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1743001-1744000/P1743840-00.pdf"&gt;הראל, דוח רבעוני Q1'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 27.05.26 · תקופה: Q1'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/harel?p=2026Q1#rd-changes"&gt;https://fox-research-il.web.app/company/harel?p=2026Q1#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
-<title>Q1'26 איילון · 9 שינויים</title>
+<title>Q1'26 איילון · 8 שינויים</title>
 <link>https://fox-research-il.web.app/company/ayalon?p=2026Q1#rd-changes</link>
 <guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:ayalon:2026Q1</guid>
 <pubDate>Wed, 27 May 2026 00:00:00 +0300</pubDate>
 <category>שינויים מהותיים בדוח</category>
 <category>איילון</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;הון לבעלי המניות: 1,602 מיליוני ש"ח (Q1'26), לעומת 1,519 (Q4'25); שינוי +83.0 (+5.5%)&lt;/p&gt;&lt;p&gt;CSM: עסק חדש: 48.0 מיליוני ש"ח (Q1'26), לעומת 18.0 (Q1'25); שינוי +30.0 (+166.7%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 81.5 מיליוני ש"ח (Q1'26), לעומת 56.7 (Q1'25); שינוי +24.8 (+43.7%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 1,079 מיליוני ש"ח (Q1'26), לעומת 1,058 (Q4'25); שינוי +21.0 (+2.0%)&lt;/p&gt;&lt;p&gt;ROE, LTM: 33.1% (LTM Q1'26), לעומת 27.9% (LTM Q1'25); שינוי +5.28&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 81.5 מיליוני ש"ח (Q1'26), לעומת 56.7 (Q1'25); שינוי +24.8 (+43.7%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 98.8 מיליוני ש"ח (Q1'26), לעומת 76.2 (Q1'25); שינוי +22.7 (+29.8%)&lt;/p&gt;&lt;p&gt;רווחים אחרים מהשקעות, נטו: 31.9 מיליוני ש"ח (Q1'26), לעומת 53.0 (Q1'25); שינוי −21.1 (−39.8%). הוצג מחדש&lt;/p&gt;&lt;p&gt;הוצאות נטו מחוזי ביטוח משנה מוחזקים: −113.7 מיליוני ש"ח (Q1'26), לעומת −133.9 (Q1'25); שינוי +20.3&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1743001-1744000/P1743839-00.pdf"&gt;איילון, דוח רבעוני Q1'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 27.05.26 · תקופה: Q1'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/ayalon?p=2026Q1#rd-changes"&gt;https://fox-research-il.web.app/company/ayalon?p=2026Q1#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;הון לבעלי המניות: 1,602 מיליוני ש"ח (Q1'26), לעומת 1,519 (Q4'25); שינוי +83.0 (+5.5%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 1,079 מיליוני ש"ח (Q1'26), לעומת 1,058 (Q4'25); שינוי +21.0 (+2.0%)&lt;/p&gt;&lt;p&gt;ROE, LTM: 33.1% (LTM Q1'26), לעומת 27.9% (LTM Q1'25); שינוי +5.28&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 81.5 מיליוני ש"ח (Q1'26), לעומת 56.7 (Q1'25); שינוי +24.8 (+43.7%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 81.5 מיליוני ש"ח (Q1'26), לעומת 56.7 (Q1'25); שינוי +24.8 (+43.7%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 98.8 מיליוני ש"ח (Q1'26), לעומת 76.2 (Q1'25); שינוי +22.7 (+29.8%)&lt;/p&gt;&lt;p&gt;רווחים אחרים מהשקעות, נטו: 31.9 מיליוני ש"ח (Q1'26), לעומת 53.0 (Q1'25); שינוי −21.1 (−39.8%). הוצג מחדש&lt;/p&gt;&lt;p&gt;הוצאות נטו מחוזי ביטוח משנה מוחזקים: −113.7 מיליוני ש"ח (Q1'26), לעומת −133.9 (Q1'25); שינוי +20.3&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1743001-1744000/P1743839-00.pdf"&gt;איילון, דוח רבעוני Q1'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 27.05.26 · תקופה: Q1'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/ayalon?p=2026Q1#rd-changes"&gt;https://fox-research-il.web.app/company/ayalon?p=2026Q1#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>מנורה מבטחים · כושר פירעון: יחס כושר פירעון ליום Q4'25, דוח רבעוני Q1'26 (163.6% → 172.3%)</title>
@@ -1133,7 +1385,7 @@
 <pubDate>Tue, 26 May 2026 00:00:00 +0300</pubDate>
 <category>דוח כספי חדש</category>
 <category>מור</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 49.9 מיליוני ש"ח (Q1'26), לעומת 30.9 (Q4'25); שינוי +19.0 (+61.5%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 49.9 מיליוני ש"ח (Q1'26), לעומת 30.9 (Q4'25); שינוי +19.0 (+61.3%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1743001-1744000/P1743785-00.pdf"&gt;מור, דוח רבעוני Q1'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 26.05.26 · תקופה: Q1'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/more/2026Q1"&gt;https://fox-research-il.web.app/card/more/2026Q1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 49.9 מיליוני ש"ח (Q1'26), לעומת 31.5 (Q4'25); שינוי +18.4 (+58.6%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 49.9 מיליוני ש"ח (Q1'26), לעומת 31.5 (Q4'25); שינוי +18.4 (+58.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1743001-1744000/P1743785-00.pdf"&gt;מור, דוח רבעוני Q1'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 26.05.26 · תקופה: Q1'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/more/2026Q1"&gt;https://fox-research-il.web.app/card/more/2026Q1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>מיטב · דוח: דוח רבעוני Q1'26</title>
@@ -1151,7 +1403,7 @@
 <pubDate>Tue, 26 May 2026 00:00:00 +0300</pubDate>
 <category>דוח כספי חדש</category>
 <category>מנורה מבטחים</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 463.9 מיליוני ש"ח (Q1'26), לעומת 642.6 (Q4'25); שינוי −178.8 (−27.8%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 464.2 מיליוני ש"ח (Q1'26), לעומת 647.9 (Q4'25); שינוי −183.7 (−28.4%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 422.7 מיליוני ש"ח (Q1'26), לעומת 409.3 (Q4'25); שינוי +13.5 (+3.3%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 8,894 מיליוני ש"ח (Q1'26), לעומת 9,187 (Q4'25); שינוי −292.3 (−3.2%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 6,708 מיליוני ש"ח (Q1'26), לעומת 6,672 (Q4'25); שינוי +35.5 (+0.5%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 172.3% (Q4'25)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1743001-1744000/P1743431-00.pdf"&gt;מנורה מבטחים, דוח רבעוני Q1'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 26.05.26 · תקופה: Q1'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/menora/2026Q1"&gt;https://fox-research-il.web.app/card/menora/2026Q1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 463.9 מיליוני ש"ח (Q1'26), לעומת 642.6 (Q4'25); שינוי −178.8 (−27.8%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 464.2 מיליוני ש"ח (Q1'26), לעומת 647.9 (Q4'25); שינוי −183.7 (−28.4%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 422.7 מיליוני ש"ח (Q1'26), לעומת 404.0 (Q4'25); שינוי +18.7 (+4.6%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 8,894 מיליוני ש"ח (Q1'26), לעומת 9,187 (Q4'25); שינוי −292.3 (−3.2%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 6,708 מיליוני ש"ח (Q1'26), לעומת 6,672 (Q4'25); שינוי +35.5 (+0.5%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 172.3% (Q4'25)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1743001-1744000/P1743431-00.pdf"&gt;מנורה מבטחים, דוח רבעוני Q1'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 26.05.26 · תקופה: Q1'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/menora/2026Q1"&gt;https://fox-research-il.web.app/card/menora/2026Q1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>Q1'26 מור · 10 שינויים</title>
@@ -1169,7 +1421,7 @@
 <pubDate>Tue, 26 May 2026 00:00:00 +0300</pubDate>
 <category>שינויים מהותיים בדוח</category>
 <category>מנורה מבטחים</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר: 172.3% (Q4'25), לעומת 163.6% (Q2'25); שינוי +8.70&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 8,894 מיליוני ש"ח (Q1'26), לעומת 9,187 (Q4'25); שינוי −292.3 (−3.2%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 422.7 מיליוני ש"ח (Q1'26), לעומת 337.1 (Q1'25); שינוי +85.6 (+25.4%)&lt;/p&gt;&lt;p&gt;ROE, LTM: 29.3% (LTM Q1'26), לעומת 24.5% (LTM Q1'25); שינוי +4.87&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח לפני ביטוחי משנה מוחזקים: 512.4 מיליוני ש"ח (Q1'26), לעומת 340.1 (Q1'25); שינוי +172.3 (+50.6%)&lt;/p&gt;&lt;p&gt;הכנסות (הוצאות) אחרות, נטו: −5.4 מיליוני ש"ח (Q1'26), לעומת 61.2 (Q1'25); שינוי −66.6&lt;/p&gt;&lt;p&gt;זכויות שאינן מקנות שליטה: 218.8 מיליוני ש"ח (Q1'26), לעומת 262.4 (Q4'25); שינוי −43.6 (−16.6%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1743001-1744000/P1743431-00.pdf"&gt;מנורה מבטחים, דוח רבעוני Q1'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 26.05.26 · תקופה: Q1'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/menora?p=2026Q1#rd-changes"&gt;https://fox-research-il.web.app/company/menora?p=2026Q1#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר: 172.3% (Q4'25), לעומת 163.6% (Q2'25); שינוי +8.70&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 422.7 מיליוני ש"ח (Q1'26), לעומת 337.1 (Q1'25); שינוי +85.6 (+25.4%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 8,894 מיליוני ש"ח (Q1'26), לעומת 9,187 (Q4'25); שינוי −292.3 (−3.2%)&lt;/p&gt;&lt;p&gt;ROE, LTM: 29.3% (LTM Q1'26), לעומת 24.5% (LTM Q1'25); שינוי +4.87&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח לפני ביטוחי משנה מוחזקים: 512.4 מיליוני ש"ח (Q1'26), לעומת 340.1 (Q1'25); שינוי +172.3 (+50.6%)&lt;/p&gt;&lt;p&gt;הכנסות (הוצאות) אחרות, נטו: −5.4 מיליוני ש"ח (Q1'26), לעומת 61.2 (Q1'25); שינוי −66.6&lt;/p&gt;&lt;p&gt;זכויות שאינן מקנות שליטה: 218.8 מיליוני ש"ח (Q1'26), לעומת 262.4 (Q4'25); שינוי −43.6 (−16.6%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1743001-1744000/P1743431-00.pdf"&gt;מנורה מבטחים, דוח רבעוני Q1'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 26.05.26 · תקופה: Q1'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/menora?p=2026Q1#rd-changes"&gt;https://fox-research-il.web.app/company/menora?p=2026Q1#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>Q1'26 מיטב · 10 שינויים</title>
@@ -1277,7 +1529,7 @@
 <pubDate>Tue, 31 Mar 2026 00:00:00 +0300</pubDate>
 <category>דוח כספי חדש</category>
 <category>הכשרה</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 35.2 מיליוני ש"ח (Q4'25), לעומת 27.4 (Q3'25); שינוי +7.9 (+28.7%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 36.5 מיליוני ש"ח (Q4'25), לעומת 27.4 (Q3'25); שינוי +9.1 (+33.4%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 26.6 מיליוני ש"ח (Q4'25), לעומת 36.4 (Q3'25); שינוי −9.9 (−27.0%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 538.5 מיליוני ש"ח (Q4'25), לעומת 502.1 (Q3'25); שינוי +36.5 (+7.3%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · חיים וחיסכון): 213.1 מיליוני ש"ח (Q4'25)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 114.6% (Q2'25)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732795-00.pdf"&gt;הכשרה, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 31.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/hachshara/2025FY"&gt;https://fox-research-il.web.app/card/hachshara/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 35.2 מיליוני ש"ח (Q4'25), לעומת 27.4 (Q3'25); שינוי +7.9 (+28.7%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 36.5 מיליוני ש"ח (Q4'25), לעומת 27.4 (Q3'25); שינוי +9.1 (+33.4%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 26.6 מיליוני ש"ח (Q4'25), לעומת 36.4 (Q3'25); שינוי −9.9 (−27.0%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 538.5 מיליוני ש"ח (Q4'25), לעומת 502.1 (Q3'25); שינוי +36.5 (+7.3%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · חיים וחיסכון): 213.1 מיליוני ש"ח (Q4'25), לעומת 245.0 (Q3'25); שינוי −31.9 (−13.0%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 114.6% (Q2'25)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732795-00.pdf"&gt;הכשרה, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 31.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/hachshara/2025FY"&gt;https://fox-research-il.web.app/card/hachshara/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>FY'25 הכשרה · 10 שינויים</title>
@@ -1286,7 +1538,7 @@
 <pubDate>Tue, 31 Mar 2026 00:00:00 +0300</pubDate>
 <category>שינויים מהותיים בדוח</category>
 <category>הכשרה</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;הכנסות מדמי ניהול: 202.3 מיליוני ש"ח (FY'25), לעומת 155.4 (FY'24); שינוי +46.9 (+30.2%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 109.5 מיליוני ש"ח (FY'25), לעומת 67.1 (FY'24); שינוי +42.4 (+63.1%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 108.2 מיליוני ש"ח (FY'25), לעומת 66.2 (FY'24); שינוי +41.9 (+63.3%)&lt;/p&gt;&lt;p&gt;הכנסות מביטוח משנה: 237.3 מיליוני ש"ח (FY'25), לעומת 317.1 (FY'24); שינוי −79.8 (−25.2%)&lt;/p&gt;&lt;p&gt;הוצאות מביטוח משנה: 406.2 מיליוני ש"ח (FY'25), לעומת 483.6 (FY'24); שינוי −77.4 (−16.0%)&lt;/p&gt;&lt;p&gt;מסים על הכנסה: 51.7 מיליוני ש"ח (FY'25), לעומת 22.7 (FY'24); שינוי +29.0 (+127.7%)&lt;/p&gt;&lt;p&gt;הוצאות תפעוליות אחרות: 173.9 מיליוני ש"ח (FY'25), לעומת 150.2 (FY'24); שינוי +23.7 (+15.8%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 538.5 מיליוני ש"ח (Q4'25), לעומת 502.1 (Q3'25); שינוי +36.5 (+7.3%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 129.4 מיליוני ש"ח (FY'25), לעומת 114.9 (FY'24); שינוי +14.6 (+12.7%)&lt;/p&gt;&lt;p&gt;רווחים אחרים מהשקעות, נטו: 201.7 מיליוני ש"ח (FY'25), לעומת 189.6 (FY'24); שינוי +12.1 (+6.4%). הוצג מחדש&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732795-00.pdf"&gt;הכשרה, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 31.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/hachshara?p=2025FY#rd-changes"&gt;https://fox-research-il.web.app/company/hachshara?p=2025FY#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;הכנסות מדמי ניהול: 202.3 מיליוני ש"ח (FY'25), לעומת 155.4 (FY'24); שינוי +46.9 (+30.2%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 109.5 מיליוני ש"ח (FY'25), לעומת 67.1 (FY'24); שינוי +42.4 (+63.1%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 108.2 מיליוני ש"ח (FY'25), לעומת 66.2 (FY'24); שינוי +41.9 (+63.3%)&lt;/p&gt;&lt;p&gt;הכנסות מביטוח משנה: 237.3 מיליוני ש"ח (FY'25), לעומת 317.1 (FY'24); שינוי −79.8 (−25.2%)&lt;/p&gt;&lt;p&gt;הוצאות מביטוח משנה: 406.2 מיליוני ש"ח (FY'25), לעומת 483.6 (FY'24); שינוי −77.4 (−16.0%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · חיים וחיסכון): 213.1 מיליוני ש"ח (Q4'25), לעומת 245.0 (Q3'25); שינוי −31.9 (−13.0%). מטקסט הדוח&lt;/p&gt;&lt;p&gt;מסים על הכנסה: 51.7 מיליוני ש"ח (FY'25), לעומת 22.7 (FY'24); שינוי +29.0 (+127.7%)&lt;/p&gt;&lt;p&gt;הוצאות תפעוליות אחרות: 173.9 מיליוני ש"ח (FY'25), לעומת 150.2 (FY'24); שינוי +23.7 (+15.8%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 538.5 מיליוני ש"ח (Q4'25), לעומת 502.1 (Q3'25); שינוי +36.5 (+7.3%)&lt;/p&gt;&lt;p&gt;נכסים בלתי מוחשיים: 243.2 מיליוני ש"ח (Q4'25), לעומת 227.7 (Q3'25); שינוי +15.5 (+6.8%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732795-00.pdf"&gt;הכשרה, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 31.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/hachshara?p=2025FY#rd-changes"&gt;https://fox-research-il.web.app/company/hachshara?p=2025FY#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>מנורה מבטחים · הצגה מחדש: דוח שנתי FY'25 הציג מחדש תקופות קודמות</title>
@@ -1322,7 +1574,7 @@
 <pubDate>Mon, 30 Mar 2026 00:00:00 +0300</pubDate>
 <category>דוח כספי חדש</category>
 <category>מנורה מבטחים</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 642.6 מיליוני ש"ח (Q4'25), לעומת 589.0 (Q3'25); שינוי +53.7 (+9.1%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 647.9 מיליוני ש"ח (Q4'25), לעומת 587.2 (Q3'25); שינוי +60.7 (+10.3%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 409.3 מיליוני ש"ח (Q4'25), לעומת 423.2 (Q3'25); שינוי −13.9 (−3.3%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 9,187 מיליוני ש"ח (Q4'25), לעומת 8,535 (Q3'25); שינוי +652.0 (+7.6%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 6,672 מיליוני ש"ח (Q4'25)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 163.6% (Q2'25)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732162-00.pdf"&gt;מנורה מבטחים, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 30.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/menora/2025FY"&gt;https://fox-research-il.web.app/card/menora/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 642.6 מיליוני ש"ח (Q4'25), לעומת 589.0 (Q3'25); שינוי +53.7 (+9.1%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 647.9 מיליוני ש"ח (Q4'25), לעומת 587.2 (Q3'25); שינוי +60.7 (+10.3%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 404.0 מיליוני ש"ח (Q4'25), לעומת 418.5 (Q3'25); שינוי −14.5 (−3.5%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 9,187 מיליוני ש"ח (Q4'25), לעומת 8,535 (Q3'25); שינוי +652.0 (+7.6%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 6,672 מיליוני ש"ח (Q4'25), לעומת 6,582 (Q3'25); שינוי +90.8 (+1.4%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 163.6% (Q2'25)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732162-00.pdf"&gt;מנורה מבטחים, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 30.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/menora/2025FY"&gt;https://fox-research-il.web.app/card/menora/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>איילון · דוח: דוח שנתי FY'25</title>
@@ -1331,7 +1583,7 @@
 <pubDate>Mon, 30 Mar 2026 00:00:00 +0300</pubDate>
 <category>דוח כספי חדש</category>
 <category>איילון</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 106.2 מיליוני ש"ח (Q4'25), לעומת 118.9 (Q3'25); שינוי −12.7 (−10.7%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 85.2 מיליוני ש"ח (Q4'25), לעומת 87.9 (Q3'25); שינוי −2.7 (−3.1%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 1,519 מיליוני ש"ח (Q4'25), לעומת 1,457 (Q3'25); שינוי +62.4 (+4.3%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 1,058 מיליוני ש"ח (Q4'25)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 128.0% (Q2'25)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732151-00.pdf"&gt;איילון, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 30.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/ayalon/2025FY"&gt;https://fox-research-il.web.app/card/ayalon/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 106.2 מיליוני ש"ח (Q4'25), לעומת 118.9 (Q3'25); שינוי −12.7 (−10.7%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 111.3 מיליוני ש"ח (Q4'25), לעומת 118.9 (Q3'25); שינוי −7.6 (−6.4%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 85.2 מיליוני ש"ח (Q4'25), לעומת 87.9 (Q3'25); שינוי −2.7 (−3.1%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 1,519 מיליוני ש"ח (Q4'25), לעומת 1,457 (Q3'25); שינוי +62.4 (+4.3%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 1,058 מיליוני ש"ח (Q4'25), לעומת 1,095 (Q3'25); שינוי −37.0 (−3.4%)&lt;/p&gt;&lt;p&gt;יחס כושר פירעון, עם הוראות מעבר, ליום: 128.0% (Q2'25)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732151-00.pdf"&gt;איילון, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 30.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/ayalon/2025FY"&gt;https://fox-research-il.web.app/card/ayalon/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>FY'25 מנורה מבטחים · 10 שינויים</title>
@@ -1340,7 +1592,7 @@
 <pubDate>Mon, 30 Mar 2026 00:00:00 +0300</pubDate>
 <category>שינויים מהותיים בדוח</category>
 <category>מנורה מבטחים</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח תפעולי: 3,598 מיליוני ש"ח (FY'25), לעומת 2,575 (FY'24); שינוי +1,024 (+39.8%)&lt;/p&gt;&lt;p&gt;רווח מהשקעות ומימון, נטו: 1,884 מיליוני ש"ח (FY'25), לעומת 1,000 (FY'24); שינוי +883.8 (+88.4%). הוצג מחדש&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 2,351 מיליוני ש"ח (FY'25), לעומת 1,684 (FY'24); שינוי +667.0 (+39.6%)&lt;/p&gt;&lt;p&gt;רווחים אחרים מהשקעות, נטו: 1,817 מיליוני ש"ח (FY'25), לעומת 1,192 (FY'24); שינוי +624.5 (+52.4%). הוצג מחדש&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 2,342 מיליוני ש"ח (FY'25), לעומת 1,718 (FY'24); שינוי +624.1 (+36.3%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 9,187 מיליוני ש"ח (Q4'25), לעומת 8,535 (Q3'25); שינוי +652.0 (+7.6%)&lt;/p&gt;&lt;p&gt;מסים על הכנסה: 1,192 מיליוני ש"ח (FY'25), לעומת 855.6 (FY'24); שינוי +335.9 (+39.3%)&lt;/p&gt;&lt;p&gt;הכנסות משירותי ביטוח: 8,508 מיליוני ש"ח (FY'25), לעומת 8,059 (FY'24); שינוי +449.1 (+5.6%). הוצג מחדש&lt;/p&gt;&lt;p&gt;הכנסות מדמי ניהול: 1,199 מיליוני ש"ח (FY'25), לעומת 1,043 (FY'24); שינוי +155.6 (+14.9%)&lt;/p&gt;&lt;p&gt;ROE, LTM: 28.3% (LTM Q4'25), לעומת 24.3% (LTM Q4'24); שינוי +4.00&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732162-00.pdf"&gt;מנורה מבטחים, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 30.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/menora?p=2025FY#rd-changes"&gt;https://fox-research-il.web.app/company/menora?p=2025FY#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח תפעולי: 3,598 מיליוני ש"ח (FY'25), לעומת 2,575 (FY'24); שינוי +1,024 (+39.8%)&lt;/p&gt;&lt;p&gt;רווח מהשקעות ומימון, נטו: 1,884 מיליוני ש"ח (FY'25), לעומת 1,000 (FY'24); שינוי +883.8 (+88.4%). הוצג מחדש&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 2,351 מיליוני ש"ח (FY'25), לעומת 1,684 (FY'24); שינוי +667.0 (+39.6%)&lt;/p&gt;&lt;p&gt;רווחים (הפסדים) אחרים מהשקעות, נטו: 1,817 מיליוני ש"ח (FY'25), לעומת 1,192 (FY'24); שינוי +624.5 (+52.4%). הוצג מחדש&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 2,342 מיליוני ש"ח (FY'25), לעומת 1,718 (FY'24); שינוי +624.1 (+36.3%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 9,187 מיליוני ש"ח (Q4'25), לעומת 8,535 (Q3'25); שינוי +652.0 (+7.6%)&lt;/p&gt;&lt;p&gt;מסים על הכנסה: 1,192 מיליוני ש"ח (FY'25), לעומת 855.6 (FY'24); שינוי +335.9 (+39.3%)&lt;/p&gt;&lt;p&gt;הכנסות משירותי ביטוח: 8,508 מיליוני ש"ח (FY'25), לעומת 8,059 (FY'24); שינוי +449.1 (+5.6%). הוצג מחדש&lt;/p&gt;&lt;p&gt;הכנסות מדמי ניהול: 1,199 מיליוני ש"ח (FY'25), לעומת 1,043 (FY'24); שינוי +155.6 (+14.9%)&lt;/p&gt;&lt;p&gt;CSM, יתרת סגירה (נטו · קבוצה): 6,672 מיליוני ש"ח (Q4'25), לעומת 6,582 (Q3'25); שינוי +90.8 (+1.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732162-00.pdf"&gt;מנורה מבטחים, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 30.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/menora?p=2025FY#rd-changes"&gt;https://fox-research-il.web.app/company/menora?p=2025FY#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>FY'25 איילון · 10 שינויים</title>
@@ -1349,7 +1601,7 @@
 <pubDate>Mon, 30 Mar 2026 00:00:00 +0300</pubDate>
 <category>שינויים מהותיים בדוח</category>
 <category>איילון</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח מהשקעות ומימון, נטו: 395.2 מיליוני ש"ח (FY'25), לעומת 193.1 (FY'24); שינוי +202.1 (+104.7%). הוצג מחדש&lt;/p&gt;&lt;p&gt;רווחים אחרים מהשקעות, נטו: 610.4 מיליוני ש"ח (FY'25), לעומת 427.3 (FY'24); שינוי +183.1 (+42.9%). הוצג מחדש&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 426.1 מיליוני ש"ח (FY'25), לעומת 251.2 (FY'24); שינוי +174.8 (+69.6%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 431.2 מיליוני ש"ח (FY'25), לעומת 259.9 (FY'24); שינוי +171.2 (+65.9%)&lt;/p&gt;&lt;p&gt;הכנסות משירותי ביטוח: 4,891 מיליוני ש"ח (FY'25), לעומת 4,666 (FY'24); שינוי +225.6 (+4.8%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 361.6 מיליוני ש"ח (FY'25), לעומת 287.4 (FY'24); שינוי +74.1 (+25.8%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח לפני ביטוחי משנה מוחזקים: 933.0 מיליוני ש"ח (FY'25), לעומת 813.5 (FY'24); שינוי +119.6 (+14.7%)&lt;/p&gt;&lt;p&gt;מסים על הכנסה: 200.3 מיליוני ש"ח (FY'25), לעומת 145.7 (FY'24); שינוי +54.6 (+37.5%)&lt;/p&gt;&lt;p&gt;הוצאות משירותי ביטוח: 3,958 מיליוני ש"ח (FY'25), לעומת 3,852 (FY'24); שינוי +106.0 (+2.8%)&lt;/p&gt;&lt;p&gt;הוצאות תפעוליות אחרות: 112.4 מיליוני ש"ח (FY'25), לעומת 63.5 (FY'24); שינוי +48.9 (+77.1%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732151-00.pdf"&gt;איילון, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 30.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/ayalon?p=2025FY#rd-changes"&gt;https://fox-research-il.web.app/company/ayalon?p=2025FY#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח מהשקעות ומימון, נטו: 395.2 מיליוני ש"ח (FY'25), לעומת 193.1 (FY'24); שינוי +202.1 (+104.7%). הוצג מחדש&lt;/p&gt;&lt;p&gt;רווחים אחרים מהשקעות, נטו: 610.4 מיליוני ש"ח (FY'25), לעומת 427.3 (FY'24); שינוי +183.1 (+42.9%). הוצג מחדש&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 426.1 מיליוני ש"ח (FY'25), לעומת 251.2 (FY'24); שינוי +174.8 (+69.6%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 431.2 מיליוני ש"ח (FY'25), לעומת 259.9 (FY'24); שינוי +171.2 (+65.9%)&lt;/p&gt;&lt;p&gt;CSM: עסק חדש: 210.0 מיליוני ש"ח (FY'25), לעומת 72.4 (FY'24); שינוי +137.6 (+190.2%)&lt;/p&gt;&lt;p&gt;הכנסות משירותי ביטוח: 4,891 מיליוני ש"ח (FY'25), לעומת 4,666 (FY'24); שינוי +225.6 (+4.8%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח: 361.6 מיליוני ש"ח (FY'25), לעומת 287.4 (FY'24); שינוי +74.1 (+25.8%)&lt;/p&gt;&lt;p&gt;רווח משירותי ביטוח לפני ביטוחי משנה מוחזקים: 933.0 מיליוני ש"ח (FY'25), לעומת 813.5 (FY'24); שינוי +119.6 (+14.7%)&lt;/p&gt;&lt;p&gt;מסים על הכנסה: 200.3 מיליוני ש"ח (FY'25), לעומת 145.7 (FY'24); שינוי +54.6 (+37.5%)&lt;/p&gt;&lt;p&gt;הוצאות משירותי ביטוח: 3,958 מיליוני ש"ח (FY'25), לעומת 3,852 (FY'24); שינוי +106.0 (+2.8%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1732001-1733000/P1732151-00.pdf"&gt;איילון, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 30.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/ayalon?p=2025FY#rd-changes"&gt;https://fox-research-il.web.app/company/ayalon?p=2025FY#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>מנורה מבטחים · יעד: יעד יחס כושר פירעון (חברת הביטוח): הושג</title>
@@ -1538,7 +1790,7 @@
 <pubDate>Tue, 24 Mar 2026 00:00:00 +0200</pubDate>
 <category>דוח כספי חדש</category>
 <category>מור</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 30.9 מיליוני ש"ח (Q4'25), לעומת 23.9 (Q3'25); שינוי +7.0 (+29.3%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 30.9 מיליוני ש"ח (Q4'25), לעומת 23.9 (Q3'25); שינוי +7.0 (+29.5%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1730001-1731000/P1730541-00.pdf"&gt;מור, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 24.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/more/2025FY"&gt;https://fox-research-il.web.app/card/more/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 31.5 מיליוני ש"ח (Q4'25), לעומת 24.4 (Q3'25); שינוי +7.1 (+28.9%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 31.5 מיליוני ש"ח (Q4'25), לעומת 24.4 (Q3'25); שינוי +7.1 (+29.1%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1730001-1731000/P1730541-00.pdf"&gt;מור, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 24.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/more/2025FY"&gt;https://fox-research-il.web.app/card/more/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>FY'25 מור · 10 שינויים</title>
@@ -1547,7 +1799,7 @@
 <pubDate>Tue, 24 Mar 2026 00:00:00 +0200</pubDate>
 <category>שינויים מהותיים בדוח</category>
 <category>מור</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;הכנסות: מניהול קרנות נאמנות: 318.1 מיליוני ש"ח (FY'25), לעומת 215.0 (FY'24); שינוי +103.2 (+48.0%)&lt;/p&gt;&lt;p&gt;רווח לפני ניכוי מסים על ההכנסה: 240.9 מיליוני ש"ח (FY'25), לעומת 147.1 (FY'24); שינוי +93.8 (+63.8%)&lt;/p&gt;&lt;p&gt;רווח מפעולות: 240.9 מיליוני ש"ח (FY'25), לעומת 151.2 (FY'24); שינוי +89.7 (+59.3%)&lt;/p&gt;&lt;p&gt;רווח מפעולות לפני רווח מנכסים פיננסיים הנמדדים בשווי הוגן דרך רווח או הפסד, נטו: 237.0 מיליוני ש"ח (FY'25), לעומת 148.8 (FY'24); שינוי +88.2 (+59.3%)&lt;/p&gt;&lt;p&gt;בגין תשלום מבוסס מניות: 42.8 מיליוני ש"ח (FY'25), לעומת 6.1 (FY'24); שינוי +36.6&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 126.7 מיליוני ש"ח (FY'25), לעומת 78.3 (FY'24); שינוי +48.4 (+61.9%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 126.7 מיליוני ש"ח (FY'25), לעומת 78.3 (FY'24); שינוי +48.4 (+61.8%)&lt;/p&gt;&lt;p&gt;הכנסות: מניהול קופות גמל: 646.6 מיליוני ש"ח (FY'25), לעומת 515.2 (FY'24); שינוי +131.4 (+25.5%)&lt;/p&gt;&lt;p&gt;מסים על ההכנסה: 88.6 מיליוני ש"ח (FY'25), לעומת 51.7 (FY'24); שינוי +36.9 (+71.3%)&lt;/p&gt;&lt;p&gt;שיווק, תפעול, הנהלה וכלליות: 733.5 מיליוני ש"ח (FY'25), לעומת 627.8 (FY'24); שינוי +105.7 (+16.8%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1730001-1731000/P1730541-00.pdf"&gt;מור, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 24.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/more?p=2025FY#rd-changes"&gt;https://fox-research-il.web.app/company/more?p=2025FY#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;הכנסות: מניהול קרנות נאמנות: 318.1 מיליוני ש"ח (FY'25), לעומת 215.0 (FY'24); שינוי +103.2 (+48.0%)&lt;/p&gt;&lt;p&gt;רווח לפני ניכוי מסים על ההכנסה: 240.9 מיליוני ש"ח (FY'25), לעומת 147.1 (FY'24); שינוי +93.8 (+63.8%)&lt;/p&gt;&lt;p&gt;רווח מפעולות: 240.9 מיליוני ש"ח (FY'25), לעומת 151.2 (FY'24); שינוי +89.7 (+59.3%)&lt;/p&gt;&lt;p&gt;רווח מפעולות לפני רווח מנכסים פיננסיים הנמדדים בשווי הוגן דרך רווח או הפסד, נטו: 237.0 מיליוני ש"ח (FY'25), לעומת 148.8 (FY'24); שינוי +88.2 (+59.3%)&lt;/p&gt;&lt;p&gt;הוצאות בגין תשלום מבוסס מניות: 42.8 מיליוני ש"ח (FY'25), לעומת 6.1 (FY'24); שינוי +36.6&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 126.7 מיליוני ש"ח (FY'25), לעומת 78.3 (FY'24); שינוי +48.4 (+61.9%)&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 126.7 מיליוני ש"ח (FY'25), לעומת 78.3 (FY'24); שינוי +48.4 (+61.8%)&lt;/p&gt;&lt;p&gt;הכנסות: מניהול קופות גמל: 646.6 מיליוני ש"ח (FY'25), לעומת 515.2 (FY'24); שינוי +131.4 (+25.5%)&lt;/p&gt;&lt;p&gt;מסים על ההכנסה: 88.6 מיליוני ש"ח (FY'25), לעומת 51.7 (FY'24); שינוי +36.9 (+71.3%)&lt;/p&gt;&lt;p&gt;שיווק, תפעול, הנהלה וכלליות: 733.5 מיליוני ש"ח (FY'25), לעומת 627.8 (FY'24); שינוי +105.7 (+16.8%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1730001-1731000/P1730541-00.pdf"&gt;מור, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 24.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/more?p=2025FY#rd-changes"&gt;https://fox-research-il.web.app/company/more?p=2025FY#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 <item>
 <title>אי.בי.אי · דוח: דוח שנתי FY'25</title>
@@ -1557,258 +1809,6 @@
 <category>דוח כספי חדש</category>
 <category>אי.בי.אי</category>
 <description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 61.3 מיליוני ש"ח (Q4'25), לעומת 45.5 (Q3'25); שינוי +15.8 (+34.7%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 61.5 מיליוני ש"ח (Q4'25), לעומת 45.3 (Q3'25); שינוי +16.1 (+35.5%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1729001-1730000/P1729786-00.pdf"&gt;אי.בי.אי, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 23.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/ibi/2025FY"&gt;https://fox-research-il.web.app/card/ibi/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>FY'25 אי.בי.אי · 10 שינויים</title>
-<link>https://fox-research-il.web.app/company/ibi?p=2025FY#rd-changes</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:ibi:2025FY</guid>
-<pubDate>Mon, 23 Mar 2026 00:00:00 +0200</pubDate>
-<category>שינויים מהותיים בדוח</category>
-<category>אי.בי.אי</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;משרותי בורסה ודמי ניהול: 1,414 מיליוני ש"ח (FY'25), לעומת 990.3 (FY'24); שינוי +424.0 (+42.8%)&lt;/p&gt;&lt;p&gt;שיווק, תפעול הנהלה וכלליות: 1,101 מיליוני ש"ח (FY'25), לעומת 751.7 (FY'24); שינוי +349.7 (+46.5%)&lt;/p&gt;&lt;p&gt;רווח תפעולי: 400.3 מיליוני ש"ח (FY'25), לעומת 302.8 (FY'24); שינוי +97.6 (+32.2%)&lt;/p&gt;&lt;p&gt;הוצאות: מימון: 57.7 מיליוני ש"ח (FY'25), לעומת 25.5 (FY'24); שינוי +32.2 (+126.1%)&lt;/p&gt;&lt;p&gt;מסים על ההכנסה: 111.8 מיליוני ש"ח (FY'25), לעומת 78.1 (FY'24); שינוי +33.7 (+43.2%)&lt;/p&gt;&lt;p&gt;הכנסות הפסדים: מהשקעות לזמן ארוך: 27.7 מיליוני ש"ח (FY'25), לעומת 10.5 (FY'24); שינוי +17.2 (+164.4%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 918.4 מיליוני ש"ח (Q4'25), לעומת 891.4 (Q3'25); שינוי +27.0 (+3.0%)&lt;/p&gt;&lt;p&gt;הכנסות ורווחים: אחרים: 13.6 מיליוני ש"ח (FY'25), לעומת 24.0 (FY'24); שינוי −10.4 (−43.4%)&lt;/p&gt;&lt;p&gt;התחייבויות פיננסיות לזמן קצר: 40.4 מיליוני ש"ח (Q4'25), לעומת 53.1 (Q3'25); שינוי −12.7 (−23.9%)&lt;/p&gt;&lt;p&gt;הכנסות הפסדים: מהשקעות לזמן קצר: 27.0 מיליוני ש"ח (FY'25), לעומת 14.6 (FY'24); שינוי +12.4 (+85.4%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1729001-1730000/P1729786-00.pdf"&gt;אי.בי.אי, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 23.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/ibi?p=2025FY#rd-changes"&gt;https://fox-research-il.web.app/company/ibi?p=2025FY#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מור גמל ופנסיה · דוח: דוח שנתי FY'25</title>
-<link>https://fox-research-il.web.app/company/more_gemel?p=2025FY</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1729754</guid>
-<pubDate>Sun, 22 Mar 2026 00:00:00 +0200</pubDate>
-<category>דוח כספי חדש</category>
-<category>מור גמל ופנסיה</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1729001-1730000/P1729754-00.pdf"&gt;מור גמל ופנסיה, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 22.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/more_gemel?p=2025FY"&gt;https://fox-research-il.web.app/company/more_gemel?p=2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מיטב · הצגה מחדש: דוח שנתי FY'25 הציג מחדש תקופות קודמות</title>
-<link>https://fox-research-il.web.app/restatements?co=meitav&amp;season=2025FY</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/restate:meitav:1729368</guid>
-<pubDate>Thu, 19 Mar 2026 00:00:00 +0200</pubDate>
-<category>הצגה מחדש</category>
-<category>מיטב</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 8&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 4&lt;/p&gt;&lt;p&gt;ריבית · FY'24: 438.0 מיליוני ש"ח (לראשונה), לעומת 393.0 (מחדש); שינוי −45.0 (−10.3%)&lt;/p&gt;&lt;p&gt;הוצאות מימון · FY'24: −85.0 מיליוני ש"ח (לראשונה), לעומת −53.0 (מחדש); שינוי +32.0&lt;/p&gt;&lt;p&gt;הוצאות מימון · FY'23: −96.0 מיליוני ש"ח (לראשונה), לעומת −68.0 (מחדש); שינוי +28.0&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1729001-1730000/P1729368-00.pdf"&gt;מיטב, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 19.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=meitav&amp;amp;season=2025FY"&gt;https://fox-research-il.web.app/restatements?co=meitav&amp;amp;season=2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>אנליסט · הצגה מחדש: דוח שנתי FY'25 הציג מחדש תקופות קודמות</title>
-<link>https://fox-research-il.web.app/restatements?co=analyst&amp;season=2025FY</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/restate:analyst:1729215</guid>
-<pubDate>Thu, 19 Mar 2026 00:00:00 +0200</pubDate>
-<category>הצגה מחדש</category>
-<category>אנליסט</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 1&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 0&lt;/p&gt;&lt;p&gt;סך רווח כולל לתקופה · FY'24: 63.8 מיליוני ש"ח (לראשונה), לעומת 64.8 (מחדש); שינוי +1.0 (+1.6%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1729001-1730000/P1729215-00.pdf"&gt;אנליסט, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 19.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=analyst&amp;amp;season=2025FY"&gt;https://fox-research-il.web.app/restatements?co=analyst&amp;amp;season=2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>אלטשולר שחם · הצגה מחדש: דוח שנתי FY'25 הציג מחדש תקופות קודמות</title>
-<link>https://fox-research-il.web.app/restatements?co=altshuler&amp;season=2025FY</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/restate:altshuler:1729052</guid>
-<pubDate>Thu, 19 Mar 2026 00:00:00 +0200</pubDate>
-<category>הצגה מחדש</category>
-<category>אלטשולר שחם</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;נתונים שהוצגו מחדש: 15&lt;/p&gt;&lt;p&gt;מהם בשינוי של 2% ומעלה: 8&lt;/p&gt;&lt;p&gt;סך הכול · FY'23: 190.0 מיליוני ש"ח (לראשונה), לעומת 132.2 (מחדש); שינוי −57.9 (−30.5%)&lt;/p&gt;&lt;p&gt;סך כל ההכנסות · FY'23: 1,015 מיליוני ש"ח (לראשונה), לעומת 991.5 (מחדש); שינוי −23.1 (−2.3%)&lt;/p&gt;&lt;p&gt;סך כל ההוצאות · FY'23: 807.5 מיליוני ש"ח (לראשונה), לעומת 794.9 (מחדש); שינוי −12.6 (−1.6%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1729001-1730000/P1729052-00.pdf"&gt;אלטשולר שחם, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 19.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/restatements?co=altshuler&amp;amp;season=2025FY"&gt;https://fox-research-il.web.app/restatements?co=altshuler&amp;amp;season=2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מיטב · שבריריות: זחילת עלויות · פנסיה: תקין ← מעקב (18.5% → 18.8%)</title>
-<link>https://fox-research-il.web.app/fragility?c=meitav&amp;s=cost</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/frag:meitav:cost:2025Q4</guid>
-<pubDate>Thu, 19 Mar 2026 00:00:00 +0200</pubDate>
-<category>מוניטור שבריריות</category>
-<category>מיטב</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;יחס הוצאות להכנסות, LTM · פנסיה: 18.8% (Q4'25), לעומת 18.5% (Q3'25)&lt;/p&gt;&lt;p&gt;מקור: מוניטור השבריריות של fox&lt;/p&gt;&lt;p&gt;פורסם במאיה: 19.03.26 · תקופה: Q4'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/fragility?c=meitav&amp;amp;s=cost"&gt;https://fox-research-il.web.app/fragility?c=meitav&amp;amp;s=cost&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מיטב · דוח: דוח שנתי FY'25</title>
-<link>https://fox-research-il.web.app/card/meitav/2025FY</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1729368</guid>
-<pubDate>Thu, 19 Mar 2026 00:00:00 +0200</pubDate>
-<category>דוח כספי חדש</category>
-<category>מיטב</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 116.0 מיליוני ש"ח (Q4'25), לעומת 542.0 (Q3'25); שינוי −426.0 (−78.6%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 113.0 מיליוני ש"ח (Q4'25), לעומת 542.0 (Q3'25); שינוי −429.0 (−79.2%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1729001-1730000/P1729368-00.pdf"&gt;מיטב, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 19.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/meitav/2025FY"&gt;https://fox-research-il.web.app/card/meitav/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>אנליסט · דוח: דוח שנתי FY'25</title>
-<link>https://fox-research-il.web.app/card/analyst/2025FY</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1729215</guid>
-<pubDate>Thu, 19 Mar 2026 00:00:00 +0200</pubDate>
-<category>דוח כספי חדש</category>
-<category>אנליסט</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 34.4 מיליוני ש"ח (Q4'25), לעומת 28.9 (Q3'25); שינוי +5.5 (+19.2%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 34.6 מיליוני ש"ח (Q4'25), לעומת 28.9 (Q3'25); שינוי +5.7 (+19.8%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1729001-1730000/P1729215-00.pdf"&gt;אנליסט, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 19.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/analyst/2025FY"&gt;https://fox-research-il.web.app/card/analyst/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>אלטשולר שחם · דוח: דוח שנתי FY'25</title>
-<link>https://fox-research-il.web.app/card/altshuler/2025FY</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1729052</guid>
-<pubDate>Thu, 19 Mar 2026 00:00:00 +0200</pubDate>
-<category>דוח כספי חדש</category>
-<category>אלטשולר שחם</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 44.3 מיליוני ש"ח (Q4'25), לעומת 28.4 (Q3'25); שינוי +15.9 (+55.9%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 43.5 מיליוני ש"ח (Q4'25), לעומת 27.6 (Q3'25); שינוי +15.9 (+57.5%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1729001-1730000/P1729052-00.pdf"&gt;אלטשולר שחם, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 19.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/altshuler/2025FY"&gt;https://fox-research-il.web.app/card/altshuler/2025FY&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>FY'25 אנליסט · 10 שינויים</title>
-<link>https://fox-research-il.web.app/company/analyst?p=2025FY#rd-changes</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:analyst:2025FY</guid>
-<pubDate>Thu, 19 Mar 2026 00:00:00 +0200</pubDate>
-<category>שינויים מהותיים בדוח</category>
-<category>אנליסט</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;הון, סך הכל: 463.3 מיליוני ש"ח (Q4'25), לעומת 305.9 (Q3'25); שינוי +157.4 (+51.5%)&lt;/p&gt;&lt;p&gt;הכנסות: ניהול קופות גמל: 404.0 מיליוני ש"ח (FY'25), לעומת 252.7 (FY'24); שינוי +151.3 (+59.9%)&lt;/p&gt;&lt;p&gt;הוצאות הנהלה וכלליות, מכירה ושיווק: 364.4 מיליוני ש"ח (FY'25), לעומת 250.1 (FY'24); שינוי +114.3 (+45.7%)&lt;/p&gt;&lt;p&gt;רווח מפעולות לפני רווח מניירות ערך סחירים, נטו: 148.5 מיליוני ש"ח (FY'25), לעומת 76.1 (FY'24); שינוי +72.4 (+95.2%)&lt;/p&gt;&lt;p&gt;הכנסות: ניהול קרנות נאמנות: 100.6 מיליוני ש"ח (FY'25), לעומת 67.5 (FY'24); שינוי +33.0 (+48.9%)&lt;/p&gt;&lt;p&gt;רווח מפעולות: 179.6 מיליוני ש"ח (FY'25), לעומת 106.6 (FY'24); שינוי +73.0 (+68.4%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 112.9 מיליוני ש"ח (FY'25), לעומת 64.8 (FY'24); שינוי +48.1 (+74.2%). הוצג מחדש&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 112.7 מיליוני ש"ח (FY'25), לעומת 64.8 (FY'24); שינוי +47.9 (+73.9%)&lt;/p&gt;&lt;p&gt;מסים על ההכנסה: 68.4 מיליוני ש"ח (FY'25), לעומת 42.7 (FY'24); שינוי +25.7 (+60.3%)&lt;/p&gt;&lt;p&gt;שירותי שיווק וניהול תיקי השקעות: 8.3 מיליוני ש"ח (FY'25), לעומת 5.9 (FY'24); שינוי +2.4 (+40.6%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1729001-1730000/P1729215-00.pdf"&gt;אנליסט, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 19.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/analyst?p=2025FY#rd-changes"&gt;https://fox-research-il.web.app/company/analyst?p=2025FY#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>FY'25 אלטשולר שחם · 10 שינויים</title>
-<link>https://fox-research-il.web.app/company/altshuler?p=2025FY#rd-changes</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:altshuler:2025FY</guid>
-<pubDate>Thu, 19 Mar 2026 00:00:00 +0200</pubDate>
-<category>שינויים מהותיים בדוח</category>
-<category>אלטשולר שחם</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;הכנסות מימון: 62.1 מיליוני ש"ח (FY'25), לעומת 10.8 (FY'24); שינוי +51.4 (+477.2%)&lt;/p&gt;&lt;p&gt;הוצאות שיווק, תפעול, הנהלה וכלליות: 788.1 מיליוני ש"ח (FY'25), לעומת 754.7 (FY'24); שינוי +33.5 (+4.4%)&lt;/p&gt;&lt;p&gt;רווח תפעולי: 132.4 מיליוני ש"ח (FY'25), לעומת 165.7 (FY'24); שינוי −33.3 (−20.1%)&lt;/p&gt;&lt;p&gt;הון לבעלי המניות: 595.0 מיליוני ש"ח (Q4'25), לעומת 572.5 (Q3'25); שינוי +22.5 (+3.9%)&lt;/p&gt;&lt;p&gt;חלק החברה ברווחי (הפסדי) שותפויות כלולות המטופלות לפי שיטת השווי המאזני: 24.8 מיליוני ש"ח (FY'25), לעומת −0.2 (FY'24); שינוי +25.0&lt;/p&gt;&lt;p&gt;הוצאות מימון בגין אשראי חוץ בנקאי: 8.7 מיליוני ש"ח (FY'25), לעומת 0.1 (FY'24); שינוי +8.6&lt;/p&gt;&lt;p&gt;רווח נקי לבעלי המניות: 127.8 מיליוני ש"ח (FY'25), לעומת 113.1 (FY'24); שינוי +14.7 (+13.0%)&lt;/p&gt;&lt;p&gt;נכסים לא שוטפים: נכסים בלתי מוחשיים: 492.9 מיליוני ש"ח (Q4'25), לעומת 503.5 (Q3'25); שינוי −10.6 (−2.1%)&lt;/p&gt;&lt;p&gt;זכויות שאינן מקנות שליטה: 24.3 מיליוני ש"ח (Q4'25), לעומת 37.5 (Q3'25); שינוי −13.2 (−35.2%)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 125.2 מיליוני ש"ח (FY'25), לעומת 113.7 (FY'24); שינוי +11.5 (+10.1%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1729001-1730000/P1729052-00.pdf"&gt;אלטשולר שחם, דוח שנתי FY'25&lt;/a&gt;&lt;/p&gt;&lt;p&gt;פורסם במאיה: 19.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/altshuler?p=2025FY#rd-changes"&gt;https://fox-research-il.web.app/company/altshuler?p=2025FY#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>כלל · שבריריות: אורך חיי CSM: תקין ← מעקב</title>
-<link>https://fox-research-il.web.app/fragility?c=clal&amp;s=csm</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/frag:clal:csm:2025FY</guid>
-<pubDate>Wed, 11 Mar 2026 00:00:00 +0200</pubDate>
-<category>מוניטור שבריריות</category>
-<category>כלל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;אורך חיי CSM, שנים: 11.28 (FY'25), לעומת 12.65 (FY'24)&lt;/p&gt;&lt;p&gt;מקור: מוניטור השבריריות של fox&lt;/p&gt;&lt;p&gt;פורסם במאיה: 11.03.26 · תקופה: FY'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/fragility?c=clal&amp;amp;s=csm"&gt;https://fox-research-il.web.app/fragility?c=clal&amp;amp;s=csm&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>כלל · שבריריות: זחילת עלויות · גמל והשתלמות: תקין ← התראה (99.4% → 100.1%)</title>
-<link>https://fox-research-il.web.app/fragility?c=clal&amp;s=cost</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/frag:clal:cost:2025Q4</guid>
-<pubDate>Wed, 11 Mar 2026 00:00:00 +0200</pubDate>
-<category>מוניטור שבריריות</category>
-<category>כלל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;יחס הוצאות להכנסות, LTM · גמל והשתלמות: 100.1% (Q4'25), לעומת 99.4% (Q3'25)&lt;/p&gt;&lt;p&gt;מקור: מוניטור השבריריות של fox&lt;/p&gt;&lt;p&gt;פורסם במאיה: 11.03.26 · תקופה: Q4'25 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/fragility?c=clal&amp;amp;s=cost"&gt;https://fox-research-il.web.app/fragility?c=clal&amp;amp;s=cost&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>חודש רשות: נתוני 02/26: גמל-נט, פנסיה-נט, ביטוח-נט</title>
-<link>https://fox-research-il.web.app/savings</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/regmonth:202602</guid>
-<pubDate>Sat, 28 Feb 2026 00:00:00 +0200</pubDate>
-<category>חודש נתוני רשות</category>
-<category>השוק</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;נכסים מנוהלים, כל המסלולים (כולל סגורים וניהול אישי): 2,809.82 מיליארד ש"ח (02/26), לעומת 2,781.64 (01/26); שינוי +28.18 (+1.0%)&lt;/p&gt;&lt;p&gt;צבירה נטו כולל ניוד, פנסיה: 6.70 מיליארד ש"ח (02/26), לעומת 6.18 (01/26); שינוי +0.52&lt;/p&gt;&lt;p&gt;צבירה נטו כולל ניוד, גמל והשתלמות: 3.97 מיליארד ש"ח (02/26), לעומת 5.51 (01/26); שינוי −1.54&lt;/p&gt;&lt;p&gt;מקור: רשות שוק ההון, גמל-נט / פנסיה-נט / ביטוח-נט (data.gov.il) · 02/26&lt;/p&gt;&lt;p&gt;חודש הנתונים: 02/26 · תקופה: 02/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/savings"&gt;https://fox-research-il.web.app/savings&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>אלטשולר שחם · שבריריות: שחיקת ביצועים · פנסיה: מעקב ← התראה</title>
-<link>https://fox-research-il.web.app/fragility?c=altshuler&amp;s=perf</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/frag:altshuler:perf:202602</guid>
-<pubDate>Sat, 28 Feb 2026 00:00:00 +0200</pubDate>
-<category>מוניטור שבריריות</category>
-<category>אלטשולר שחם</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;פער שארפ 3Y מול חציון העמיתים · פנסיה: −0.38 (02/26), לעומת −0.22 (01/26)&lt;/p&gt;&lt;p&gt;מקור: מוניטור השבריריות של fox&lt;/p&gt;&lt;p&gt;חודש הנתונים: 02/26 · תקופה: 02/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/fragility?c=altshuler&amp;amp;s=perf"&gt;https://fox-research-il.web.app/fragility?c=altshuler&amp;amp;s=perf&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>כלל · צבירה נטו: קרנות השתלמות: מצבירה שלילית לחיובית, LTM</title>
-<link>https://fox-research-il.web.app/savings?g=%D7%9B%D7%9C%D7%9C</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/flow:202602:p:hishtalmut:clal</guid>
-<pubDate>Sat, 28 Feb 2026 00:00:00 +0200</pubDate>
-<category>מעבר בצבירה נטו</category>
-<category>כלל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;צבירה נטו כולל ניוד, LTM: 0.29 מיליארד ש"ח (02/26), לעומת −0.02 (01/26); שינוי +0.32&lt;/p&gt;&lt;p&gt;מקור: רשות שוק ההון, גמל-נט / פנסיה-נט / ביטוח-נט (data.gov.il) · 02/26&lt;/p&gt;&lt;p&gt;חודש הנתונים: 02/26 · תקופה: 02/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/savings?g=%D7%9B%D7%9C%D7%9C"&gt;https://fox-research-il.web.app/savings?g=%D7%9B%D7%9C%D7%9C&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>חודש רשות: נתוני 01/26: גמל-נט, פנסיה-נט, ביטוח-נט</title>
-<link>https://fox-research-il.web.app/savings</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/regmonth:202601</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>חודש נתוני רשות</category>
-<category>השוק</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;נכסים מנוהלים, כל המסלולים (כולל סגורים וניהול אישי): 2,781.64 מיליארד ש"ח (01/26), לעומת 2,719.84 (12/25); שינוי +61.80 (+2.3%)&lt;/p&gt;&lt;p&gt;צבירה נטו כולל ניוד, פנסיה: 6.18 מיליארד ש"ח (01/26), לעומת 7.16 (12/25); שינוי −0.98&lt;/p&gt;&lt;p&gt;צבירה נטו כולל ניוד, גמל והשתלמות: 5.51 מיליארד ש"ח (01/26), לעומת 8.06 (12/25); שינוי −2.55&lt;/p&gt;&lt;p&gt;מקור: רשות שוק ההון, גמל-נט / פנסיה-נט / ביטוח-נט (data.gov.il) · 01/26&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/savings"&gt;https://fox-research-il.web.app/savings&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>אלטשולר שחם · צבירה נטו: פנסיה: קרנות חדשות: מצבירה חיובית לשלילית, LTM</title>
-<link>https://fox-research-il.web.app/savings?g=%D7%90%D7%9C%D7%98%D7%A9%D7%95%D7%9C%D7%A8%20%D7%A9%D7%97%D7%9D</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/flow:202601:p:pension_new:altshuler</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>מעבר בצבירה נטו</category>
-<category>אלטשולר שחם</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;צבירה נטו כולל ניוד, LTM: −0.51 מיליארד ש"ח (01/26), לעומת 0.12 (12/25); שינוי −0.63&lt;/p&gt;&lt;p&gt;מקור: רשות שוק ההון, גמל-נט / פנסיה-נט / ביטוח-נט (data.gov.il) · 01/26&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/savings?g=%D7%90%D7%9C%D7%98%D7%A9%D7%95%D7%9C%D7%A8%20%D7%A9%D7%97%D7%9D"&gt;https://fox-research-il.web.app/savings?g=%D7%90%D7%9C%D7%98%D7%A9%D7%95%D7%9C%D7%A8%20%D7%A9%D7%97%D7%9D&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מנורה מבטחים · צבירה נטו: קופות גמל (תגמולים ואישית לפיצויים): מצבירה שלילית לחיובית, LTM</title>
-<link>https://fox-research-il.web.app/savings?g=%D7%9E%D7%A0%D7%95%D7%A8%D7%94%20%D7%9E%D7%91%D7%98%D7%97%D7%99%D7%9D</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/flow:202601:p:gemel:menora</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>מעבר בצבירה נטו</category>
-<category>מנורה מבטחים</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;צבירה נטו כולל ניוד, LTM: 0.39 מיליארד ש"ח (01/26), לעומת −0.08 (12/25); שינוי +0.47&lt;/p&gt;&lt;p&gt;מקור: רשות שוק ההון, גמל-נט / פנסיה-נט / ביטוח-נט (data.gov.il) · 01/26&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/savings?g=%D7%9E%D7%A0%D7%95%D7%A8%D7%94%20%D7%9E%D7%91%D7%98%D7%97%D7%99%D7%9D"&gt;https://fox-research-il.web.app/savings?g=%D7%9E%D7%A0%D7%95%D7%A8%D7%94%20%D7%9E%D7%91%D7%98%D7%97%D7%99%D7%9D&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מגדל · דמי ניהול: מגדל מקפת משלימה לבני 50 ומטה (0.23% → 0.18%)</title>
-<link>https://fox-research-il.web.app/funds/p9453</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/fee:p9453:202601</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>שינוי בדמי ניהול</category>
-<category>מגדל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;דמי ניהול ממוצעים מהנכסים: 0.18% (01/26), לעומת 0.23% (12/25); שינוי −0.05&lt;/p&gt;&lt;p&gt;נכסי המסלול: 2,095 מיליוני ש"ח (01/26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://data.gov.il/dataset/pensia-net"&gt;רשות שוק ההון, פנסיה-נט · קופה 9453 · 01/26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/funds/p9453"&gt;https://fox-research-il.web.app/funds/p9453&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מגדל · דמי ניהול: מגדל מקפת משלימה מניות (0.23% → 0.18%)</title>
-<link>https://fox-research-il.web.app/funds/p2146</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/fee:p2146:202601</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>שינוי בדמי ניהול</category>
-<category>מגדל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;דמי ניהול ממוצעים מהנכסים: 0.18% (01/26), לעומת 0.23% (12/25); שינוי −0.05&lt;/p&gt;&lt;p&gt;נכסי המסלול: 1,509 מיליוני ש"ח (01/26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://data.gov.il/dataset/pensia-net"&gt;רשות שוק ההון, פנסיה-נט · קופה 2146 · 01/26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/funds/p2146"&gt;https://fox-research-il.web.app/funds/p2146&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מגדל · דמי ניהול: מגדל מקפת משלימה כללי (0.23% → 0.18%)</title>
-<link>https://fox-research-il.web.app/funds/p2145</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/fee:p2145:202601</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>שינוי בדמי ניהול</category>
-<category>מגדל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;דמי ניהול ממוצעים מהנכסים: 0.18% (01/26), לעומת 0.23% (12/25); שינוי −0.05&lt;/p&gt;&lt;p&gt;נכסי המסלול: 1,091 מיליוני ש"ח (01/26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://data.gov.il/dataset/pensia-net"&gt;רשות שוק ההון, פנסיה-נט · קופה 2145 · 01/26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/funds/p2145"&gt;https://fox-research-il.web.app/funds/p2145&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מגדל · דמי ניהול: מגדל מקפת משלימה עוקב מדד S1;P500 (0.23% → 0.18%)</title>
-<link>https://fox-research-il.web.app/funds/p13627</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/fee:p13627:202601</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>שינוי בדמי ניהול</category>
-<category>מגדל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;דמי ניהול ממוצעים מהנכסים: 0.18% (01/26), לעומת 0.23% (12/25); שינוי −0.05&lt;/p&gt;&lt;p&gt;נכסי המסלול: 2,001 מיליוני ש"ח (01/26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://data.gov.il/dataset/pensia-net"&gt;רשות שוק ההון, פנסיה-נט · קופה 13627 · 01/26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/funds/p13627"&gt;https://fox-research-il.web.app/funds/p13627&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מגדל · דמי ניהול: מגדל מסלול לבני 60 ומעלה (0.63% → 0.75%)</title>
-<link>https://fox-research-il.web.app/funds/i9729</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/fee:i9729:202601</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>שינוי בדמי ניהול</category>
-<category>מגדל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;דמי ניהול ממוצעים מהנכסים: 0.75% (01/26), לעומת 0.63% (12/25); שינוי +0.12&lt;/p&gt;&lt;p&gt;נכסי המסלול: 3,658 מיליוני ש"ח (01/26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://data.gov.il/dataset/insurance"&gt;רשות שוק ההון, ביטוח-נט · קופה 9729 · 01/26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/funds/i9729"&gt;https://fox-research-il.web.app/funds/i9729&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>כלל · דמי ניהול: כלל חברה לביטוח בע"מ מסלול לבני 50 עד 60 (0.80% → 0.91%)</title>
-<link>https://fox-research-il.web.app/funds/i9660</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/fee:i9660:202601</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>שינוי בדמי ניהול</category>
-<category>כלל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;דמי ניהול ממוצעים מהנכסים: 0.91% (01/26), לעומת 0.80% (12/25); שינוי +0.11&lt;/p&gt;&lt;p&gt;נכסי המסלול: 11,718 מיליוני ש"ח (01/26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://data.gov.il/dataset/insurance"&gt;רשות שוק ההון, ביטוח-נט · קופה 9660 · 01/26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/funds/i9660"&gt;https://fox-research-il.web.app/funds/i9660&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מגדל · דמי ניהול: מגדל מסלול בסיסי למקבלי קצבה (0.54% → 0.97%)</title>
-<link>https://fox-research-il.web.app/funds/i9606</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/fee:i9606:202601</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>שינוי בדמי ניהול</category>
-<category>מגדל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;דמי ניהול ממוצעים מהנכסים: 0.97% (01/26), לעומת 0.54% (12/25); שינוי +0.43&lt;/p&gt;&lt;p&gt;נכסי המסלול: 12,227 מיליוני ש"ח (01/26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://data.gov.il/dataset/insurance"&gt;רשות שוק ההון, ביטוח-נט · קופה 9606 · 01/26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/funds/i9606"&gt;https://fox-research-il.web.app/funds/i9606&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>מגדל · דמי ניהול: מגדל מסלול לבני 50 עד 60 (0.67% → 0.81%)</title>
-<link>https://fox-research-il.web.app/funds/i9604</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/fee:i9604:202601</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>שינוי בדמי ניהול</category>
-<category>מגדל</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;דמי ניהול ממוצעים מהנכסים: 0.81% (01/26), לעומת 0.67% (12/25); שינוי +0.14&lt;/p&gt;&lt;p&gt;נכסי המסלול: 3,956 מיליוני ש"ח (01/26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://data.gov.il/dataset/insurance"&gt;רשות שוק ההון, ביטוח-נט · קופה 9604 · 01/26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/funds/i9604"&gt;https://fox-research-il.web.app/funds/i9604&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-</item>
-<item>
-<title>הפניקס · דמי ניהול: הפניקס לבני 50 עד 60 (0.72% → 0.77%)</title>
-<link>https://fox-research-il.web.app/funds/i9593</link>
-<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/fee:i9593:202601</guid>
-<pubDate>Sat, 31 Jan 2026 00:00:00 +0200</pubDate>
-<category>שינוי בדמי ניהול</category>
-<category>הפניקס</category>
-<description>&lt;div dir="rtl"&gt;&lt;p&gt;דמי ניהול ממוצעים מהנכסים: 0.77% (01/26), לעומת 0.72% (12/25); שינוי +0.05&lt;/p&gt;&lt;p&gt;נכסי המסלול: 4,969 מיליוני ש"ח (01/26)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://data.gov.il/dataset/insurance"&gt;רשות שוק ההון, ביטוח-נט · קופה 9593 · 01/26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;חודש הנתונים: 01/26 · תקופה: 01/26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/funds/i9593"&gt;https://fox-research-il.web.app/funds/i9593&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
 </item>
 </channel>
 </rss>

@@ -108,8 +108,8 @@ class Built(unittest.TestCase):
     def test_examples_of_the_plan(self):
         by = {r["c"]: r for r in self.out["rows"]}
         lens = by["altshuler"]["sig"]["flow"]["segs"]["pen"]["lens"]
-        self.assertEqual((lens["q"], round(lens["tr"]), round(lens["fs"], 1)), ("Q2'26", -2160, -7.3))   # -NIS 2.16bn, -7.3% flow share
-        self.assertEqual(round(by["more"]["sig"]["cost"]["segs"]["pen"]["q"]), 164)                   # More pension cost / income
+        self.assertEqual((lens["q"], round(lens["tr"]), round(lens["fs"], 1)), ("Q3'26", -2196, -6.8))   # -NIS 2.20bn, -6.8% flow share (Q3'26 reports; was -2.16bn, -7.3% in Q2'26)
+        self.assertEqual(round(by["more"]["sig"]["cost"]["segs"]["pen"]["q"]), 111)                   # More pension cost / income (Q3'26; was 164 in Q2'26)
         self.assertEqual(by["more"]["sig"]["cost"]["st"], "alert")
 
     def test_a_published_position_is_marked_for_review(self):

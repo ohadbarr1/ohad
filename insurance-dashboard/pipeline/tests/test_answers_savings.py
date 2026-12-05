@@ -79,7 +79,7 @@ class Savings(unittest.TestCase):
         a = self.a("Q-010")
         g = {}
         for (gi, s, q), r in self.rows.items():
-            if s == "pg" and q == self.q and self.ids[gi] and r["reg"]["org"] is not None:
+            if s == "pg" and q == self.q and self.ids[gi] and r["reg"]["org"] is not None and r["reg"]["aO"]:  # a segment opened this quarter has no growth
                 g[self.ids[gi]] = (r["reg"]["org"] + r["reg"]["tr"]) / r["reg"]["aO"] * 100
         c = min(g, key=g.get)
         self.assertTrue(a["vk"].startswith(f"bot:{c}|"))
@@ -113,7 +113,7 @@ class Savings(unittest.TestCase):
 
         d = (fy(self.q) - fy(self.q0)) * 100
         self.assertAlmostEqual(a["figs"]["a"]["v"], round(fy(self.q), 6), places=5)
-        self.assertAlmostEqual(a["figs"]["d"]["v"], round(d, 6), places=4)
+        self.assertAlmostEqual(a["figs"]["d"]["v"], d, delta=1.1e-4)  # the answer differences yields rounded to 6 decimals, times 100 (bp)
         self.assertEqual(a["vk"], "yes" if d < 0 else "no")
 
     def test_q038_to_q045_price_or_mix_adds_up(self):
@@ -194,6 +194,9 @@ class Savings(unittest.TestCase):
         self.assertGreaterEqual(len(mine), 75)
         for a in mine:
             self.assertEqual(A.body_problems(a["id"], a), [], a["id"])
+            if a["id"] in ("Q-047", "Q-048") and len(self.L["nowcast"]["months"]) < 2:
+                self.assertEqual(a["st"], "nodata", a["id"])  # a new quarter with one month published has no estimate yet
+                continue
             self.assertEqual(a["st"], "ok", a["id"])
             self.assertTrue(a["links"], a["id"])
             self.assertTrue(a["ex"] and a["ex"]["foot"], a["id"])

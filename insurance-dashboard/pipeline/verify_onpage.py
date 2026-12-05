@@ -1,7 +1,7 @@
 """Every numeric value of an extraction file printed on its cited PDF page (stdlib + pdftotext).
 
 python3 pipeline/verify_onpage.py data/extracted_solvency/harel/2025FY.json [more files...]
-Reads `report_id` from the file, finds the PDF via data/registry/documents.csv, extracts the cited page with pdftotext and looks for the
+Reads `report_id` (or `report_id_he`) from the file, finds the PDF via data/registry/documents.csv, extracts the cited page with pdftotext and looks for the
 number in the common print forms (thousands separators, one or two decimals, NIS thousands vs millions, percent). Prints misses; exit 1 if any.
 """
 import csv
@@ -38,7 +38,7 @@ def forms(v):
 bad = 0
 for fn in sys.argv[1:]:
     d = json.loads(Path(fn).read_text(encoding="utf-8"))
-    pdf = DOCS.get(int(d["report_id"]))
+    pdf = DOCS.get(int(d.get("report_id") or d["report_id_he"]))
     miss, n = [], 0
     for f in d["facts"]:
         for key in ("value", "value_low", "value_high"):

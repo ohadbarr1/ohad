@@ -67,6 +67,10 @@ class Obs:
 
 
 obs = collections.defaultdict(list)  # (entity, metric, period key) -> [Obs]
+# (entity, metric, period key) -> rounded inputs behind an XBRL quarter that build_kpi differenced out of year-to-date tags (fix "diff"):
+# such a figure is a difference of rounded numbers, so it may miss the printed quarter by their rounding (never the printed profit).
+DIFFD = {}
+XBRL_SURFS = ("kpi", "peers.xbrl")
 
 
 def put(ent, metric, pk, o):
@@ -128,6 +132,15 @@ def kpi_obs(ent, c, surf="kpi", tag=None):
             raw[p] = v if unit == "nis" else v / 1000
         std = lambda p: "4" if int(p[:4]) < 2025 and ent in ("phoenix", "harel", "migdal", "clal", "menora", "hachshara", "ayalon", "idi") else "17"
         if metric in FLOW:
+            for p, f in fix.items():
+                if surf == "kpi" and unit != "nis" and f.get("t") == "diff" and not (metric == "profit" and "profit" in f):
+                    DIFFD[(ent, metric, p)] = 1 + len(f.get("from") or [])
+            if surf == "kpi":
+                qq = [p[:4] + "Q4" if p.endswith("FY") else p for p in c["periods"]]
+                for i in range(3, len(qq)):
+                    n_in = sum(DIFFD.get((ent, metric, x), 0) for x in qq[i - 3:i + 1])
+                    if n_in:
+                        DIFFD[(ent, metric, "LTM" + qq[i])] = n_in
             def quarter(y, q):
                 if q < 4:
                     return raw.get(f"{y}Q{q}"), 1
@@ -385,7 +398,9 @@ def basis(a, b, ent, metric, pk):
     return None
 
 
-def tol(a, b, unit):
+def tol(a, b, unit, diff_n=0):
+    if diff_n and unit != "nis" and (a.surf in XBRL_SURFS) != (b.surf in XBRL_SURFS):
+        return 0.5 * max(a.prec, b.prec) * (diff_n + 1) + 1e-6
     if unit == "nis":
         return 1e-6 if a.prec == b.prec else 0.006
     if a.prec == b.prec and a.prec >= 0.1:
@@ -415,7 +430,7 @@ def run(full=False):
                 a, b = best[sa], best[sb]
                 pairs += 1
                 by_pair[(a.surf, b.surf)] += 1
-                if abs(a.v - b.v) <= tol(a, b, unit) and (metric != "csm" or a.tag == b.tag):  # a CSM carries its basis label: the same on every page
+                if abs(a.v - b.v) <= tol(a, b, unit, DIFFD.get((ent, metric, pk), 0)) and (metric != "csm" or a.tag == b.tag):  # a CSM carries its basis label: the same on every page
                     passed += 1
                     continue
                 why = basis(a, b, ent, metric, pk)

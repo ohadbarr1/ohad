@@ -56,7 +56,7 @@ const name = (e) => book.short(e), M = (k) => X.BBY.get(k), board = (k, rd, c = 
   ok(ISO.test(X.wordsText(p)), 'figures are wrapped LRI … PDI');
   ok(p.filter((x) => x.k === 'n' && x.ref).every((x) => x.ref.k === 'row' || x.ref.k === 'med'), 'every tappable figure points at a row or the median');
   ok(p.some((x) => x.k === 'n' && x.ref?.k === 'med' && x.sup === board('csm', 'qoq').n), "the sentence's median carries its n");
-  ok(X.wordsText(p, { sup: true }).includes('³'), 'the n renders as a superscript on request');
+  ok(X.wordsText(p, { sup: true }).includes(String(board('csm', 'qoq').n).split('').map((d) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[d]).join('')), 'the n renders as a superscript on request');
   ok(p.some((x) => x.k === 'basis'), 'a change carries its basis part');
 }
 

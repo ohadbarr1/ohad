@@ -41,17 +41,21 @@ try {
   const at = (e, carry) => histVal(book, pb, e, 'ins', '2026Q3', ins, carry);
   const reported = ins.filter((e) => at(e, false)?.v != null), carried = ins.filter((e) => at(e, false)?.v == null && at(e, true)?.v != null);
   ok(['harel', 'migdal', 'phoenix'].every((e) => reported.includes(e)), `reported Q3'26: ${reported.join(', ')}`);
-  ok(carried.includes('clal'), `carried at Q3'26: ${carried.join(', ')}`);
-  const c = at('clal', true), mc3 = book.get('mkt:mcap', 'clal', 'LTM', '2026Q3').v, eq2 = book.get('ifrs:equity_attributable', 'clal', 'Q', '2026Q2').v;
-  ok(c.stale && c.p === '2026Q2' && Math.abs(c.v - mc3 / eq2) < 1e-9, `Clal P/B Q3'26* = mcap 30.09.26 / equity 30.06.26 = ${(mc3 / eq2).toFixed(4)} (got ${c.v?.toFixed(4)})`);
+  // while a season is open a late filer is carried; once all have reported Q3'26 none is, and Clal's own Q3'26 equity is used
+  const open = carried.includes('clal');
+  ok(open || carried.length === 0, `carried at Q3'26: ${carried.join(', ') || 'none (season complete)'}`);
+  const c = at('clal', true), mc3 = book.get('mkt:mcap', 'clal', 'LTM', '2026Q3').v, eqP = open ? '2026Q2' : '2026Q3', eq = book.get('ifrs:equity_attributable', 'clal', 'Q', eqP).v;
+  ok(!!c.stale === open && Math.abs(c.v - mc3 / eq) < 1e-9, `Clal P/B Q3'26${open ? '*' : ''} = mcap 30.09.26 / equity ${eqP} = ${(mc3 / eq).toFixed(4)} (got ${c.v?.toFixed(4)})`);
   const med3 = median(ins.map((e) => at(e, true)?.v).filter((v) => v != null && v > 0)), n3 = ins.filter((e) => at(e, true)?.v != null).length;
   const med2 = median(ins.map((e) => histVal(book, pb, e, 'ins', '2026Q2', ins)?.v).filter((v) => v != null && v > 0)), n2 = ins.filter((e) => histVal(book, pb, e, 'ins', '2026Q2', ins)?.v != null).length;
   ok(n3 === n2, `the Q3'26 median counts as many companies as Q2'26's (${n3} vs ${n2}); medians ${med2?.toFixed(4)} -> ${med3?.toFixed(4)}`);
   // the free table's latest column: LTM net profit
   const col = parseCol('ifrs:profit_attributable', book);
-  const x = cellVal(book, col, 'clal', 'LTM', '2026Q3', ins), y = carriedVal(book, col, 'clal', 'LTM', '2026Q3', ins), z = cellVal(book, col, 'clal', 'LTM', '2026Q2', ins);
-  ok(x.v == null && y && y.from === '2026Q2' && y.v === z.v, `free table: Clal LTM Q3'26 profit = LTM Q2'26* ${z.v} (got ${y?.v}, from ${y?.from})`);
-  ok(carriedVal(book, col, 'harel', 'LTM', '2026Q3', ins)?.v === cellVal(book, col, 'harel', 'LTM', '2026Q2', ins).v, 'carriedVal reads one period back (Harel)');
+  // carry is checked on the first quarter nobody has reported: it reads one period back
+  const next = open ? '2026Q3' : '2026Q4', prev = open ? '2026Q2' : '2026Q3';
+  const x = cellVal(book, col, 'clal', 'LTM', next, ins), y = carriedVal(book, col, 'clal', 'LTM', next, ins), z = cellVal(book, col, 'clal', 'LTM', prev, ins);
+  ok(x.v == null && y && y.from === prev && y.v === z.v, `free table: Clal LTM ${next} profit = LTM ${prev}* ${z.v} (got ${y?.v}, from ${y?.from})`);
+  ok(carriedVal(book, col, 'harel', 'LTM', next, ins)?.v === cellVal(book, col, 'harel', 'LTM', prev, ins).v, 'carriedVal reads one period back (Harel)');
 
   // B17
   const t = book.get('solv:sr_wo', 'phoenix', 'LTM', '2025Q4').prov().title;

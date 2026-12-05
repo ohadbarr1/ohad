@@ -1,0 +1,16 @@
+{
+ "company": "ayalon",
+ "period": "2026Q3",
+ "report_id": 1783730,
+ "entity": "איילון חברה לביטוח בע\"מ",
+ "unit": "NIS millions",
+ "purpose": "distributions by the insurer subsidiary declared after its 30.6.2026 solvency report was published (the report already deducts those declared before)",
+ "facts": [],
+ "not_found": [
+  {
+   "metric": "insurer_dividend_after_solvency_report",
+   "segment": "insurer",
+   "why": "No insurer distribution declared after the 30.6.2026 solvency report is printed (note 8ג p138; board report p18, p21). The only 2026 distributions printed are NIS 30m (26.5.2026, paid 22.6.2026) and NIS 50m (20.8.2026, paid 8.9.2026); the 30.6.2026 solvency figures on p21 are stated net of the NIS 50m (footnote ***), so it must not be deducted again. No dividend after 30.9.2026 is printed."
+  }
+ ]
+}

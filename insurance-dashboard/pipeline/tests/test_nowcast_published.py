@@ -53,7 +53,10 @@ class Published(unittest.TestCase):
         """nowcast_f2e.json carries the frozen quarter the published view shows, with its freeze time and range"""
         f = json.loads((B.WEB / "nowcast_f2e.json").read_text(encoding="utf-8"))
         qs = {L["quarter"] for L in f["ledger"]}
-        self.assertIn(self.qk, qs)
+        if self.st:
+            self.assertIn(self.qk, qs)
+        else:  # no stage yet in the live quarter: the page shows the last frozen one
+            self.assertIn(B.qkey(self.y, self.q - 1) if self.q > 1 else B.qkey(self.y - 1, 4), qs)
         for s in f["score"]:
             self.assertLessEqual(s["lo"], s["rev"])
             self.assertLessEqual(s["rev"], s["hi"])

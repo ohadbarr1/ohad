@@ -40,7 +40,9 @@
 {"metric":"gem.fees","period":"Q1-2026","value":139.702,"formula":"fees printed for Q1-2026","parts":[{"file":"2026Q1","metric":"management_fees","segment":"provident","window":"q","date":"2026-03-31","value":139702,"unit":"NIS thousand","page":32,"label":"הכנסות מניהול קופות גמל"}]},
 {"metric":"gem.fees","period":"Q1-2026","value":139.702,"formula":"fees printed for Q1-2026","parts":[{"file":"2026Q1","metric":"management_fees","segment":"provident","window":"q","date":"2026-03-31","value":139702,"unit":"NIS thousand","page":32,"label":"הכנסות מניהול קופות גמל"}]},
 {"metric":"gem.fees","period":"Q2-2026","value":137.587,"formula":"fees printed for the three months Q2-2026","parts":[{"file":"2026Q2","metric":"management_fees","segment":"provident","window":"q","date":"2026-06-30","value":137587,"unit":"NIS thousand","page":34,"label":"הכנסות מניהול קופות גמל"}]},
-{"metric":"gem.fees","period":"H1-2026","value":277.289,"formula":"fees printed for H1-2026","parts":[{"file":"2026Q2","metric":"management_fees","segment":"provident","window":"ytd","date":"2026-06-30","value":277289,"unit":"NIS thousand","page":34,"label":"הכנסות מניהול קופות גמל"}]}
+{"metric":"gem.fees","period":"H1-2026","value":277.289,"formula":"fees printed for H1-2026","parts":[{"file":"2026Q2","metric":"management_fees","segment":"provident","window":"ytd","date":"2026-06-30","value":277289,"unit":"NIS thousand","page":34,"label":"הכנסות מניהול קופות גמל"}]},
+{"metric":"gem.fees","period":"Q3-2026","value":129.304,"formula":"fees printed for the three months Q3-2026","parts":[{"file":"2026Q3","metric":"management_fees","segment":"provident","window":"q","date":"2026-09-30","value":129304,"unit":"NIS thousand","page":36,"label":"הכנסות מניהול קופות גמל"}]},
+{"metric":"gem.fees","period":"9M-2026","value":406.593,"formula":"fees printed for 9M-2026","parts":[{"file":"2026Q3","metric":"management_fees","segment":"provident","window":"ytd","date":"2026-09-30","value":406593,"unit":"NIS thousand","page":36,"label":"הכנסות מניהול קופות גמל"}]}
 ],
 "anchors":[
 {"metric":"gem.aum","period":"2020-12","deck":43.6162,"ours":44.0,"ours_exact":43.616191,"ok":false},

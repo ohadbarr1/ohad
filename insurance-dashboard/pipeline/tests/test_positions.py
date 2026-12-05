@@ -98,7 +98,7 @@ class Positions(unittest.TestCase):
         b1 = r1.read_bytes()
         e1 = json.loads(b1)
         self.assertEqual((e1["rev"], e1["supersedes"], e1["date"]), (1, None, "2026-10-27"))
-        self.assertEqual(e1["position"]["triggers"][0]["base"]["per"], "Q2'26")
+        self.assertEqual(e1["position"]["triggers"][0]["base"]["per"], "Q3'26")   # the newest published quarter
         self.assertNotIn("status", e1["position"])
         with self.assertRaises(SystemExit):
             self.book.publish("test-clal-gap")

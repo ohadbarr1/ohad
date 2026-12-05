@@ -238,6 +238,16 @@
    "report_id": 1764704,
    "check": "manual",
    "evidence": "Printed 3m 64,938 / ytd 159,375; tagged 64,938 = 3m. Q1 94,437 + 64,938 = 159,375."
+  },
+  "2026Q3": {
+   "tagged": "q",
+   "q": 46870,
+   "ytd": 206245,
+   "page": 26,
+   "row": "בעלי מניות של החברה האם",
+   "report_id": 1784194,
+   "check": "manual",
+   "evidence": "Printed 3m 46,870 / 9m 206,245 to owners (p.26); XBRL tag 46,870 = 3m. H1'26 159,375 + 46,870 = 206,245."
   }
  },
  "analyst": {
@@ -297,6 +307,40 @@
    "ytd": 11293,
    "check": "manual",
    "evidence": "Tagged 8,458 equals neither printed figure (it is the Q3 quarter). Income statement prints 9,457 for the quarter and 11,293 for six months; read by the verification agent, not re-read."
+  },
+  "2026Q3": {
+   "tagged": "q",
+   "q": 32647,
+   "ytd": 111507,
+   "page": 29,
+   "row": "רווח לתקופה",
+   "report_id": 1784229,
+   "check": "manual",
+   "evidence": "Printed 3m 32,647 / 9m 111,507 (p.29); XBRL tag 32,647 = 3m. H1'26 78,860 + 32,647 = 111,507."
+  }
+ },
+ "yelin": {
+  "2026Q3": {
+   "tagged": "q",
+   "q": 28700,
+   "ytd": 88000,
+   "page": 7,
+   "row": "רווח לתקופה המיוחס",
+   "report_id": 1785028,
+   "check": "manual",
+   "evidence": "Printed in NIS millions 3m 28.7 / 9m 88.0 (p.7); XBRL tag 28,709 = 3m. H1'26 59.3 + 28.7 = 88.0."
+  }
+ },
+ "more_gemel": {
+  "2026Q3": {
+   "tagged": "q",
+   "q": 28103,
+   "ytd": 72143,
+   "page": 43,
+   "row": "סך רווח לתקופה",
+   "report_id": 1782233,
+   "check": "manual",
+   "evidence": "Printed 3m 28,103 / 9m 72,143 (p.43); XBRL tag 28,103 = 3m. H1'26 44,040 + 28,103 = 72,143."
   }
  }
 }

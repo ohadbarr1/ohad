@@ -5,11 +5,29 @@
 <link>https://fox-research-il.web.app/feed?co=analyst</link>
 <description>כל שינוי בנתונים של אנליסט ב-fox, עם המקור של כל מספר.</description>
 <language>he</language>
-<lastBuildDate>Wed, 25 Nov 2026 00:00:00 +0200</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0200</lastBuildDate>
 <ttl>360</ttl>
 <atom:link href="https://fox-research-il.web.app/feed/analyst.xml" rel="self" type="application/rss+xml"/>
 <generator>fox pipeline/build_rss.py</generator>
 <image><url>https://fox-research-il.web.app/icons/icon-192.png</url><title>fox · אנליסט</title><link>https://fox-research-il.web.app/feed?co=analyst</link></image>
+<item>
+<title>אנליסט · דוח: דוח רבעוני Q3'26</title>
+<link>https://fox-research-il.web.app/card/analyst/2026Q3</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/filing:1784229</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>דוח כספי חדש</category>
+<category>אנליסט</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;רווח נקי לבעלי המניות: 32.6 מיליוני ש"ח (Q3'26), לעומת 38.3 (Q2'26); שינוי −5.7 (−14.8%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;רווח כולל לבעלי המניות: 32.6 מיליוני ש"ח (Q3'26), לעומת 38.3 (Q2'26); שינוי −5.7 (−14.8%). שורת הרווח הכוללת (אין שורת ייחוס בדוח)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1784001-1785000/P1784229-00.pdf"&gt;אנליסט, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/card/analyst/2026Q3"&gt;https://fox-research-il.web.app/card/analyst/2026Q3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
+<item>
+<title>Q3'26 אנליסט · 7 שינויים</title>
+<link>https://fox-research-il.web.app/company/analyst?p=2026Q3#rd-changes</link>
+<guid isPermaLink="false">tag:fox-research-il.web.app,2026:feed/chg:analyst:2026Q3</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+<category>שינויים מהותיים בדוח</category>
+<category>אנליסט</category>
+<description>&lt;div dir="rtl"&gt;&lt;p&gt;הון, סך הכל: 537.3 מיליוני ש"ח (Q3'26), לעומת 504.6 (Q2'26); שינוי +32.7 (+6.5%)&lt;/p&gt;&lt;p&gt;הכנסות: ניהול קופות גמל: 135.8 מיליוני ש"ח (Q3'26), לעומת 107.4 (Q3'25); שינוי +28.4 (+26.4%)&lt;/p&gt;&lt;p&gt;הוצאות הנהלה וכלליות, מכירה ושיווק: 116.0 מיליוני ש"ח (Q3'26), לעומת 96.3 (Q3'25); שינוי +19.6 (+20.4%)&lt;/p&gt;&lt;p&gt;רווח מפעולות לפני רווח מניירות ערך סחירים, נטו: 57.5 מיליוני ש"ח (Q3'26), לעומת 39.1 (Q3'25); שינוי +18.4 (+47.2%)&lt;/p&gt;&lt;p&gt;רווח מניירות ערך סחירים, נטו: −3.1 מיליוני ש"ח (Q3'26), לעומת 7.6 (Q3'25); שינוי −10.7&lt;/p&gt;&lt;p&gt;הכנסות: ניהול קרנות נאמנות: 34.8 מיליוני ש"ח (Q3'26), לעומת 25.8 (Q3'25); שינוי +9.0 (+35.0%)&lt;/p&gt;&lt;p&gt;רווח מפעולות: 54.4 מיליוני ש"ח (Q3'26), לעומת 46.7 (Q3'25); שינוי +7.7 (+16.6%)&lt;/p&gt;&lt;p&gt;מקור: &lt;a href="https://mayafiles.tase.co.il/rpdf/1784001-1785000/P1784229-00.pdf"&gt;אנליסט, דוח רבעוני Q3'26&lt;/a&gt;&lt;/p&gt;&lt;p&gt;התקבל ב-fox: 30.11.26 · תקופה: Q3'26 · כל מספר נפתח בעמוד המקור ב-fox: &lt;a href="https://fox-research-il.web.app/company/analyst?p=2026Q3#rd-changes"&gt;https://fox-research-il.web.app/company/analyst?p=2026Q3#rd-changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+</item>
 <item>
 <title>אנליסט · שבריריות: ניוד נטו · גמל והשתלמות: תקין ← מעקב</title>
 <link>https://fox-research-il.web.app/fragility?c=analyst&amp;s=flow</link>

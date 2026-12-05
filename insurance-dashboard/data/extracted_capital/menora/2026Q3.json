@@ -1,0 +1,16 @@
+{
+ "company": "menora",
+ "period": "2026Q3",
+ "report_id": 1783734,
+ "entity": "מנורה מבטחים ביטוח בע\"מ",
+ "unit": "NIS millions",
+ "purpose": "distributions by the insurer subsidiary declared after the calculation date of its latest solvency report and not already deducted in it (the 30.06.2026 report already deducts those declared before its publication)",
+ "facts": [],
+ "not_found": [
+  {
+   "metric": "insurer_dividend_after_solvency_report",
+   "segment": "insurer",
+   "why": "none: the Board report (p12, section on the solvency results) states that Menora Insurance's 30.06.2026 solvency results already include the dividends declared after the balance-sheet date, about NIS 750 million (NIS 500 million in August 2026 and NIS 250 million in November 2026; the November declaration of NIS 250 million on 24.11.2026 is also in Note 12I, p199), so nothing declared after the report remains to be deducted"
+  }
+ ]
+}

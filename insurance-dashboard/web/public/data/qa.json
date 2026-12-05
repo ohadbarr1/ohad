@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T20:50:44+02:00",
+ "built": "2026-12-05T23:09:38+02:00",
  "checks": [
   {
    "id": "workbook",
@@ -7,7 +7,7 @@
    "level": "fail",
    "n": 13,
    "fail": 0,
-   "note": "yelin: 87 lines, 0 problems"
+   "note": "yelin: 86 lines, 0 problems"
   },
   {
    "id": "prov",
@@ -21,7 +21,7 @@
    "id": "additivity",
    "ok": true,
    "level": "fail",
-   "n": 3144,
+   "n": 3477,
    "fail": 0,
    "note": "same-report misses (IFRS 17, 2024+): none"
   },
@@ -29,23 +29,23 @@
    "id": "additivity_vintage",
    "ok": false,
    "level": "warn",
-   "n": 3144,
-   "fail": 170,
-   "note": "misses across reports (restated between reports; full vintage model is Phase 3): ayalon 47/338, clal 14/459, hachshara 16/311, harel 40/533, menora 30/454, migdal 3/431, phoenix 20/618"
+   "n": 3477,
+   "fail": 188,
+   "note": "misses across reports (restated between reports; full vintage model is Phase 3): ayalon 48/406, clal 19/557, hachshara 17/374, harel 40/533, menora 41/558, migdal 3/431, phoenix 20/618"
   },
   {
    "id": "additivity_funds",
    "ok": false,
    "level": "warn",
-   "n": 1762,
-   "fail": 129,
-   "note": "fund houses, 2024+: 0 same-report misses, 129 across reports"
+   "n": 1976,
+   "fail": 116,
+   "note": "fund houses, 2024+: 0 same-report misses, 116 across reports"
   },
   {
    "id": "units",
    "ok": true,
    "level": "fail",
-   "n": 1116,
+   "n": 1144,
    "fail": 0,
    "note": "0 per-share values outside [0.01, 500], 0 share-count lines not tagged shares"
   },
@@ -53,7 +53,7 @@
    "id": "latin",
    "ok": true,
    "level": "fail",
-   "n": 12671,
+   "n": 12685,
    "fail": 0,
    "note": "labels with 3+ consecutive Latin words"
   },
@@ -61,7 +61,7 @@
    "id": "placeholder",
    "ok": true,
    "level": "fail",
-   "n": 12671,
+   "n": 12685,
    "fail": 0,
    "note": "placeholder captions"
   },
@@ -69,7 +69,7 @@
    "id": "derived",
    "ok": true,
    "level": "fail",
-   "n": 16575,
+   "n": 16661,
    "fail": 0,
    "note": "derived Q4/H2 figures on non-flow lines"
   },
@@ -77,23 +77,31 @@
    "id": "ifrs_slices",
    "ok": true,
    "level": "fail",
-   "n": 45,
+   "n": 49,
    "fail": 0,
    "note": "web/public/data/ifrs/<company>/<period>.json equal to the company's rows of ifrs_<period>.json"
   },
   {
-   "id": "ifrs_pages",
+   "id": "ifrs_page",
+   "ok": true,
+   "level": "fail",
+   "n": 18357,
+   "fail": 0,
+   "note": "18279/18357 on the cited page; 0 new misses; 0 facts without page text (not checked)"
+  },
+  {
+   "id": "ifrs_page_known",
    "ok": false,
    "level": "warn",
-   "n": 0,
-   "fail": 0,
-   "note": "skipped: the synced drive is not readable from this process (manifest_quarters.json)"
+   "n": 18357,
+   "fail": 78,
+   "note": "known misses, extraction layer (graphics, image pages, targets in words): {'ayalon': 18, 'hachshara': 36, 'migdal': 14, 'clal': 8, 'phoenix': 2}"
   },
   {
    "id": "balance",
    "ok": true,
    "level": "fail",
-   "n": 241,
+   "n": 247,
    "fail": 0,
    "note": "A = L+E at every balance date; >1% off: 0"
   },
@@ -111,7 +119,7 @@
    "level": "fail",
    "n": 1,
    "fail": 0,
-   "note": "lens.json matches a rebuild; 784 quarter rows; 0 formula misses"
+   "note": "lens.json matches a rebuild; 843 quarter rows; 0 formula misses"
   },
   {
    "id": "flow_npv",
@@ -119,7 +127,7 @@
    "level": "fail",
    "n": 1,
    "fail": 0,
-   "note": "flow_npv.json matches a rebuild; 421 NPVs; 0 misses"
+   "note": "flow_npv.json matches a rebuild; 455 NPVs; 0 misses"
   },
   {
    "id": "drivers",
@@ -133,9 +141,9 @@
    "id": "drivers_lib",
    "ok": true,
    "level": "fail",
-   "n": 1989,
+   "n": 1985,
    "fail": 0,
-   "note": "1989 passed, 0 failed"
+   "note": "1985 passed, 0 failed"
   },
   {
    "id": "regulation",
@@ -189,65 +197,65 @@
    "id": "answers",
    "ok": true,
    "level": "fail",
-   "n": 193,
+   "n": 191,
    "fail": 0,
-   "note": "answers: 193 questions, 193 answered, 0 problems"
+   "note": "answers: 193 questions, 191 answered, 0 problems"
   },
   {
    "id": "answers_lib",
    "ok": true,
    "level": "fail",
-   "n": 4523,
+   "n": 4481,
    "fail": 0,
-   "note": "4523 passed, 0 failed"
+   "note": "4481 passed, 0 failed"
   },
   {
    "id": "brief_lib",
    "ok": true,
    "level": "fail",
-   "n": 363,
+   "n": 544,
    "fail": 0,
-   "note": "363 passed, 0 failed"
+   "note": "544 passed, 0 failed"
   },
   {
    "id": "deliver_lib",
    "ok": true,
    "level": "fail",
-   "n": 32406,
+   "n": 31628,
    "fail": 0,
-   "note": "32406 passed, 0 failed · 1248 docs, 8 files of each kind built"
+   "note": "31628 passed, 0 failed · 1218 docs, 8 files of each kind built"
   },
   {
    "id": "findings",
    "ok": true,
    "level": "fail",
-   "n": 14,
+   "n": 11,
    "fail": 0,
-   "note": "findings: 14 findings (div:5 brk:0 peer:3 sd:2 disc:1 rank:3), 5 top, 21 suppressed, 0 problems"
+   "note": "findings: 11 findings (div:3 brk:0 peer:3 sd:2 disc:0 rank:3), 5 top, 19 suppressed, 0 problems"
   },
   {
    "id": "watch",
    "ok": true,
    "level": "fail",
-   "n": 16,
+   "n": 20,
    "fail": 0,
-   "note": "watch: 16 snapshots, 195 changes (answer 160, finding 1, new 32, gone 2), 17 upcoming, 0 problems"
+   "note": "watch: 20 snapshots, 347 changes (answer 296, finding 6, new 36, gone 9), 17 upcoming, 0 problems"
   },
   {
    "id": "watch_ledger",
    "ok": true,
    "level": "fail",
-   "n": 15,
+   "n": 16,
    "fail": 0,
-   "note": "15 answer snapshots at HEAD unchanged"
+   "note": "16 answer snapshots at HEAD unchanged"
   },
   {
    "id": "watch_lib",
    "ok": true,
    "level": "fail",
-   "n": 55,
+   "n": 52,
    "fail": 0,
-   "note": "55 passed, 0 failed"
+   "note": "52 passed, 0 failed"
   },
   {
    "id": "capital",
@@ -255,23 +263,23 @@
    "level": "fail",
    "n": 1,
    "fail": 0,
-   "note": "capital: 7 insurers computed, 10 marked not available; 40 identities; rebuild matches; 0 misses; forward: 18 capacity identities, rebuild matches, 0 misses"
+   "note": "capital: 7 insurers computed, 10 marked not available; 41 identities; rebuild matches; 0 misses; forward: 18 capacity identities, rebuild matches, 0 misses"
   },
   {
    "id": "capital_lib",
    "ok": true,
    "level": "fail",
-   "n": 659,
+   "n": 674,
    "fail": 0,
-   "note": "659 passed, 0 failed"
+   "note": "674 passed, 0 failed"
   },
   {
    "id": "expectations",
    "ok": true,
    "level": "fail",
-   "n": 42,
+   "n": 39,
    "fail": 0,
-   "note": "expectations: 12 listed names decoded, 1 not available; 42 solved inputs reproduce the market value within 0.5%; rebuild matches; 0 misses"
+   "note": "expectations: 11 listed names decoded, 2 not available; 39 solved inputs reproduce the market value within 0.5%; rebuild matches; 0 misses"
   },
   {
    "id": "nowcast",
@@ -279,7 +287,7 @@
    "level": "fail",
    "n": 1,
    "fail": 0,
-   "note": "nowcast.json matches a rebuild; nowcast_f2e.json matches a rebuild; 3 + 1 ledger entries; 99 + 99 backtest rows; 0 problems"
+   "note": "nowcast.json matches a rebuild; nowcast_f2e.json matches a rebuild; 3 + 1 ledger entries; 109 + 109 backtest rows; 0 problems"
   },
   {
    "id": "nowcast_ledger",
@@ -333,9 +341,9 @@
    "id": "consistency",
    "ok": true,
    "level": "fail",
-   "n": 26948,
+   "n": 27669,
    "fail": 0,
-   "note": "23252 equal within rounding, 3384 labelled basis differences (alt 14, filer 762, restated 1127, std 1481), last 8 quarters"
+   "note": "23903 equal within rounding, 3550 labelled basis differences (alt 14, filer 794, restated 1261, std 1481), last 8 quarters"
   },
   {
    "id": "fund_roles",
@@ -349,49 +357,49 @@
    "id": "consistency_old",
    "ok": false,
    "level": "warn",
-   "n": 26948,
-   "fail": 312,
+   "n": 27669,
+   "fail": 216,
    "note": "conflicts older than 8 quarters (IFRS 4 era, tag corrections; python3 pipeline/check_consistency.py --all)"
   },
   {
    "id": "pro_consistency",
    "ok": true,
    "level": "fail",
-   "n": 958,
+   "n": 991,
    "fail": 0,
-   "note": "pro_consistency: 958 comparisons (dividends 193 rows; P&G 188 scored figures; ROE 12 companies; solvency 18 constraints, 547 table cells); 1 labelled exceptions; 0 failures"
+   "note": "pro_consistency: 991 comparisons (dividends 198 rows; P&G 207 scored figures; ROE 11 companies; solvency 17 constraints, 558 table cells); 1 labelled exceptions; 0 failures"
   },
   {
    "id": "schemas",
    "ok": true,
    "level": "fail",
-   "n": 4094,
+   "n": 4106,
    "fail": 0,
-   "note": "4094 files under contract, 0 failing; 96 contracts; 907 files without a contract"
+   "note": "4106 files under contract, 0 failing; 96 contracts; 916 files without a contract"
   },
   {
    "id": "cards",
    "ok": true,
    "level": "fail",
-   "n": 7483,
+   "n": 7800,
    "fail": 0,
-   "note": "307 report cards, every digit a published fact"
+   "note": "315 report cards, every digit a published fact"
   },
   {
    "id": "changes",
    "ok": true,
    "level": "fail",
-   "n": 1625,
+   "n": 1777,
    "fail": 0,
-   "note": "83 reports, every printed figure on its page"
+   "note": "91 reports, every printed figure on its page"
   },
   {
    "id": "feed",
    "ok": true,
    "level": "fail",
-   "n": 409,
+   "n": 437,
    "fail": 0,
-   "note": "409 events, 10951 figures, 0 problems"
+   "note": "437 events, 11936 figures, 0 problems"
   },
   {
    "id": "fragility",
@@ -399,23 +407,23 @@
    "level": "fail",
    "n": 1,
    "fail": 0,
-   "note": "fragility: 15 managers, 67 signals with data, 18 in watch/alert, 33 events, 0 problems"
+   "note": "fragility: 15 managers, 60 signals with data, 16 in watch/alert, 35 events, 0 problems"
   },
   {
    "id": "fragility_lib",
    "ok": true,
    "level": "fail",
-   "n": 358,
+   "n": 351,
    "fail": 0,
-   "note": "358 passed, 0 failed"
+   "note": "351 passed, 0 failed"
   },
   {
    "id": "funds_contract",
-   "ok": false,
-   "level": "warn",
-   "n": 0,
+   "ok": true,
+   "level": "fail",
+   "n": 16254,
    "fail": 0,
-   "note": "skipped: the synced drive is not readable from this process (gemel.parquet)"
+   "note": "funds 202610: 1262 live, 1477 closed, 2739 histories; 16254 checks, 0 problems, 0 warnings; 8 odd history prints"
   },
   {
    "id": "fund_stats",
@@ -469,9 +477,9 @@
    "id": "attribution",
    "ok": true,
    "level": "fail",
-   "n": 682,
+   "n": 698,
    "fail": 0,
-   "note": "attribution: 15 files, 413 bridges, 682 decompositions sum to their totals, every contribution opens to a report page; 0 problems"
+   "note": "attribution: 15 files, 421 bridges, 698 decompositions sum to their totals, every contribution opens to a report page; 0 problems"
   },
   {
    "id": "ifrs_std",
@@ -479,7 +487,7 @@
    "level": "fail",
    "n": 1,
    "fail": 0,
-   "note": "ifrs_std: 7 insurers, 128 CSM roll-forwards checked, 128 close, 0 breaks listed; files equal a rebuild"
+   "note": "ifrs_std: 7 insurers, 154 CSM roll-forwards checked, 154 close, 0 breaks listed; files equal a rebuild"
   },
   {
    "id": "houses",
@@ -487,39 +495,39 @@
    "level": "fail",
    "n": 1,
    "fail": 0,
-   "note": "houses: 6 houses, 606 segment-revenue cells; file equals a rebuild"
+   "note": "houses: 6 houses, 652 segment-revenue cells; file equals a rebuild"
   },
   {
    "id": "csm_rollforward",
    "ok": true,
    "level": "warn",
-   "n": 128,
+   "n": 154,
    "fail": 0,
-   "note": "128/128 printed CSM roll-forwards close; 8 partial (one or two chart rows) not tested"
+   "note": "154/154 printed CSM roll-forwards close; 9 partial (one or two chart rows) not tested"
   },
   {
    "id": "facts",
    "ok": true,
    "level": "fail",
-   "n": 116907,
+   "n": 118964,
    "fail": 0,
-   "note": "facts: 116907 workbook figures and 1256 statement restatement pairs checked over 193584 rows of 13 companies; (1256 with the original as the cell's first print; the rest were first printed under an ol"
+   "note": "facts: 118964 workbook figures and 1307 statement restatement pairs checked over 198640 rows of 13 companies; (1307 with the original as the cell's first print; the rest were first printed under an ol"
   },
   {
    "id": "model_xlsx",
    "ok": true,
    "level": "fail",
-   "n": 45437,
+   "n": 47311,
    "fail": 0,
-   "note": "model_xlsx: 13 workbooks, 45437 value cells, every one sourced; largest phoenix 494 KB; 0 problems"
+   "note": "model_xlsx: 13 workbooks, 47311 value cells, every one sourced; largest menora 520 KB; 0 problems"
   },
   {
    "id": "tables",
    "ok": true,
    "level": "fail",
-   "n": 120942,
+   "n": 122244,
    "fail": 0,
-   "note": "tables: 7 tables, 120942 rows, every row sourced; 0 problems"
+   "note": "tables: 7 tables, 122244 rows, every row sourced; 0 problems"
   },
   {
    "id": "consensus",
@@ -535,63 +543,63 @@
    "level": "warn",
    "n": 38,
    "fail": 1,
-   "note": "38 manager-quarters; rebuild skipped (work cache unreadable: PermissionError: [Errno 1] Operation not permitted: '/Users/ohadbar/code/ohad/in)"
+   "note": "38 manager-quarters; rebuild skipped (work cache unreadable: Deserializing page header failed.)"
   },
   {
    "id": "solvency",
    "ok": true,
    "level": "fail",
-   "n": 2321,
+   "n": 2366,
    "fail": 0,
-   "note": "2321 cells and sensitivities: report with file + publication date, page, numeric, ratio in (0, 1000)%"
+   "note": "2366 cells and sensitivities: report with file + publication date, page, numeric, ratio in (0, 1000)%"
   },
   {
    "id": "solvency_page",
    "ok": true,
    "level": "fail",
-   "n": 2337,
+   "n": 2382,
    "fail": 0,
-   "note": "solvency (Solvency II reports): 2337/2337 on the cited page; 0 new misses; 62 read from the image (note checked separately); 0 skipped (no sources)"
+   "note": "solvency (Solvency II reports): 2382/2382 on the cited page; 0 new misses; 62 read from the image (note checked separately); 0 skipped (no sources)"
   },
   {
    "id": "capital_page",
    "ok": true,
    "level": "fail",
-   "n": 1121,
+   "n": 1151,
    "fail": 0,
-   "note": "capital use (csm/capital.json; 101 derived Q4 = FY less 9M not printed): 1121/1121 on the cited page; 0 new misses; 8 read from the image (note checked separately); 0 skipped (no sources)"
+   "note": "capital use (csm/capital.json; 101 derived Q4 = FY less 9M not printed): 1151/1151 on the cited page; 0 new misses; 8 read from the image (note checked separately); 0 skipped (no sources)"
   },
   {
    "id": "adjusted_page",
    "ok": true,
    "level": "fail",
-   "n": 99,
+   "n": 120,
    "fail": 0,
-   "note": "adjusted KPIs (adjusted.json): 99/99 on the cited page; 0 new misses; 43 read from the image (note checked separately); 0 skipped (no sources)"
+   "note": "adjusted KPIs (adjusted.json): 120/120 on the cited page; 0 new misses; 54 read from the image (note checked separately); 0 skipped (no sources)"
   },
   {
    "id": "targets_page",
    "ok": true,
    "level": "fail",
-   "n": 174,
+   "n": 179,
    "fail": 0,
-   "note": "targets (targets.json; a figure, else the quoted words): 174/174 on the cited page; 0 new misses; 35 read from the image (note checked separately); 0 skipped (no sources)"
+   "note": "targets (targets.json; a figure, else the quoted words): 179/179 on the cited page; 0 new misses; 34 read from the image (note checked separately); 0 skipped (no sources)"
   },
   {
    "id": "decks_page",
    "ok": true,
    "level": "fail",
-   "n": 993,
+   "n": 1161,
    "fail": 0,
-   "note": "deck facts (data/extracted_pres): 993/993 on the cited page; 0 new misses; 387 read from the image (note checked separately); 0 skipped (no sources)"
+   "note": "deck facts (data/extracted_pres): 1161/1161 on the cited page; 0 new misses; 481 read from the image (note checked separately); 0 skipped (no sources)"
   },
   {
    "id": "image_notes",
    "ok": true,
    "level": "fail",
-   "n": 505,
+   "n": 599,
    "fail": 0,
-   "note": "445 values read from a page or slide image, each with its reading note; 60 flagged solvency cells"
+   "note": "539 values read from a page or slide image, each with its reading note; 60 flagged solvency cells"
   },
   {
    "id": "debt",
@@ -629,9 +637,9 @@
    "id": "cell_sources",
    "ok": true,
    "level": "warn",
-   "n": 116907,
+   "n": 118964,
    "fail": 0,
-   "note": "116907 current statement figures; 0 without a MAYA report id + publication date"
+   "note": "118964 current statement figures; 0 without a MAYA report id + publication date"
   },
   {
    "id": "links",
@@ -639,7 +647,7 @@
    "level": "warn",
    "n": 223,
    "fail": 1,
-   "note": "223 source URLs checked 2026-10-25 (36 days ago); 0 dead; 1 refused by a bot shield; not requested: maya api (robots.txt) 2, mayafiles (sampled) 867; older than 8 days"
+   "note": "223 source URLs checked 2026-10-25 (41 days ago); 0 dead; 1 refused by a bot shield; not requested: maya api (robots.txt) 2, mayafiles (sampled) 867; older than 8 days"
   },
   {
    "id": "stress",
