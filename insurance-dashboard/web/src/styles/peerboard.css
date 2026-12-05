@@ -62,8 +62,10 @@
 .p6-u { unicode-bidi: isolate; white-space: nowrap; }
 .p6-nw { white-space: nowrap; }
 .p6-u .num { font-variant-numeric: tabular-nums; }
-button.src.p6-wn { position: relative; }
-button.src.p6-wn::after { content: ""; position: absolute; inset: -8px -2px; }
+/* a figure inside a wrapping sentence: a 32-px box centred on its line, so the next line's box never covers this figure's centre
+   (with 12-px padding the boxes of two figures one line apart overlapped and a tap on the first opened the second) */
+:root button.src.p6-wn:not(.bar) { position: relative; padding-block: 6.5px; margin-block: -6.5px; }
+button.src.p6-wn::after { content: ""; position: absolute; inset: 0 -2px; }
 .p6-u.pos .num, .p6-u .num.pos { color: var(--up); } .p6-u.neg .num, .p6-u .num.neg { color: var(--down); }
 .p6-basis-in { color: var(--muted); font-weight: 400; font-size: 0.9em; }
 .p6-tag { display: inline-block; margin-inline-start: 6px; padding: 0 7px; border-radius: var(--r-pill); background: var(--panel2); color: var(--muted); font-size: 11px; line-height: 18px; font-weight: 600; white-space: nowrap; vertical-align: middle; }

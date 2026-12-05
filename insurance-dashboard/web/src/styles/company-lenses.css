@@ -134,3 +134,26 @@
 .p6-stress-go a { display: inline-flex; align-items: center; min-height: 32px; }
 /* the ROE bridge's rows on a desktop: 3 px of padding (the 32-px targets set the row), so ניתוח holds its 2.0 screens at 1440 */
 @media (min-width: 1000px) { .p6-brr { padding: 3px 0; } }
+
+/* desktop: driver name, tag and context on one line — the bridge grows with each report's drivers and the lens stays in two screens */
+@media (min-width: 1100px) {
+  .p6-brl-l { flex-direction: row; flex-wrap: wrap; align-items: baseline; column-gap: 10px; }
+  .p6-brl-l .chip { align-self: center; }
+}
+@media (min-width: 1100px) {
+  .p6-lens-g .divcap th, .p6-lens-g .divcap td { padding-block: 2px; }
+  .p6-lens-g .divcap .dc-v + .dc-v { margin-top: 0; }
+  .p6-lens-g .dc-grid { gap: 6px 18px; }
+}
+@media (min-width: 1100px) {
+  .p6-brr { padding-block: 1px; }
+  .p6-lens .p6-brl-v > :is(button.src, a.src) { min-height: 24px; }
+  .p6-lens-g { gap: 10px; }
+}
+@media (min-width: 1100px) {
+  .p6-attr .attr-b { gap: 7px; }
+  .p6-attr .attr-c { margin-bottom: 0; }
+  .p6-lens .cap-panel .cap-strip { margin-block: 0; }
+}
+@media (min-width: 1100px) { .p6-attr .attr-b { gap: 4px; } .p6-lens-g .divcap td { line-height: 1.35; } }
+@media (min-width: 1100px) { .p6-brr { padding-block: 0; } }
