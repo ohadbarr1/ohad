@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T23:09:38+02:00",
+ "built": "2026-12-06T06:10:26+02:00",
  "checks": [
   {
    "id": "workbook",
@@ -213,9 +213,9 @@
    "id": "brief_lib",
    "ok": true,
    "level": "fail",
-   "n": 544,
+   "n": 570,
    "fail": 0,
-   "note": "544 passed, 0 failed"
+   "note": "570 passed, 0 failed"
   },
   {
    "id": "deliver_lib",
@@ -237,17 +237,17 @@
    "id": "watch",
    "ok": true,
    "level": "fail",
-   "n": 20,
+   "n": 21,
    "fail": 0,
-   "note": "watch: 20 snapshots, 347 changes (answer 296, finding 6, new 36, gone 9), 17 upcoming, 0 problems"
+   "note": "watch: 21 snapshots, 366 changes (answer 315, finding 6, new 36, gone 9), 17 upcoming, 0 problems"
   },
   {
    "id": "watch_ledger",
    "ok": true,
    "level": "fail",
-   "n": 16,
+   "n": 20,
    "fail": 0,
-   "note": "16 answer snapshots at HEAD unchanged"
+   "note": "20 answer snapshots at HEAD unchanged"
   },
   {
    "id": "watch_lib",
