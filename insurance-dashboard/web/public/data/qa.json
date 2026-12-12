@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T23:48:15+02:00",
+ "built": "2026-12-12T08:00:24+02:00",
  "checks": [
   {
    "id": "workbook",
@@ -205,9 +205,9 @@
    "id": "brief_lib",
    "ok": true,
    "level": "fail",
-   "n": 624,
+   "n": 634,
    "fail": 0,
-   "note": "624 passed, 0 failed"
+   "note": "634 passed, 0 failed"
   },
   {
    "id": "deliver_lib",
@@ -229,17 +229,17 @@
    "id": "watch",
    "ok": true,
    "level": "fail",
-   "n": 25,
+   "n": 26,
    "fail": 0,
-   "note": "watch: 25 snapshots, 402 changes (answer 351, finding 6, new 36, gone 9), 17 upcoming, 0 problems"
+   "note": "watch: 26 snapshots, 409 changes (answer 358, finding 6, new 36, gone 9), 17 upcoming, 0 problems"
   },
   {
    "id": "watch_ledger",
    "ok": true,
    "level": "fail",
-   "n": 24,
+   "n": 25,
    "fail": 0,
-   "note": "24 answer snapshots at HEAD unchanged"
+   "note": "25 answer snapshots at HEAD unchanged"
   },
   {
    "id": "watch_lib",
@@ -269,9 +269,9 @@
    "id": "expectations",
    "ok": true,
    "level": "fail",
-   "n": 39,
+   "n": 38,
    "fail": 0,
-   "note": "expectations: 11 listed names decoded, 2 not available; 39 solved inputs reproduce the market value within 0.5%; rebuild matches; 0 misses"
+   "note": "expectations: 11 listed names decoded, 2 not available; 38 solved inputs reproduce the market value within 0.5%; rebuild matches; 0 misses"
   },
   {
    "id": "nowcast",
@@ -639,7 +639,7 @@
    "level": "warn",
    "n": 223,
    "fail": 1,
-   "note": "223 source URLs checked 2026-10-25 (46 days ago); 0 dead; 1 refused by a bot shield; not requested: maya api (robots.txt) 2, mayafiles (sampled) 867; older than 8 days"
+   "note": "223 source URLs checked 2026-10-25 (47 days ago); 0 dead; 1 refused by a bot shield; not requested: maya api (robots.txt) 2, mayafiles (sampled) 867; older than 8 days"
   },
   {
    "id": "stress",
